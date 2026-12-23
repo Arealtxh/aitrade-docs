@@ -550,6 +550,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../../usage/entities/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  实体聚类与报告
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../usage/labels/" class="md-nav__link">
         
   
@@ -1082,6 +1109,72 @@
     <span class="md-ellipsis">
       <span class="md-typeset">
         db prune
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#cluster-run" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        cluster run
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#entity-show" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        entity show
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#entity-merge" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        entity merge
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#entity-split" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        entity split
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#entity-remove-node" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        entity remove-node
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#report" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        report
       </span>
     </span>
   </a>
@@ -1926,6 +2019,72 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#cluster-run" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        cluster run
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#entity-show" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        entity show
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#entity-merge" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        entity merge
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#entity-split" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        entity split
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#entity-remove-node" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        entity remove-node
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#report" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        report
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -1989,7 +2148,7 @@
 <p>计算选定M4信号，默认control主体候选视图；raw保留原信号语义。</p>
 <p><strong>副作用：</strong> 写关联结果/分析运行；零HTTP、不自动迁移；旧三信号兼容0007/8/9，资金/交易需0008/9，deposit_reuse需0009；正式运行单独确认。</p>
 <p><strong>返回内容：</strong> run_id/scope_key/input_sha256/skipped、关联及覆盖计数，--json完整回执。</p>
-<p><a href="../../usage/signals/">使用指南</a> · <a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/aitrade/cli.py#L173">实现源码</a></p>
+<p><a href="../../usage/signals/">使用指南</a> · <a href="https://github.com/Arealtxh/AITrade/blob/dc8279da1a7b3e16eeb78ca30846dd72f7a215c7/aitrade/cli.py#L173">实现源码</a></p>
 <table>
 <thead>
 <tr>
@@ -2036,7 +2195,7 @@
 <p>按raw/control视图读取覆盖、新鲜度和来源缺口。</p>
 <p><strong>副作用：</strong> 只读目标库，零HTTP，不迁移。</p>
 <p><strong>返回内容：</strong> 逐信号覆盖和freshness状态，缺边不可作否定。</p>
-<p><a href="../../usage/signals/">使用指南</a> · <a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/aitrade/cli.py#L228">实现源码</a></p>
+<p><a href="../../usage/signals/">使用指南</a> · <a href="https://github.com/Arealtxh/AITrade/blob/dc8279da1a7b3e16eeb78ca30846dd72f7a215c7/aitrade/cli.py#L228">实现源码</a></p>
 <table>
 <thead>
 <tr>
@@ -2071,7 +2230,7 @@
 <p>显式导入有来源和活动作用域的角色包。</p>
 <p><strong>副作用：</strong> 要求0015，只追加角色观察，不覆写品牌标签，不迁移或重算，零HTTP。</p>
 <p><strong>返回内容：</strong> inserted/skipped/observations/http_requests。</p>
-<p><a href="../../usage/signals/">使用指南</a> · <a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/aitrade/cli.py#L256">实现源码</a></p>
+<p><a href="../../usage/signals/">使用指南</a> · <a href="https://github.com/Arealtxh/AITrade/blob/dc8279da1a7b3e16eeb78ca30846dd72f7a215c7/aitrade/cli.py#L256">实现源码</a></p>
 <table>
 <thead>
 <tr>
@@ -2094,7 +2253,7 @@
 <p>查看链内角色观察及当前有效状态。</p>
 <p><strong>副作用：</strong> 只读0015角色表，零HTTP。</p>
 <p><strong>返回内容：</strong> 来源、资产/活动范围、修订前驱和active_verified。</p>
-<p><a href="../../usage/signals/">使用指南</a> · <a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/aitrade/cli.py#L282">实现源码</a></p>
+<p><a href="../../usage/signals/">使用指南</a> · <a href="https://github.com/Arealtxh/AITrade/blob/dc8279da1a7b3e16eeb78ca30846dd72f7a215c7/aitrade/cli.py#L282">实现源码</a></p>
 <table>
 <thead>
 <tr>
@@ -2117,7 +2276,7 @@
 <p>显式导入已有TransferHistory观察文件。</p>
 <p><strong>副作用：</strong> 写不可变批次/事件；零HTTP、不自动迁移，需0008/0009/0010/0011/0012；默认不回填旧摘要，--backfill-first另需完整非synthetic证据。正式导入单独确认。</p>
 <p><strong>返回内容：</strong> batch_id/skipped/events/summary_updated/http_requests；--json完整回执。</p>
-<p><a href="../../usage/signals/#transfers">使用指南</a> · <a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/aitrade/cli.py#L298">实现源码</a></p>
+<p><a href="../../usage/signals/#transfers">使用指南</a> · <a href="https://github.com/Arealtxh/AITrade/blob/dc8279da1a7b3e16eeb78ca30846dd72f7a215c7/aitrade/cli.py#L298">实现源码</a></p>
 <table>
 <thead>
 <tr>
@@ -2146,7 +2305,7 @@
 <p>显式导入已有SolanaHistory规范主网交易。</p>
 <p><strong>副作用：</strong> 写不可变批次；零HTTP，需0011/0012；不自动迁移/采集/认证来源或运行信号。正式导入单列授权。</p>
 <p><strong>返回内容：</strong> batch_id/skipped/transactions/http_requests；--json完整回执。</p>
-<p><a href="../../usage/signals/#sol-payer">使用指南</a> · <a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/aitrade/cli.py#L346">实现源码</a></p>
+<p><a href="../../usage/signals/#sol-payer">使用指南</a> · <a href="https://github.com/Arealtxh/AITrade/blob/dc8279da1a7b3e16eeb78ca30846dd72f7a215c7/aitrade/cli.py#L346">实现源码</a></p>
 <table>
 <thead>
 <tr>
@@ -2169,7 +2328,7 @@
 <p>显式导入已有PoolHistory规范池子观察。</p>
 <p><strong>副作用：</strong> 写不可变批次；零HTTP，需0010/0011/0012；不自动迁移/采集/认证工厂或运行信号。正式导入单列授权。</p>
 <p><strong>返回内容：</strong> batch_id/skipped/swaps/http_requests；--json完整回执。</p>
-<p><a href="../../usage/signals/#early-snipe">使用指南</a> · <a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/aitrade/cli.py#L382">实现源码</a></p>
+<p><a href="../../usage/signals/#early-snipe">使用指南</a> · <a href="https://github.com/Arealtxh/AITrade/blob/dc8279da1a7b3e16eeb78ca30846dd72f7a215c7/aitrade/cli.py#L382">实现源码</a></p>
 <table>
 <thead>
 <tr>
@@ -2192,7 +2351,7 @@
 <p>显式导入已有SolPoolHistory经典Orca同slot规范池观察。</p>
 <p><strong>副作用：</strong> 写不可变批次；零HTTP，需0012；不自动迁移/采集/认证来源或Jito身份，不运行信号。正式导入单列授权。</p>
 <p><strong>返回内容：</strong> batch_id/skipped/swaps/http_requests；--json完整回执。</p>
-<p><a href="../../usage/signals/#solana-early">使用指南</a> · <a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/aitrade/cli.py#L416">实现源码</a></p>
+<p><a href="../../usage/signals/#solana-early">使用指南</a> · <a href="https://github.com/Arealtxh/AITrade/blob/dc8279da1a7b3e16eeb78ca30846dd72f7a215c7/aitrade/cli.py#L416">实现源码</a></p>
 <table>
 <thead>
 <tr>
@@ -2215,7 +2374,7 @@
 <p>执行显式Alembic升级；--sql仅输出SQL。</p>
 <p><strong>副作用：</strong> 默认写目标库结构，必须单独授权；--sql不执行SQL但仍需有效配置。</p>
 <p><strong>返回内容：</strong> 迁移日志；非--sql成功时JSON包含command/revision/status。</p>
-<p><a href="../../development/operations/">使用指南</a> · <a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/aitrade/cli.py#L455">实现源码</a></p>
+<p><a href="../../development/operations/">使用指南</a> · <a href="https://github.com/Arealtxh/AITrade/blob/dc8279da1a7b3e16eeb78ca30846dd72f7a215c7/aitrade/cli.py#L455">实现源码</a></p>
 <table>
 <thead>
 <tr>
@@ -2244,7 +2403,7 @@
 <p>查看队列汇总、错误和额度快照。</p>
 <p><strong>副作用：</strong> 读取数据库，不调用来源。</p>
 <p><strong>返回内容：</strong> jobs、top_errors、quota或终端表格。</p>
-<p><a href="../../usage/jobs/">使用指南</a> · <a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/aitrade/cli.py#L512">实现源码</a></p>
+<p><a href="../../usage/jobs/">使用指南</a> · <a href="https://github.com/Arealtxh/AITrade/blob/dc8279da1a7b3e16eeb78ca30846dd72f7a215c7/aitrade/cli.py#L512">实现源码</a></p>
 <table>
 <thead>
 <tr>
@@ -2267,7 +2426,7 @@
 <p>显式探测来源能力，生成探针报告。</p>
 <p><strong>副作用：</strong> 外部请求/额度与本地报告写入；需确认范围，不是只读业务查看。</p>
 <p><strong>返回内容：</strong> 探针状态、报告路径；阻断项可返回4。</p>
-<p><a href="../../development/operations/">使用指南</a> · <a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/aitrade/cli.py#L562">实现源码</a></p>
+<p><a href="../../development/operations/">使用指南</a> · <a href="https://github.com/Arealtxh/AITrade/blob/dc8279da1a7b3e16eeb78ca30846dd72f7a215c7/aitrade/cli.py#L562">实现源码</a></p>
 <table>
 <thead>
 <tr>
@@ -2296,7 +2455,7 @@
 <p>为deployer/holders/address_profile登记任务。</p>
 <p><strong>副作用：</strong> 写队列；--force重置可重跑任务，--with-funding扩大画像内容。</p>
 <p><strong>返回内容：</strong> kind/chain/ucids/enqueued/force。</p>
-<p><a href="../../usage/jobs/">使用指南</a> · <a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/aitrade/cli.py#L618">实现源码</a></p>
+<p><a href="../../usage/jobs/">使用指南</a> · <a href="https://github.com/Arealtxh/AITrade/blob/dc8279da1a7b3e16eeb78ca30846dd72f7a215c7/aitrade/cli.py#L618">实现源码</a></p>
 <table>
 <thead>
 <tr>
@@ -2343,7 +2502,7 @@
 <p>启动worker处理已有任务。</p>
 <p><strong>副作用：</strong> 默认持续运行，可能联网、消耗额度、写业务及队列；须授权。</p>
 <p><strong>返回内容：</strong> worker/claimed/done/partial/requeued/failed/reaped/by_kind。</p>
-<p><a href="../../usage/jobs/">使用指南</a> · <a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/aitrade/cli.py#L665">实现源码</a></p>
+<p><a href="../../usage/jobs/">使用指南</a> · <a href="https://github.com/Arealtxh/AITrade/blob/dc8279da1a7b3e16eeb78ca30846dd72f7a215c7/aitrade/cli.py#L665">实现源码</a></p>
 <table>
 <thead>
 <tr>
@@ -2390,7 +2549,7 @@
 <p>将匹配状态任务重新入队。</p>
 <p><strong>副作用：</strong> 写队列，不能随意恢复历史成功任务或claim。</p>
 <p><strong>返回内容：</strong> kind/status/requeued。</p>
-<p><a href="../../usage/jobs/">使用指南</a> · <a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/aitrade/cli.py#L713">实现源码</a></p>
+<p><a href="../../usage/jobs/">使用指南</a> · <a href="https://github.com/Arealtxh/AITrade/blob/dc8279da1a7b3e16eeb78ca30846dd72f7a215c7/aitrade/cli.py#L713">实现源码</a></p>
 <table>
 <thead>
 <tr>
@@ -2419,7 +2578,7 @@
 <p>查看逐条任务。</p>
 <p><strong>副作用：</strong> 读数据库；默认limit=50。</p>
 <p><strong>返回内容：</strong> jobs列表，含id/kind/target_key/status/attempts/run_after/last_source/last_error。</p>
-<p><a href="../../usage/jobs/">使用指南</a> · <a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/aitrade/cli.py#L739">实现源码</a></p>
+<p><a href="../../usage/jobs/">使用指南</a> · <a href="https://github.com/Arealtxh/AITrade/blob/dc8279da1a7b3e16eeb78ca30846dd72f7a215c7/aitrade/cli.py#L739">实现源码</a></p>
 <table>
 <thead>
 <tr>
@@ -2454,7 +2613,7 @@
 <p>同步全部有UCID的代币、合约与元数据。</p>
 <p><strong>副作用：</strong> 来源网络/免费额度/业务写入；小范围、刷新和补全均需确认。</p>
 <p><strong>返回内容：</strong> sync统计与stats；缺详情可返回4。</p>
-<p><a href="../../usage/tokens/">使用指南</a> · <a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/aitrade/cli.py#L876">实现源码</a></p>
+<p><a href="../../usage/tokens/">使用指南</a> · <a href="https://github.com/Arealtxh/AITrade/blob/dc8279da1a7b3e16eeb78ca30846dd72f7a215c7/aitrade/cli.py#L876">实现源码</a></p>
 <table>
 <thead>
 <tr>
@@ -2495,7 +2654,7 @@
 <p>按UCID读已有代币、合约、标签/链接与部署结果。</p>
 <p><strong>副作用：</strong> 读数据库，不自动采集。</p>
 <p><strong>返回内容：</strong> 代币详情字典；不存在返回非成功及说明。</p>
-<p><a href="../../usage/tokens/">使用指南</a> · <a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/aitrade/cli.py#L926">实现源码</a></p>
+<p><a href="../../usage/tokens/">使用指南</a> · <a href="https://github.com/Arealtxh/AITrade/blob/dc8279da1a7b3e16eeb78ca30846dd72f7a215c7/aitrade/cli.py#L926">实现源码</a></p>
 <table>
 <thead>
 <tr>
@@ -2518,7 +2677,7 @@
 <p>按链和合约反查UCID，可选手动登记。</p>
 <p><strong>副作用：</strong> 先读本地，未命中可联网/记额；--add在非本地来源时写手动合约。</p>
 <p><strong>返回内容：</strong> chain/address/ucid/source/stored；无UCID返回4。</p>
-<p><a href="../../usage/tokens/">使用指南</a> · <a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/aitrade/cli.py#L972">实现源码</a></p>
+<p><a href="../../usage/tokens/">使用指南</a> · <a href="https://github.com/Arealtxh/AITrade/blob/dc8279da1a7b3e16eeb78ca30846dd72f7a215c7/aitrade/cli.py#L972">实现源码</a></p>
 <table>
 <thead>
 <tr>
@@ -2553,7 +2712,7 @@
 <p>查看UCID与同地址合约的冲突。</p>
 <p><strong>副作用：</strong> 读数据库；可包含已解决项。</p>
 <p><strong>返回内容：</strong> conflicts列表。</p>
-<p><a href="../../usage/tokens/">使用指南</a> · <a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/aitrade/cli.py#L1011">实现源码</a></p>
+<p><a href="../../usage/tokens/">使用指南</a> · <a href="https://github.com/Arealtxh/AITrade/blob/dc8279da1a7b3e16eeb78ca30846dd72f7a215c7/aitrade/cli.py#L1011">实现源码</a></p>
 <table>
 <thead>
 <tr>
@@ -2576,7 +2735,7 @@
 <p>查看现有总体、原生币和链合约统计。</p>
 <p><strong>副作用：</strong> 读数据库，不刷新CMC集合。</p>
 <p><strong>返回内容：</strong> 总体与各链统计或表格。</p>
-<p><a href="../../usage/tokens/">使用指南</a> · <a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/aitrade/cli.py#L1045">实现源码</a></p>
+<p><a href="../../usage/tokens/">使用指南</a> · <a href="https://github.com/Arealtxh/AITrade/blob/dc8279da1a7b3e16eeb78ca30846dd72f7a215c7/aitrade/cli.py#L1045">实现源码</a></p>
 <table>
 <thead>
 <tr>
@@ -2599,7 +2758,7 @@
 <p>导入完整验证的本地CSV或CMC交易所钱包标签。</p>
 <p><strong>副作用：</strong> 写标签；cmc_exchange还联网/记额，本地来源需path。</p>
 <p><strong>返回内容：</strong> source/imported；测试Fixture例为1，不代表正式库数量。</p>
-<p><a href="../../usage/labels/">使用指南</a> · <a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/aitrade/cli.py#L1067">实现源码</a></p>
+<p><a href="../../usage/labels/">使用指南</a> · <a href="https://github.com/Arealtxh/AITrade/blob/dc8279da1a7b3e16eeb78ca30846dd72f7a215c7/aitrade/cli.py#L1067">实现源码</a></p>
 <table>
 <thead>
 <tr>
@@ -2634,7 +2793,7 @@
 <p>新增或替换人工标签。</p>
 <p><strong>副作用：</strong> 写manual标签，遵循当前链身份和事务互斥。</p>
 <p><strong>返回内容：</strong> node_id/label_type/source；不代表自动证据或人工黄金验收。</p>
-<p><a href="../../usage/labels/">使用指南</a> · <a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/aitrade/cli.py#L1132">实现源码</a></p>
+<p><a href="../../usage/labels/">使用指南</a> · <a href="https://github.com/Arealtxh/AITrade/blob/dc8279da1a7b3e16eeb78ca30846dd72f7a215c7/aitrade/cli.py#L1134">实现源码</a></p>
 <table>
 <thead>
 <tr>
@@ -2675,7 +2834,7 @@
 <p>查看当前链标签、有效winner和排除结论。</p>
 <p><strong>副作用：</strong> 读数据库，不联网。</p>
 <p><strong>返回内容：</strong> node_id/labels/effective/excluded/requires_confirmation，直接JSON。</p>
-<p><a href="../../usage/labels/">使用指南</a> · <a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/aitrade/cli.py#L1170">实现源码</a></p>
+<p><a href="../../usage/labels/">使用指南</a> · <a href="https://github.com/Arealtxh/AITrade/blob/dc8279da1a7b3e16eeb78ca30846dd72f7a215c7/aitrade/cli.py#L1172">实现源码</a></p>
 <table>
 <thead>
 <tr>
@@ -2704,7 +2863,7 @@
 <p>依据已有计数生成待确认标签。</p>
 <p><strong>副作用：</strong> 默认写标签；只有显式--dry-run才不保存，不自动升级为人工事实。</p>
 <p><strong>返回内容：</strong> dry_run/requires_confirmation/labels，直接JSON。</p>
-<p><a href="../../usage/labels/">使用指南</a> · <a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/aitrade/cli.py#L1195">实现源码</a></p>
+<p><a href="../../usage/labels/">使用指南</a> · <a href="https://github.com/Arealtxh/AITrade/blob/dc8279da1a7b3e16eeb78ca30846dd72f7a215c7/aitrade/cli.py#L1197">实现源码</a></p>
 <table>
 <thead>
 <tr>
@@ -2745,7 +2904,7 @@
 <p>比较同合约两个已存快照。</p>
 <p><strong>副作用：</strong> 读数据库；未同时入榜的余额差保持未知。</p>
 <p><strong>返回内容：</strong> before/after及rows等差异字段，直接JSON，以源码为准。</p>
-<p><a href="../../usage/holders/#diff">使用指南</a> · <a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/aitrade/cli.py#L1228">实现源码</a></p>
+<p><a href="../../usage/holders/#diff">使用指南</a> · <a href="https://github.com/Arealtxh/AITrade/blob/dc8279da1a7b3e16eeb78ca30846dd72f7a215c7/aitrade/cli.py#L1230">实现源码</a></p>
 <table>
 <thead>
 <tr>
@@ -2774,7 +2933,7 @@
 <p>按UCID读取各合约最新已存快照。</p>
 <p><strong>副作用：</strong> 读数据库；不重新采集、不偷偷修正历史身份。</p>
 <p><strong>返回内容：</strong> ucid/snapshots，包含来源、status、taken_at与holders，直接JSON。</p>
-<p><a href="../../usage/holders/#query">使用指南</a> · <a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/aitrade/cli.py#L1245">实现源码</a></p>
+<p><a href="../../usage/holders/#query">使用指南</a> · <a href="https://github.com/Arealtxh/AITrade/blob/dc8279da1a7b3e16eeb78ca30846dd72f7a215c7/aitrade/cli.py#L1247">实现源码</a></p>
 <table>
 <thead>
 <tr>
@@ -2797,7 +2956,7 @@
 <p>按保留数量删除旧持仓快照。</p>
 <p><strong>副作用：</strong> 删除业务历史，必须单独授权，不是只读查询。</p>
 <p><strong>返回内容：</strong> deleted_snapshots。</p>
-<p><a href="../../development/operations/">使用指南</a> · <a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/aitrade/cli.py#L1299">实现源码</a></p>
+<p><a href="../../development/operations/">使用指南</a> · <a href="https://github.com/Arealtxh/AITrade/blob/dc8279da1a7b3e16eeb78ca30846dd72f7a215c7/aitrade/cli.py#L1301">实现源码</a></p>
 <table>
 <thead>
 <tr>
@@ -2813,6 +2972,222 @@
 <td><code>int \| None</code></td>
 <td><code>None</code></td>
 <td>min=1</td>
+</tr>
+</tbody>
+</table>
+<h2 id="cluster-run">cluster run<a class="headerlink" href="#cluster-run" title="Permanent link">&para;</a></h2>
+<p>使用已有信号与持仓运行全量或指定节点闭包的增量聚类。</p>
+<p><strong>副作用：</strong> 显式写0016实体、角色及历史快照；零来源HTTP，不自动迁移。</p>
+<p><strong>返回内容：</strong> EntitySnapshot及skipped/来源as-of状态。</p>
+<p><a href="../../usage/entities/">使用指南</a> · <a href="https://github.com/Arealtxh/AITrade/blob/dc8279da1a7b3e16eeb78ca30846dd72f7a215c7/aitrade/entities/cli.py#L28">实现源码</a></p>
+<table>
+<thead>
+<tr>
+<th>参数/选项</th>
+<th>类型</th>
+<th>默认</th>
+<th>源码帮助/约束</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>--mode</td>
+<td><code>str</code></td>
+<td><code>'full'</code></td>
+<td>full或incremental</td>
+</tr>
+<tr>
+<td>--seeds</td>
+<td><code>list[str] \| None</code></td>
+<td><code>None</code></td>
+<td>完整节点ID，可重复</td>
+</tr>
+<tr>
+<td>--link-threshold</td>
+<td><code>float \| None</code></td>
+<td><code>None</code></td>
+<td>min=0, max=1</td>
+</tr>
+<tr>
+<td>--edge-min</td>
+<td><code>float \| None</code></td>
+<td><code>None</code></td>
+<td>min=0, max=1</td>
+</tr>
+<tr>
+<td>--seed</td>
+<td><code>int \| None</code></td>
+<td><code>None</code></td>
+<td>min=0</td>
+</tr>
+</tbody>
+</table>
+<h2 id="entity-show">entity show<a class="headerlink" href="#entity-show" title="Permanent link">&para;</a></h2>
+<p>读取一个实体的活动成员及合并状态。</p>
+<p><strong>副作用：</strong> 只读0016，零HTTP。</p>
+<p><strong>返回内容：</strong> 实体ID、成员、固定成员、kind及last_run_id。</p>
+<p><a href="../../usage/entities/">使用指南</a> · <a href="https://github.com/Arealtxh/AITrade/blob/dc8279da1a7b3e16eeb78ca30846dd72f7a215c7/aitrade/entities/cli.py#L91">实现源码</a></p>
+<table>
+<thead>
+<tr>
+<th>参数/选项</th>
+<th>类型</th>
+<th>默认</th>
+<th>源码帮助/约束</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>entity_id</td>
+<td><code>int</code></td>
+<td><code>必填</code></td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<h2 id="entity-merge">entity merge<a class="headerlink" href="#entity-merge" title="Permanent link">&para;</a></h2>
+<p>显式合并两个活动实体并固定成员。</p>
+<p><strong>副作用：</strong> 写0016手工约束/成员/合并审计，使默认旧快照失效；零HTTP。</p>
+<p><strong>返回内容：</strong> 操作后的实体状态；报告前须显式cluster run。</p>
+<p><a href="../../usage/entities/">使用指南</a> · <a href="https://github.com/Arealtxh/AITrade/blob/dc8279da1a7b3e16eeb78ca30846dd72f7a215c7/aitrade/entities/cli.py#L96">实现源码</a></p>
+<table>
+<thead>
+<tr>
+<th>参数/选项</th>
+<th>类型</th>
+<th>默认</th>
+<th>源码帮助/约束</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>entity_id</td>
+<td><code>int</code></td>
+<td><code>必填</code></td>
+<td>—</td>
+</tr>
+<tr>
+<td>other_id</td>
+<td><code>int</code></td>
+<td><code>必填</code></td>
+<td>—</td>
+</tr>
+<tr>
+<td>--note</td>
+<td><code>str \| None</code></td>
+<td><code>None</code></td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<h2 id="entity-split">entity split<a class="headerlink" href="#entity-split" title="Permanent link">&para;</a></h2>
+<p>把指定成员拆入新实体并固定两侧归属。</p>
+<p><strong>副作用：</strong> 写0016成员及cannot_link审计，受硬上限约束，使旧快照失效；零HTTP。</p>
+<p><strong>返回内容：</strong> 操作后的实体状态；报告前须显式cluster run。</p>
+<p><a href="../../usage/entities/">使用指南</a> · <a href="https://github.com/Arealtxh/AITrade/blob/dc8279da1a7b3e16eeb78ca30846dd72f7a215c7/aitrade/entities/cli.py#L101">实现源码</a></p>
+<table>
+<thead>
+<tr>
+<th>参数/选项</th>
+<th>类型</th>
+<th>默认</th>
+<th>源码帮助/约束</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>entity_id</td>
+<td><code>int</code></td>
+<td><code>必填</code></td>
+<td>—</td>
+</tr>
+<tr>
+<td>--nodes</td>
+<td><code>str</code></td>
+<td><code>必填</code></td>
+<td>逗号分隔节点ID</td>
+</tr>
+<tr>
+<td>--note</td>
+<td><code>str \| None</code></td>
+<td><code>None</code></td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<h2 id="entity-remove-node">entity remove-node<a class="headerlink" href="#entity-remove-node" title="Permanent link">&para;</a></h2>
+<p>显式移除并排除一个活动成员。</p>
+<p><strong>副作用：</strong> 写0016成员及exclude_node审计，使旧快照失效；零HTTP。</p>
+<p><strong>返回内容：</strong> 操作后的实体状态；报告前须显式cluster run。</p>
+<p><a href="../../usage/entities/">使用指南</a> · <a href="https://github.com/Arealtxh/AITrade/blob/dc8279da1a7b3e16eeb78ca30846dd72f7a215c7/aitrade/entities/cli.py#L110">实现源码</a></p>
+<table>
+<thead>
+<tr>
+<th>参数/选项</th>
+<th>类型</th>
+<th>默认</th>
+<th>源码帮助/约束</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>entity_id</td>
+<td><code>int</code></td>
+<td><code>必填</code></td>
+<td>—</td>
+</tr>
+<tr>
+<td>node</td>
+<td><code>str</code></td>
+<td><code>必填</code></td>
+<td>—</td>
+</tr>
+<tr>
+<td>--note</td>
+<td><code>str \| None</code></td>
+<td><code>None</code></td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<h2 id="report">report<a class="headerlink" href="#report" title="Permanent link">&para;</a></h2>
+<p>把同次公开实体快照导出五章HTML/CSV及可比基线diff。</p>
+<p><strong>副作用：</strong> 在新目录写8件文件并写0016报告元数据；零来源HTTP，不自动聚类/迁移。</p>
+<p><strong>返回内容：</strong> 报告ID、实体run、baseline、行数、路径及文件SHA。</p>
+<p><a href="../../usage/entities/">使用指南</a> · <a href="https://github.com/Arealtxh/AITrade/blob/dc8279da1a7b3e16eeb78ca30846dd72f7a215c7/aitrade/reports/cli.py#L25">实现源码</a></p>
+<table>
+<thead>
+<tr>
+<th>参数/选项</th>
+<th>类型</th>
+<th>默认</th>
+<th>源码帮助/约束</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>--out</td>
+<td><code>Path</code></td>
+<td><code>Path('reports')</code></td>
+<td>新报告的父目录</td>
+</tr>
+<tr>
+<td>--baseline</td>
+<td><code>str</code></td>
+<td><code>'latest'</code></td>
+<td>报告ID、latest或none</td>
+</tr>
+<tr>
+<td>--min-tokens</td>
+<td><code>int</code></td>
+<td><code>2</code></td>
+<td>min=2</td>
+</tr>
+<tr>
+<td>--min-supply-pct</td>
+<td><code>float</code></td>
+<td><code>0.05</code></td>
+<td>min=0, max=1</td>
 </tr>
 </tbody>
 </table>

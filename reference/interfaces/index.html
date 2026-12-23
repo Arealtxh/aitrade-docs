@@ -550,6 +550,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../../usage/entities/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  实体聚类与报告
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../usage/labels/" class="md-nav__link">
         
   
@@ -1501,7 +1528,7 @@
 </tr>
 </tbody>
 </table>
-<p><code>_run</code>转换项目异常；CLI参数解析由Typer负责，不能只靠退出数字识别根因。<a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/aitrade/cli.py">实际转换源码</a> · <a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/aitrade/core/errors.py">异常定义</a></p>
+<p><code>_run</code>转换项目异常；CLI参数解析由Typer负责，不能只靠退出数字识别根因。<a href="https://github.com/Arealtxh/AITrade/blob/dc8279da1a7b3e16eeb78ca30846dd72f7a215c7/aitrade/cli.py">实际转换源码</a> · <a href="https://github.com/Arealtxh/AITrade/blob/dc8279da1a7b3e16eeb78ca30846dd72f7a215c7/aitrade/core/errors.py">异常定义</a></p>
 <h2 id="python">内部Python调用如何理解<a class="headerlink" href="#python" title="Permanent link">&para;</a></h2>
 <p>以下为<strong>合成伪代码</strong>，说明调用关系，不是可直接复制的连接配置，也没有执行任何数据库操作：</p>
 <div class="highlight"><pre><span></span><code><span class="c1"># sessions须由已配置的引擎创建；不要在文档中填写真实连接串。</span>
@@ -1510,7 +1537,7 @@
 </code></pre></div>
 <p>services中save、collect、enqueue、sync等方法可能写库/联网；不能因Python调用方式就绕过<a href="../../development/operations/">授权边界</a>。完整方法签名、领域模型和异常自动来自源码；语义以对应功能页和测试为依据。</p>
 <h2 id="_3">后续域接口边界<a class="headerlink" href="#_3" title="Permanent link">&para;</a></h2>
-<p><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L2408">ADR-268</a>：M6在api增加查询用例薄HTTP适配，直接调queries，以真实HTTP与CLI JSON完整比较完成原TC-M6-03；M7提供通用REST。默认本机监听，远程开放同期鉴权、授权和输入校验。监控管理接口随M8–M11对应域扩展，研究add-address不自动订阅；新域可拥有自己的typed契约、Service及Repository，不增全局转发。具体监控路由/schema在阶段前冻结，本页不声明已可调用。</p>
+<p><a href="https://github.com/Arealtxh/AITrade/blob/dc8279da1a7b3e16eeb78ca30846dd72f7a215c7/docs/ADR.md#L2408">ADR-268</a>：M6在api增加查询用例薄HTTP适配，直接调queries，以真实HTTP与CLI JSON完整比较完成原TC-M6-03；M7提供通用REST。默认本机监听，远程开放同期鉴权、授权和输入校验。监控管理接口随M8–M11对应域扩展，研究add-address不自动订阅；新域可拥有自己的typed契约、Service及Repository，不增全局转发。具体监控路由/schema在阶段前冻结，本页不声明已可调用。</p>
 
 
 

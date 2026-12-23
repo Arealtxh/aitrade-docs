@@ -628,6 +628,33 @@
   
   
     <li class="md-nav__item">
+      <a href="./usage/entities/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  实体聚类与报告
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="./usage/labels/" class="md-nav__link">
         
   
@@ -1388,8 +1415,8 @@
 
 <h1 id="aitrade">AITrade：先了解能做什么<a class="headerlink" href="#aitrade" title="Permanent link">&para;</a></h1>
 <p>本站提供公开的静态技术说明，不连接业务数据库或执行页面中的命令。业务源码与历史原件仍在私有仓库，指向GitHub的源码、测试和历史SHA链接需要相应仓库权限；站内使用说明、接口参考及搜索可直接阅读。</p>
-<p>AITrade从CMC的<strong>UCID代币集合</strong>出发，解析真实部署者、保存持仓快照并维护地址标签；M4a/b及M4c1提供已有数据及录制交易的本地关联，包括充值地址复用。早期买入/Solana代付、实体聚类和项目方线索按后续阶段实现。</p>
-<p>既有M3业务事实核对基线：<code>3ccfc2bcb7eb1cb697772b8759570f92168377d7</code>（2026-10-29）。M4a/b/c1源码能力及本站构建提交：<code>27ba916de463e2d31589e60203c483b37d279852</code>；源码新增0007/0008/0009不代表正式库已升级。本地工作树预览可能包含未提交内容；检查与CI回执以最终推送提交为准。数据规模是有日期的历史结果，不是实时数据库统计。</p>
+<p>AITrade从CMC的<strong>UCID代币集合</strong>出发，解析真实部署者、保存持仓快照并维护地址标签；M4提供已有十类有界关联，M5实现实体聚类与五章线索报告。M5真实数据首报和独立质量验收尚未运行，源码能力不代表正式库已激活。</p>
+<p>既有M3业务事实核对基线：<code>3ccfc2bcb7eb1cb697772b8759570f92168377d7</code>（2026-10-29）。当前源码及本站构建提交：<code>dc8279da1a7b3e16eeb78ca30846dd72f7a215c7</code>；源码新增0007–0016不代表正式库已升级。本地工作树预览可能包含未提交内容；检查与CI回执以最终推送提交为准。数据规模是有日期的历史结果，不是实时数据库统计。</p>
 <h2 id="_1">我该从哪里读<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
@@ -1462,8 +1489,8 @@
 </tr>
 <tr>
 <td>聚类、实体、报表（M5）</td>
-<td>规划</td>
-<td>尚无完整实体和HTML/CSV报表工作流</td>
+<td>软件开发中，未质量验收</td>
+<td><a href="usage/entities/">聚类/手工修正/五章HTML与CSV及diff</a>；实际首报及50簇独立验收待执行</td>
 </tr>
 <tr>
 <td>地址关联查询与增量流程（M6）</td>
@@ -1477,7 +1504,7 @@
 </tr>
 </tbody>
 </table>
-<p>ADR-268采纳M5起域内用例、新旧共存；M8人工名单/M9实时采集/M10策略/M11通知研究终端，AI仅未来位置。见<a href="architecture/overview/">完整架构</a>，这些新域均不代表已实现。</p>
+<p>ADR-268采纳M5起域内用例、新旧共存；M8人工名单/M9实时采集/M10策略/M11通知研究终端，AI仅未来位置。见<a href="architecture/overview/">完整架构</a>，后续阶段仍属规划。</p>
 <p>软件包元数据仍可能显示<code>0.1.0</code>，里程碑版本已有<code>v0.4.0</code>；本站用Git提交核对功能，不从包版本号推断完成度。</p>
 <h2 id="_3">已发生的业务结果，不是当前重跑结果<a class="headerlink" href="#_3" title="Permanent link">&para;</a></h2>
 <p>2026-10-28正式M3激活回执记录：33,517快照、12,180,786持仓行、1,271标签、8,286,995地址；0006共15表（含Alembic版本表）。用途限内部研究。M3质量指标及许可边界详见<a href="history/">历史索引</a>，本站不重跑其成功check，也不实时读取正式库。</p>
