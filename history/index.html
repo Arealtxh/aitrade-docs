@@ -1357,369 +1357,849 @@
 </thead>
 <tbody>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/AGENTS.md">AGENTS.md</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/AGENTS.md">AGENTS.md</a></td>
 <td>现行规范</td>
 <td>唯一AI指令入口；阶段摘要有历史验收数字，不能扩大授权。</td>
 <td><a href="../development/workflow/">现行入口</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/PROJECT_HANDOFF.md">PROJECT_HANDOFF.md</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/PROJECT_HANDOFF.md">PROJECT_HANDOFF.md</a></td>
 <td>混合：当前交接/历史</td>
 <td>以最上方最新日期节为准；后续旧节的待办、授权、PID不作为当前动作。</td>
 <td><a href="../development/workflow/">现行入口</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/README.md">README.md</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/README.md">README.md</a></td>
 <td>混合：简介/入口</td>
 <td>简介是当前入口；功能范围以本站项目全貌及PROGRESS为准。</td>
 <td><a href="../">现行入口</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/01-PRD-%E9%9C%80%E6%B1%82%E6%96%87%E6%A1%A3.md">docs/01-PRD-需求文档.md</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/01-PRD-%E9%9C%80%E6%B1%82%E6%96%87%E6%A1%A3.md">docs/01-PRD-需求文档.md</a></td>
 <td>混合：需求/规划</td>
-<td>FR为需求目标；M4–M7功能尚未完成，不能把PRD全部当成已上线能力。</td>
+<td>既有FR目标和门槛保留；M8–M11只冻结业务边界，具体FR/TC阶段前补，不代表已上线。</td>
 <td><a href="../">现行入口</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/02-%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1.md">docs/02-架构设计.md</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/02-%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1.md">docs/02-架构设计.md</a></td>
 <td>混合：架构/目标</td>
-<td>分层原则仍适用；REST/信号/聚类/报表的目标模块不代表已实现。</td>
+<td>ADR-268现行业务域基线；旧M1–M4保留，新域及图中目标不代表已实现。</td>
 <td><a href="../architecture/overview/">现行入口</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/03-%E6%95%B0%E6%8D%AE%E5%BA%93%E8%AE%BE%E8%AE%A1.md">docs/03-数据库设计.md</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/03-%E6%95%B0%E6%8D%AE%E5%BA%93%E8%AE%BE%E8%AE%A1.md">docs/03-数据库设计.md</a></td>
 <td>混合：当前/未来表</td>
-<td>源码累计0001→0010，正式仅历史0006回执；观察/结果表代码不代表正式迁移。</td>
+<td>源码迁移0001–0015、23业务表声明；正式0006为历史回执，后续实体/研究关注/监控表为规划。域内所有权不等于已迁移。</td>
 <td><a href="../data/schema/">现行入口</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/04-API%E6%8E%A5%E5%8F%A3%E6%96%87%E6%A1%A3.md">docs/04-API接口文档.md</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/04-API%E6%8E%A5%E5%8F%A3%E6%96%87%E6%A1%A3.md">docs/04-API接口文档.md</a></td>
 <td>混合：当前/规划接口</td>
-<td>CLI已实现子集见自动参考；M4a/b/c1/c2本地signals按阶段提供，真实链验收/聚类/REST仍各有边界。</td>
+<td>当前CLI/Python见源码自动参考；M6查询薄HTTP/M7通用REST及M8–M11监控接口为规划，直达域内用例。</td>
 <td><a href="../reference/interfaces/">现行入口</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/05-%E6%95%B0%E6%8D%AE%E6%BA%90%E4%B8%8E%E5%A4%96%E9%83%A8%E6%8E%A5%E5%8F%A3.md">docs/05-数据源与外部接口.md</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/05-%E6%95%B0%E6%8D%AE%E6%BA%90%E4%B8%8E%E5%A4%96%E9%83%A8%E6%8E%A5%E5%8F%A3.md">docs/05-数据源与外部接口.md</a></td>
 <td>混合：协议/历史观测</td>
 <td>免费边界有效；旧额度/探针和来源计划不是新请求授权。</td>
 <td><a href="../development/operations/">现行入口</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/06-%E7%AE%97%E6%B3%95%E8%AE%BE%E8%AE%A1-%E5%85%B3%E8%81%94%E4%B8%8E%E9%A1%B9%E7%9B%AE%E6%96%B9%E8%AF%86%E5%88%AB.md">docs/06-算法设计-关联与项目方识别.md</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/06-%E7%AE%97%E6%B3%95%E8%AE%BE%E8%AE%A1-%E5%85%B3%E8%81%94%E4%B8%8E%E9%A1%B9%E7%9B%AE%E6%96%B9%E8%AF%86%E5%88%AB.md">docs/06-算法设计-关联与项目方识别.md</a></td>
 <td>混合：已实现/规划算法</td>
 <td>部署者/资金/M3标签及M4a本地规则已有实现，交易/P1与M5实体聚类按后续阶段验收。</td>
 <td><a href="../architecture/code-map/">现行入口</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/07-%E6%B5%8B%E8%AF%95%E4%B8%8E%E9%AA%8C%E8%AF%81.md">docs/07-测试与验证.md</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/07-%E6%B5%8B%E8%AF%95%E4%B8%8E%E9%AA%8C%E8%AF%81.md">docs/07-测试与验证.md</a></td>
 <td>混合：TC/验收历史</td>
 <td>TC需结合实际测试和里程碑状态；旧e2e/eval不得冒称通过。</td>
 <td><a href="../development/workflow/">现行入口</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/08-%E5%BC%80%E5%8F%91%E8%B7%AF%E7%BA%BF%E5%9B%BE%E4%B8%8E%E9%87%8C%E7%A8%8B%E7%A2%91.md">docs/08-开发路线图与里程碑.md</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/08-%E5%BC%80%E5%8F%91%E8%B7%AF%E7%BA%BF%E5%9B%BE%E4%B8%8E%E9%87%8C%E7%A8%8B%E7%A2%91.md">docs/08-开发路线图与里程碑.md</a></td>
 <td>现行路线图/历史基线</td>
 <td>M0–M3完成，M4于2026-10-30开启；M4a只覆盖本地P0，M5–M7另行指定。</td>
 <td><a href="../">现行入口</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/09-%E5%BC%80%E5%8F%91%E8%A7%84%E8%8C%83.md">docs/09-开发规范.md</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/09-%E5%BC%80%E5%8F%91%E8%A7%84%E8%8C%83.md">docs/09-开发规范.md</a></td>
 <td>现行规范</td>
 <td>保留业务质量门槛；§7.3定义主Agent与三个只读Reviewer阶段。</td>
 <td><a href="../development/workflow/">现行入口</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/10-Git%E5%B7%A5%E4%BD%9C%E6%B5%81.md">docs/10-Git工作流.md</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/10-Git%E5%B7%A5%E4%BD%9C%E6%B5%81.md">docs/10-Git工作流.md</a></td>
 <td>现行规范</td>
 <td>功能分支/检查/PR/人工确认合并规则有效，不允许直接推main。</td>
 <td><a href="../development/workflow/">现行入口</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md">docs/ADR.md</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md">docs/ADR.md</a></td>
 <td>混合：已采纳/已取代决定</td>
 <td>编号是历史记录；008旧排名范围以018取代，004 Dune计划以014本地SQL取代，当前结论在核心页说明。</td>
 <td><a href="../architecture/overview/">现行入口</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/CODEX-MIGRATION.md">docs/CODEX-MIGRATION.md</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/CODEX-MIGRATION.md">docs/CODEX-MIGRATION.md</a></td>
 <td>历史迁移记录</td>
 <td>旧工具迁移回执；AGENTS与当前交接优先，不重跑迁移。</td>
 <td><a href="../development/workflow/">现行入口</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/DOCS-PUBLISH-PLAN.md">docs/DOCS-PUBLISH-PLAN.md</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/CI-SPEED-PLAN-2026-11-19.md">docs/CI-SPEED-PLAN-2026-11-19.md</a></td>
+<td>CI 并行改进计划</td>
+<td>保留完整检查与原汇总检查名，按 lint、unit、integration 并行执行。</td>
+<td><a href="../development/workflow/">现行入口</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/DOCS-PUBLISH-PLAN.md">docs/DOCS-PUBLISH-PLAN.md</a></td>
 <td>用户授权的公开发布计划</td>
 <td>ADR-138扩展静态手册公开边界，源码仍私有，Git合并/正式库/付费另有边界；是否上线以真实Pages回执为准。</td>
 <td><a href="../development/docs/">现行入口</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/DOCS-SITE-PLAN.md">docs/DOCS-SITE-PLAN.md</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/DOCS-SITE-PLAN.md">docs/DOCS-SITE-PLAN.md</a></td>
 <td>本轮正式计划</td>
 <td>用户批准Plan v2及五项补充；验收仍须实际构建、CI和固定提交审查。</td>
 <td><a href="../development/docs/">现行入口</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/M2-ACCEPTANCE-2026-10-16.md">docs/M2-ACCEPTANCE-2026-10-16.md</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M2-ACCEPTANCE-2026-10-16.md">docs/M2-ACCEPTANCE-2026-10-16.md</a></td>
 <td>M2历史计划/验收</td>
 <td>M2已完成，旧采集/预算/恢复步骤只作固定版本追溯；不恢复claim或重跑已通过验收。</td>
 <td><a href="../usage/tokens/">现行入口</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/M2-AUTOMATIC-ACCEPTANCE-2026-10-16.md">docs/M2-AUTOMATIC-ACCEPTANCE-2026-10-16.md</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M2-AUTOMATIC-ACCEPTANCE-2026-10-16.md">docs/M2-AUTOMATIC-ACCEPTANCE-2026-10-16.md</a></td>
 <td>M2历史计划/验收</td>
 <td>M2已完成，旧采集/预算/恢复步骤只作固定版本追溯；不恢复claim或重跑已通过验收。</td>
 <td><a href="../usage/tokens/">现行入口</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/M2-FACTORY-ACTIVATION-2026-10-19.md">docs/M2-FACTORY-ACTIVATION-2026-10-19.md</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M2-FACTORY-ACTIVATION-2026-10-19.md">docs/M2-FACTORY-ACTIVATION-2026-10-19.md</a></td>
 <td>M2历史计划/验收</td>
 <td>M2已完成，旧采集/预算/恢复步骤只作固定版本追溯；不恢复claim或重跑已通过验收。</td>
 <td><a href="../usage/tokens/">现行入口</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/M2-FINAL-REPAIR-2026-10-22.md">docs/M2-FINAL-REPAIR-2026-10-22.md</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M2-FINAL-REPAIR-2026-10-22.md">docs/M2-FINAL-REPAIR-2026-10-22.md</a></td>
 <td>M2历史计划/验收</td>
 <td>M2已完成，旧采集/预算/恢复步骤只作固定版本追溯；不恢复claim或重跑已通过验收。</td>
 <td><a href="../usage/tokens/">现行入口</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/M2-FULL-ACCEPTANCE-2026-10-19.md">docs/M2-FULL-ACCEPTANCE-2026-10-19.md</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M2-FULL-ACCEPTANCE-2026-10-19.md">docs/M2-FULL-ACCEPTANCE-2026-10-19.md</a></td>
 <td>M2历史计划/验收</td>
 <td>M2已完成，旧采集/预算/恢复步骤只作固定版本追溯；不恢复claim或重跑已通过验收。</td>
 <td><a href="../usage/tokens/">现行入口</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/M2-GAP-REPAIR-2026-10-19.md">docs/M2-GAP-REPAIR-2026-10-19.md</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M2-GAP-REPAIR-2026-10-19.md">docs/M2-GAP-REPAIR-2026-10-19.md</a></td>
 <td>M2历史计划/验收</td>
 <td>M2已完成，旧采集/预算/恢复步骤只作固定版本追溯；不恢复claim或重跑已通过验收。</td>
 <td><a href="../usage/tokens/">现行入口</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/M2-IMPORT-2026-10-22.md">docs/M2-IMPORT-2026-10-22.md</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M2-IMPORT-2026-10-22.md">docs/M2-IMPORT-2026-10-22.md</a></td>
 <td>M2历史计划/验收</td>
 <td>M2已完成，旧采集/预算/恢复步骤只作固定版本追溯；不恢复claim或重跑已通过验收。</td>
 <td><a href="../usage/tokens/">现行入口</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/M2-RESUME-2026-10-19.md">docs/M2-RESUME-2026-10-19.md</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M2-RESUME-2026-10-19.md">docs/M2-RESUME-2026-10-19.md</a></td>
 <td>M2历史计划/验收</td>
 <td>M2已完成，旧采集/预算/恢复步骤只作固定版本追溯；不恢复claim或重跑已通过验收。</td>
 <td><a href="../usage/tokens/">现行入口</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/M2-RETRY-2026-10-22.md">docs/M2-RETRY-2026-10-22.md</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M2-RETRY-2026-10-22.md">docs/M2-RETRY-2026-10-22.md</a></td>
 <td>M2历史计划/验收</td>
 <td>M2已完成，旧采集/预算/恢复步骤只作固定版本追溯；不恢复claim或重跑已通过验收。</td>
 <td><a href="../usage/tokens/">现行入口</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/M2-SCOPE-2026-10-19.md">docs/M2-SCOPE-2026-10-19.md</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M2-SCOPE-2026-10-19.md">docs/M2-SCOPE-2026-10-19.md</a></td>
 <td>M2历史计划/验收</td>
 <td>M2已完成，旧采集/预算/恢复步骤只作固定版本追溯；不恢复claim或重跑已通过验收。</td>
 <td><a href="../usage/tokens/">现行入口</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/M2-STABILIZATION-2026-10-19.md">docs/M2-STABILIZATION-2026-10-19.md</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M2-STABILIZATION-2026-10-19.md">docs/M2-STABILIZATION-2026-10-19.md</a></td>
 <td>M2历史计划/验收</td>
 <td>M2已完成，旧采集/预算/恢复步骤只作固定版本追溯；不恢复claim或重跑已通过验收。</td>
 <td><a href="../usage/tokens/">现行入口</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/M2-TIMEOUT-2026-10-20.md">docs/M2-TIMEOUT-2026-10-20.md</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M2-TIMEOUT-2026-10-20.md">docs/M2-TIMEOUT-2026-10-20.md</a></td>
 <td>M2历史计划/验收</td>
 <td>M2已完成，旧采集/预算/恢复步骤只作固定版本追溯；不恢复claim或重跑已通过验收。</td>
 <td><a href="../usage/tokens/">现行入口</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/M2-TRANSITION-2026-10-19.md">docs/M2-TRANSITION-2026-10-19.md</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M2-TRANSITION-2026-10-19.md">docs/M2-TRANSITION-2026-10-19.md</a></td>
 <td>M2历史计划/验收</td>
 <td>M2已完成，旧采集/预算/恢复步骤只作固定版本追溯；不恢复claim或重跑已通过验收。</td>
 <td><a href="../usage/tokens/">现行入口</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/M2-VERIFICATION.md">docs/M2-VERIFICATION.md</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M2-VERIFICATION.md">docs/M2-VERIFICATION.md</a></td>
 <td>M2历史计划/验收</td>
 <td>M2已完成，旧采集/预算/恢复步骤只作固定版本追溯；不恢复claim或重跑已通过验收。</td>
 <td><a href="../usage/tokens/">现行入口</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/M2-VERSION-CONSISTENCY-2026-10-19.md">docs/M2-VERSION-CONSISTENCY-2026-10-19.md</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M2-VERSION-CONSISTENCY-2026-10-19.md">docs/M2-VERSION-CONSISTENCY-2026-10-19.md</a></td>
 <td>M2历史计划/验收</td>
 <td>M2已完成，旧采集/预算/恢复步骤只作固定版本追溯；不恢复claim或重跑已通过验收。</td>
 <td><a href="../usage/tokens/">现行入口</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/M3-ACCEPTANCE.md">docs/M3-ACCEPTANCE.md</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M3-ACCEPTANCE.md">docs/M3-ACCEPTANCE.md</a></td>
 <td>已完成质量验收回执</td>
 <td>成功check只按SHA复用；原失败、费用、缺证和许可边界保留。</td>
 <td><a href="../usage/holders/">现行入口</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/M3-DEFECT-FIX.md">docs/M3-DEFECT-FIX.md</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M3-DEFECT-FIX.md">docs/M3-DEFECT-FIX.md</a></td>
 <td>已实施修复计划/回执</td>
 <td>PR28已合并3ccfc2b；普通路径身份与标签互斥修复不等于审计或更正正式历史数据。</td>
 <td><a href="../usage/labels/">现行入口</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/M3-FORMAL.md">docs/M3-FORMAL.md</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M3-FORMAL.md">docs/M3-FORMAL.md</a></td>
 <td>已完成正式激活回执</td>
 <td>2026-10-28迁移及离线导入已完成；是历史证据，不是重导授权。</td>
 <td><a href="../data/schema/">现行入口</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/M3-FULL.md">docs/M3-FULL.md</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M3-FULL.md">docs/M3-FULL.md</a></td>
 <td>M3历史采集计划</td>
 <td>已冻结/消费的采集范围与费用只追溯，不恢复claim。</td>
 <td><a href="../development/operations/">现行入口</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/M3-IMPLEMENTATION.md">docs/M3-IMPLEMENTATION.md</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M3-IMPLEMENTATION.md">docs/M3-IMPLEMENTATION.md</a></td>
 <td>M3历史实施计划</td>
 <td>原实现约束与TC追溯；当前源码优先，后续决策见134/136。</td>
 <td><a href="../architecture/code-map/">现行入口</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/M3-IMPORT.md">docs/M3-IMPORT.md</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M3-IMPORT.md">docs/M3-IMPORT.md</a></td>
 <td>M3历史导入计划</td>
 <td>正式0006导入已完成；不因浏览该计划重复迁移或导入。</td>
 <td><a href="../data/schema/">现行入口</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/M3-QUALITY.md">docs/M3-QUALITY.md</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M3-QUALITY.md">docs/M3-QUALITY.md</a></td>
 <td>M3历史质量计划</td>
 <td>用于理解独立质量口径；实际终态见ACCEPTANCE，不重跑成功check。</td>
 <td><a href="../usage/holders/">现行入口</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/M3-REMEDIATION.md">docs/M3-REMEDIATION.md</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M3-REMEDIATION.md">docs/M3-REMEDIATION.md</a></td>
 <td>M3历史补救计划</td>
 <td>失败与预算继承留证，不代表当前授权补采。</td>
 <td><a href="../development/operations/">现行入口</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/PROGRESS.md">docs/PROGRESS.md</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/PROGRESS.md">docs/PROGRESS.md</a></td>
 <td>混合：当前状态/历史指标</td>
 <td>当前状态优先；下方旧排名统计和采集额度只作历史，不能恢复旧claim。</td>
 <td><a href="../">现行入口</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/archive/PROGRESS-2026-10-28-history.md">docs/archive/PROGRESS-2026-10-28-history.md</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/archive/PROGRESS-2026-10-28-history.md">docs/archive/PROGRESS-2026-10-28-history.md</a></td>
 <td>历史归档</td>
 <td>保留原阶段观测、失败和决策；旧状态/授权不能覆盖当前PROGRESS与HANDOFF。</td>
 <td><a href="../development/workflow/">现行入口</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/archive/PROGRESS-M0.md">docs/archive/PROGRESS-M0.md</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/archive/PROGRESS-M0.md">docs/archive/PROGRESS-M0.md</a></td>
 <td>历史归档</td>
 <td>保留原阶段观测、失败和决策；旧状态/授权不能覆盖当前PROGRESS与HANDOFF。</td>
 <td><a href="../development/workflow/">现行入口</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/archive/PROGRESS-M2.md">docs/archive/PROGRESS-M2.md</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/archive/PROGRESS-M2.md">docs/archive/PROGRESS-M2.md</a></td>
 <td>历史归档</td>
 <td>保留原阶段观测、失败和决策；旧状态/授权不能覆盖当前PROGRESS与HANDOFF。</td>
 <td><a href="../development/workflow/">现行入口</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/archive/PROGRESS-M3.md">docs/archive/PROGRESS-M3.md</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/archive/PROGRESS-M3.md">docs/archive/PROGRESS-M3.md</a></td>
 <td>历史归档</td>
 <td>保留原阶段观测、失败和决策；旧状态/授权不能覆盖当前PROGRESS与HANDOFF。</td>
 <td><a href="../development/workflow/">现行入口</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/M4-IMPLEMENTATION.md">docs/M4-IMPLEMENTATION.md</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/archive/PROGRESS-M4-SOURCE-2026-11-09.md">docs/archive/PROGRESS-M4-SOURCE-2026-11-09.md</a></td>
+<td>M4阶段历史归档</td>
+<td>17条已封存M4阶段状态从PROGRESS迁出，仅调整相对链接；旧预算/授权/待办不可当当前执行许可。</td>
+<td><a href="../development/workflow/">现行入口</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/archive/PROGRESS-M4-HISTORY-2026-11-18.md">docs/archive/PROGRESS-M4-HISTORY-2026-11-18.md</a></td>
+<td>M4较早阶段历史归档</td>
+<td>九条B2、Plan50–47及来源/验收旧记录原文留存；当前目标按ADR-193/195核对。</td>
+<td><a href="../development/workflow/">现行入口</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4-IMPLEMENTATION.md">docs/M4-IMPLEMENTATION.md</a></td>
 <td>现行M4分阶段计划</td>
 <td>M4a本地三信号与0007；交易/P1及正式激活分别验收，计划不扩大来源预算。</td>
 <td><a href="../usage/signals/">现行入口</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/M4B-IMPLEMENTATION.md">docs/M4B-IMPLEMENTATION.md</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4B-IMPLEMENTATION.md">docs/M4B-IMPLEMENTATION.md</a></td>
 <td>现行M4b实施计划</td>
 <td>不可变交易观察、gas/全资产首笔分离及三新信号；真实TC14/正式运行另列，零来源请求开发不扩大预算。</td>
 <td><a href="../usage/signals/#transfers">现行入口</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/M4C1-IMPLEMENTATION.md">docs/M4C1-IMPLEMENTATION.md</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4C1-IMPLEMENTATION.md">docs/M4C1-IMPLEMENTATION.md</a></td>
 <td>现行M4c1实施计划</td>
 <td>充值复用FR44/TC09、同资产24小时与CEX锚；0009功能资格、专用中介和锁内门禁，真实TC14/其余P1另列。</td>
 <td><a href="../usage/signals/#deposit-reuse">现行入口</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/M4C2-IMPLEMENTATION.md">docs/M4C2-IMPLEMENTATION.md</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4C2-IMPLEMENTATION.md">docs/M4C2-IMPLEMENTATION.md</a></td>
 <td>现行M4c2实施计划</td>
 <td>0010规范池观察与保守EVM早期买入；来源声明不当独立认证，TC14/正式规模/Solana另验收。</td>
 <td><a href="../usage/signals/#early-snipe">现行入口</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/M4C3-IMPLEMENTATION.md">docs/M4C3-IMPLEMENTATION.md</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4C3-IMPLEMENTATION.md">docs/M4C3-IMPLEMENTATION.md</a></td>
 <td>现行M4c3实施计划</td>
 <td>0011规范Solana指令观察与fee/ATA/close有向代付；调用方来源不当独立认证，真实链/正式规模/Jito另验收。</td>
 <td><a href="../usage/signals/#sol-payer">现行入口</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/M4C4-IMPLEMENTATION.md">docs/M4C4-IMPLEMENTATION.md</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4C4-IMPLEMENTATION.md">docs/M4C4-IMPLEMENTATION.md</a></td>
 <td>现行M4c4实施计划</td>
 <td>0012经典Orca同slot直接买方；固定协议profile、双入口全历史核对；Jito成员认证/真实链/正式规模另列。</td>
 <td><a href="../usage/signals/#solana-early">现行入口</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/M4D-IMPLEMENTATION.md">docs/M4D-IMPLEMENTATION.md</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4D-IMPLEMENTATION.md">docs/M4D-IMPLEMENTATION.md</a></td>
 <td>M4d原冻结设计（认证由M4d2覆盖）</td>
 <td>单地址固定Blockscout来源/预算/不可恢复claim及离线过程复核；本轮合成HTTP/临时库，真实TC14/独立质量/正式运行另列。</td>
 <td><a href="../usage/signals/#transfer-pilot">现行入口</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/M4D2-IMPLEMENTATION.md">docs/M4D2-IMPLEMENTATION.md</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4D2-IMPLEMENTATION.md">docs/M4D2-IMPLEMENTATION.md</a></td>
 <td>现行M4d2统一入口计划</td>
 <td>固定免费统一路径、online单key/日志脱敏及180保守credits；真实TC14/账户资格另验收。</td>
 <td><a href="../usage/signals/#transfer-pilot">现行入口</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/M4E-IMPLEMENTATION.md">docs/M4E-IMPLEMENTATION.md</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4E-IMPLEMENTATION.md">docs/M4E-IMPLEMENTATION.md</a></td>
 <td>现行M4e SQL首笔实施计划</td>
 <td>显式批次双口径SQL判定与回填一致性；仅开发/随机临时库，不补采或追认旧错误来源，真实TC14另验收。</td>
 <td><a href="../usage/signals/#transfers">现行入口</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/M4G-IMPLEMENTATION.md">docs/M4G-IMPLEMENTATION.md</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4G-IMPLEMENTATION.md">docs/M4G-IMPLEMENTATION.md</a></td>
 <td>M4g显式Etherscan试采计划</td>
 <td>固定Ethereum新来源/APIcall预算与首key隔离，保留严格字段；仅开发构造，真实TC14另验收。</td>
 <td><a href="../usage/signals/#transfer-pilot">现行入口</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/M4I-IMPLEMENTATION.md">docs/M4I-IMPLEMENTATION.md</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4I-IMPLEMENTATION.md">docs/M4I-IMPLEMENTATION.md</a></td>
 <td>M4i类型化传输诊断计划</td>
 <td>未来v4安全类型/cause白名单、typed归档与禁网重放；旧原件不补写，零真实来源，TC14另验收。</td>
 <td><a href="../usage/signals/#transfer-pilot">现行入口</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/M4K-IMPLEMENTATION.md">docs/M4K-IMPLEMENTATION.md</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4K-IMPLEMENTATION.md">docs/M4K-IMPLEMENTATION.md</a></td>
 <td>现行分阶段计划</td>
 <td>Ethereum官方V2工厂PairCreated/CREATE2及有界池候选；构造开发不代表真实RPC、范围完整性或独立质量通过。</td>
 <td><a href="../usage/signals/">现行入口</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/M4L-IMPLEMENTATION.md">docs/M4L-IMPLEMENTATION.md</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4L-IMPLEMENTATION.md">docs/M4L-IMPLEMENTATION.md</a></td>
 <td>现行分阶段计划</td>
 <td>M4l原始V2 Swap/双Transfer有界读取计划；构造验证，来源完整性/独立质量与真实采集分开</td>
 <td><a href="../usage/signals/">现行入口</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/M4M-IMPLEMENTATION.md">docs/M4M-IMPLEMENTATION.md</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4M-IMPLEMENTATION.md">docs/M4M-IMPLEMENTATION.md</a></td>
 <td>现行阶段计划</td>
 <td>仅V2成功过程字节包与内存重放；构造验证不认证真实链或整体M4。</td>
 <td><a href="../usage/signals/">现行入口</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/M4N-IMPLEMENTATION.md">docs/M4N-IMPLEMENTATION.md</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4N-IMPLEMENTATION.md">docs/M4N-IMPLEMENTATION.md</a></td>
 <td>现行阶段计划</td>
 <td>注入逻辑RPC的独占持久预留与安全失败前缀；不证明真实HTTP/费用或独立链质量。</td>
 <td><a href="../usage/signals/">现行入口</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/M4O-IMPLEMENTATION.md">docs/M4O-IMPLEMENTATION.md</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4O-IMPLEMENTATION.md">docs/M4O-IMPLEMENTATION.md</a></td>
 <td>现行阶段计划</td>
 <td>仅Mock开发V2单次HTTP计划/预算/typed归档与组合复核；真实免费资格/范围另确认。</td>
+<td><a href="../usage/signals/">现行入口</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4-ACCEPTANCE.md">docs/M4-ACCEPTANCE.md</a></td>
+<td>现行验收入口与历史严格口径</td>
+<td>ADR-203将十类有边界结果与M4完成分判；unavailable不计通过，旧口径留档。</td>
+<td><a href="../usage/signals/">现行入口</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4-EXISTING-DATA-RESULTS.md">docs/M4-EXISTING-DATA-RESULTS.md</a></td>
+<td>ADR-197历史现有数据报告</td>
+<td>历史三类计算和七类缺口的固定快照；当前十类验收另见本轮回执。</td>
+<td><a href="../usage/signals/">现行入口</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4-REAL-COMPUTATION-2026-11-18.md">docs/M4-REAL-COMPUTATION-2026-11-18.md</a></td>
+<td>ADR-199当前计算回执</td>
+<td>前三类当前服务全范围写读、三类局部管线验证；十类来源覆盖与整体验收仍待完成。</td>
+<td><a href="../usage/signals/">现行入口</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4-FULL-SCOPE-PLAN.md">docs/M4-FULL-SCOPE-PLAN.md</a></td>
+<td>ADR-199–201后续实施计划</td>
+<td>38,900 UCID外层全集和逐信号适用/观察分母；coverage_v1与补采仍须各自实施或授权。</td>
+<td><a href="../usage/signals/">现行入口</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4-BOUNDED-ACCEPTANCE-PLAN.md">docs/M4-BOUNDED-ACCEPTANCE-PLAN.md</a></td>
+<td>ADR-202覆盖契约实施计划，完成条件受ADR-203修订</td>
+<td>0014逐信号coverage_v1、M5只读新鲜度与十类隔离实算已完成；M4未验收。</td>
+<td><a href="../usage/signals/">现行入口</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4-BOUNDED-RESULTS-2026-11-19.md">docs/M4-BOUNDED-RESULTS-2026-11-19.md</a></td>
+<td>ADR-203当前十类实算结果</td>
+<td>38,900 UCID；六类partial/四类unavailable，结果交付不等于M4通过。</td>
+<td><a href="../usage/signals/">现行入口</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4-TARGETED-BATCH-PLAN-2026-11-19.md">docs/M4-TARGETED-BATCH-PLAN-2026-11-19.md</a></td>
+<td>ADR-204第二批双gas试采计划与实际回执</td>
+<td>单地址最多六次请求，实际三次普通交易请求后因页限partial；无完整gas首笔或数据库导入。</td>
+<td><a href="../usage/signals/">现行入口</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4-FIRST-FUNDING-PREFIX-PLAN-2026-11-19.md">docs/M4-FIRST-FUNDING-PREFIX-PLAN-2026-11-19.md</a></td>
+<td>第三批首笔前缀试采已失败封存</td>
+<td>同地址短区间双gas流，首请求连接超时、零HTTP响应；未导入或写数据库。</td>
+<td><a href="../usage/signals/">现行入口</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4-RECENT-GAS-PILOT-PLAN-2026-11-19.md">docs/M4-RECENT-GAS-PILOT-PLAN-2026-11-19.md</a></td>
+<td>ADR-207近期部署者双gas第四批试采失败封存</td>
+<td>首请求连接超时、零HTTP响应；零网络复核通过，未生成历史或写数据库。</td>
+<td><a href="../usage/signals/">现行入口</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4-BLOCKSCOUT-RECENT-PILOT-PLAN-2026-11-19.md">docs/M4-BLOCKSCOUT-RECENT-PILOT-PLAN-2026-11-19.md</a></td>
+<td>ADR-208同地址Blockscout免费三流第五批失败封存</td>
+<td>实际两次HTTP后内部流status=2未处理完；普通流33行仅局部事实，未生成完整历史或写库。</td>
+<td><a href="../usage/signals/">现行入口</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4-SOLANA-PAYER-PILOT-PLAN-2026-11-19.md">docs/M4-SOLANA-PAYER-PILOT-PLAN-2026-11-19.md</a></td>
+<td>当前UCID两笔Solana规范交易的固定离线试采提案</td>
+<td>最多五次Helius RPC和50保守credits；预算追加与来源请求均须本批批准，零数据库写入。</td>
+<td><a href="../usage/signals/">现行入口</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4-SOLANA-PAYER-PILOT-RESULT-2026-11-19.md">docs/M4-SOLANA-PAYER-PILOT-RESULT-2026-11-19.md</a></td>
+<td>已获单独批准的两笔Solana交易来源试采及只读诊断</td>
+<td>5/5响应与两条内层转账正事实；现行角色规则零证明，未导入、未成边、M4未验收。</td>
+<td><a href="../usage/signals/">现行入口</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4-SOLANA-LAUNCH-FEE-PLAN-2026-11-20.md">docs/M4-SOLANA-LAUNCH-FEE-PLAN-2026-11-20.md</a></td>
+<td>ADR-210 Pump部署交易手续费代付窄规则计划</td>
+<td>只授权离线规则与独立参考验证；真实来源、隔离导入和正式库写入仍须单独批准。</td>
+<td><a href="../usage/signals/">现行入口</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4-SOLANA-LAUNCH-FEE-OFFLINE-RESULT-2026-11-20.md">docs/M4-SOLANA-LAUNCH-FEE-OFFLINE-RESULT-2026-11-20.md</a></td>
+<td>ADR-210 两笔封存原件的本地规则回放</td>
+<td>独立参考与生产完整输出一致，合成空标签下有两条局部正边；未持久化或核验当前库身份。</td>
+<td><a href="../usage/signals/">现行入口</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4-PARTIAL-TRANSFER-ISOLATED-PLAN-2026-11-19.md">docs/M4-PARTIAL-TRANSFER-ISOLATED-PLAN-2026-11-19.md</a></td>
+<td>ADR-205隔离部分历史试算冻结计划，后续已单独批准执行</td>
+<td>第二批300条部分事件仅在固定隔离库导入并重算十类；正式库只读，实际结果见隔离试算报告。</td>
+<td><a href="../usage/signals/">现行入口</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4-PARTIAL-TRANSFER-ISOLATED-RESULT-2026-11-19.md">docs/M4-PARTIAL-TRANSFER-ISOLATED-RESULT-2026-11-19.md</a></td>
+<td>ADR-205隔离部分历史试算实际结果，M4未验收</td>
+<td>新批次ID2/300事件，十类ID39–48；新增60条单跳正边，六partial/四unavailable，正式库只读。</td>
+<td><a href="../usage/signals/">现行入口</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4-FULL-SCOPE-GAP-2026-11-19.md">docs/M4-FULL-SCOPE-GAP-2026-11-19.md</a></td>
+<td>ADR-201只读盘点及单地址试采回执</td>
+<td>EVM种子、池和行为候选缺口；单地址Etherscan试采失败封存，无完整历史或数据库导入。</td>
+<td><a href="../usage/signals/">现行入口</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4-REAL-SIGNAL-ACCEPTANCE.md">docs/M4-REAL-SIGNAL-ACCEPTANCE.md</a></td>
+<td>历史严格质量目标</td>
+<td>ADR-175/193旧七gate、七能力与十信号独立正例原义留档；现行完成判据见ADR-199。</td>
+<td><a href="../usage/signals/">现行入口</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4-SIGNAL-EVIDENCE.md">docs/M4-SIGNAL-EVIDENCE.md</a></td>
+<td>历史严格证据分层台账</td>
+<td>十信号/19TC/7gate/7最低能力分别计数，synthetic与有限真实证据分列；当前结果见ADR-199回执。</td>
+<td><a href="../usage/signals/">现行入口</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4-CLOSEOUT-PLAN.md">docs/M4-CLOSEOUT-PLAN.md</a></td>
+<td>现行验收收口草案</td>
+<td>M4收口实施计划：TC11/统一验收/具体新增资源提案，获准前不采集或执行专用验收库。</td>
+<td><a href="../usage/signals/">现行入口</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4-ACCEPTANCE-PROTOCOL.md">docs/M4-ACCEPTANCE-PROTOCOL.md</a></td>
+<td>验收证据协议草案</td>
+<td>Plan M2要求的最低非空原件/独立预期/TC及实际CI绑定；未满足不能验收。</td>
+<td><a href="../usage/signals/">现行入口</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4-SOURCE-ROUND6.md">docs/M4-SOURCE-ROUND6.md</a></td>
+<td>来源补证历史提案</td>
+<td>具体资源后获确认并有界执行；实际原件、失败及独立补证范围见ADR-163/当前HANDOFF，未宣称M4验收。</td>
+<td><a href="../usage/signals/">现行入口</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4-SOURCE-ROUND7.md">docs/M4-SOURCE-ROUND7.md</a></td>
+<td>来源补证已执行封存</td>
+<td>ADR-166/167：具体预算已获准，原31metadata完整无角色、固定五EVM未形成窗口；实际封存4f788e3e，不宣称M4验收。</td>
+<td><a href="../usage/signals/">现行入口</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4-SOURCE-ROUND8.md">docs/M4-SOURCE-ROUND8.md</a></td>
+<td>新对象已封存／结果文档收尾</td>
+<td>ADR-168：修复闭环后47/50首连接失败，Ankr连续两次停用；56五历史块已清理，无后继。新8尝试6回应，stage8封存214件；11-06恢复文档收尾，M4仍缺EVM窗口/ATA/close，不延展额度或合并。</td>
+<td><a href="../usage/signals/">现行入口</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4-SOURCE-ROUND9.md">docs/M4-SOURCE-ROUND9.md</a></td>
+<td>第九轮执行前冻结方案／实际失败已封存</td>
+<td>ADR-169：266a6b6工具、检查及独立Review闭环后已获具体授权；59连接失败、62达到4MiB未存完整块，精确拒绝分支未知。终态及费用见PROGRESS/HANDOFF，旧成功仅SHA，不据本旧方案自动续采。</td>
+<td><a href="../usage/signals/">现行入口</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4-SQL-COVERAGE.md">docs/M4-SQL-COVERAGE.md</a></td>
+<td>现行验收覆盖方案</td>
+<td>十信号synthetic随机库同RR事务二次EXPLAIN及JUnit属性解析；SQL统计与真实来源质量分列。</td>
+<td><a href="../usage/signals/">现行入口</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4-SOURCE-ROUND10.md">docs/M4-SOURCE-ROUND10.md</a></td>
+<td>第十轮已授权执行／首连接失败封存</td>
+<td>ADR-170/Plan34：用户确认后64/Helius首ConnectError，唯一checker仅失败一致、selector拒绝，65未准备；stage10封存，真实缺证不升级。</td>
+<td><a href="../usage/signals/">现行入口</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4-SOURCE-ROUND11.md">docs/M4-SOURCE-ROUND11.md</a></td>
+<td>第十一轮已授权执行／生产完整参考失败封存</td>
+<td>ADR-171/Plan35：66连接超时、69完整11请求、70连接超时；stage11保留原件，语法候选不能升级独立质量。</td>
+<td><a href="../usage/signals/">现行入口</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4-SOURCE-ROUND12.md">docs/M4-SOURCE-ROUND12.md</a></td>
+<td>第十二轮已授权执行／失败原件封存</td>
+<td>ADR-172/Plan36：用户批准后v4激活；71连接失败、72固定1024块返回RPC35，73–78未准备。终态及费用见PROGRESS/HANDOFF。</td>
+<td><a href="../usage/signals/">现行入口</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4-SOURCE-ROUND13.md">docs/M4-SOURCE-ROUND13.md</a></td>
+<td>第十三轮已具体授权／79失败终态封存</td>
+<td>ADR-173：2026-11-09用户确认后79/SVS三尝试两回应、第三HTTPError原因未知，80–83未准备；原v4与M4三项缺口保持，不能据旧方案自动续采。</td>
+<td><a href="../usage/signals/">现行入口</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4-REAL-SIGNAL-PLAN.md">docs/M4-REAL-SIGNAL-PLAN.md</a></td>
+<td>现行实施契约</td>
+<td>v4十信号门禁/首profile规则层；真实新资源仍需具体授权。</td>
+<td><a href="../usage/signals/">现行入口</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4-V5-BEHAVIOR-LOCAL-PLAN.md">docs/M4-V5-BEHAVIOR-LOCAL-PLAN.md</a></td>
+<td>v5本地behavior规则见证</td>
+<td>ADR-194：合成事实freeze/observe/audit及完整业务比对；来源恒未资格，不计真实正例或M4通过。</td>
+<td><a href="../usage/signals/">现行入口</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4-V5-RULES-LOCAL-PLAN.md">docs/M4-V5-RULES-LOCAL-PLAN.md</a></td>
+<td>v5本地六类规则见证</td>
+<td>ADR-195：合成规范事实的六类规则完整业务比对；来源与执行恒未资格，不计真实正例或M4通过。</td>
+<td><a href="../usage/signals/">现行入口</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4-EXECUTION-TRUST-PLAN.md">docs/M4-EXECUTION-TRUST-PLAN.md</a></td>
+<td>执行信任替代方案／已采纳，分阶段开发</td>
+<td>ADR-185/Plan51 v2：用户采纳免费本机隔离执行器及固定公钥；独立复审通过，离线/随机库开发获准，部署另确认。</td>
+<td><a href="../usage/signals/">现行入口</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4-LOCAL-DEPLOYMENT.md">docs/M4-LOCAL-DEPLOYMENT.md</a></td>
+<td>Plan51 C1材料核心／C2服务账本</td>
+<td>有界材料物化、固定Unix服务账本及纯初始化SQL；实际完整包与部署资格另验，不提供安装授权。</td>
+<td><a href="../usage/signals/">现行入口</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4-M1-PROVENANCE.md">docs/M4-M1-PROVENANCE.md</a></td>
+<td>历史开发方案与首次失败</td>
+<td>完整M1原件捕获、独立解析及六SELECT只读对照；首次key/info连接超时已留证，正式读取未授权。</td>
+<td><a href="../development/operations/">现行入口</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4-M1-SECOND-ATTEMPT.md">docs/M4-M1-SECOND-ATTEMPT.md</a></td>
+<td>一次例外来源计划</td>
+<td>ADR-196：旧失败逐SHA绑定后单独预留第二次CMC完整原件捕获；正式库、写库与M4通过不在本次授权。</td>
+<td><a href="../development/operations/">现行入口</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4-ROLE-POLICY-IMPLEMENTATION-2026-11-20.md">docs/M4-ROLE-POLICY-IMPLEMENTATION-2026-11-20.md</a></td>
+<td>ADR-211 角色作用域与双视图重算计划</td>
+<td>固定隔离库0015与逐资产角色；正式0006保持，未知候选不升级。</td>
+<td><a href="../usage/signals/">现行入口</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4-ROLE-RECOMPUTE-RESULT-2026-11-20.md">docs/M4-ROLE-RECOMPUTE-RESULT-2026-11-20.md</a></td>
+<td>ADR-211 隔离双视图实际重算结果</td>
+<td>20轮实际写读及逐节点差分；原始事实保留、未知不升级、M4未验收。</td>
+<td><a href="../usage/signals/">现行入口</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4-SOLANA-ISOLATED-INTAKE-PLAN-2026-11-20.md">docs/M4-SOLANA-ISOLATED-INTAKE-PLAN-2026-11-20.md</a></td>
+<td>两笔已存Solana的只读预演与固定隔离导入方案</td>
+<td>批准前计划原文封存；后经用户单独批准执行，实际结果另列，仍unavailable。</td>
+<td><a href="../usage/signals/">现行入口</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4-SOLANA-ISOLATED-INTAKE-RESULT-2026-11-20.md">docs/M4-SOLANA-ISOLATED-INTAKE-RESULT-2026-11-20.md</a></td>
+<td>两笔Solana隔离导入及双视图实际核验结果</td>
+<td>两批ID1/2、20项核验中2新18复用；各2条局部正边，覆盖仍unavailable、M4未验收。</td>
+<td><a href="../usage/signals/">现行入口</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4-REPORT-READINESS-2026-11-23.md">docs/M4-REPORT-READINESS-2026-11-23.md</a></td>
+<td>报表用途诊断与逐类最低可用条件提案</td>
+<td>仅诊断11-20封存结果，前三类正线索涉及9201个UCID；用途选择不改变ADR203验收，M5未启动。</td>
+<td><a href="../usage/signals/">现行入口</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4-FUNDING-AND-LOCAL-PAYER-2026-11-23.md">docs/M4-FUNDING-AND-LOCAL-PAYER-2026-11-23.md</a></td>
+<td>新增真实资金线索与Solana局部代付用途</td>
+<td>七目标406事件、六份完整gas，隔离十项计算完成；ADR213局部交易计量修正，M4未验收。</td>
+<td><a href="../usage/signals/">现行入口</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4-P1-SOURCE-RESULT-2026-11-23.md">docs/M4-P1-SOURCE-RESULT-2026-11-23.md</a></td>
+<td>P1免费来源与实际资金路径结果</td>
+<td>九池与SPX实际买入、充值复用两边及来源边界；局部能力不等于项目覆盖，M4未验收。</td>
+<td><a href="../usage/signals/">现行入口</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4-P2-RESULT-2026-11-23.md">docs/M4-P2-RESULT-2026-11-23.md</a></td>
+<td>P2八钱包接入及真实近额候选判定</td>
+<td>一对完整近额输入实际不匹配、三对未知；零边不代表全范围无关联，M4未验收。</td>
+<td><a href="../usage/signals/">现行入口</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4-ACCEPTANCE-2026-11-23.md">docs/M4-ACCEPTANCE-2026-11-23.md</a></td>
+<td>局部能力记录与原验收方案</td>
+<td>已由ADR217批量业务覆盖要求调整；保留局部用途与旧收尾边界，不作为M4通过依据。</td>
+<td><a href="../usage/signals/">现行入口</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4-BULK-COLLECTION-2026-11-23.md">docs/M4-BULK-COLLECTION-2026-11-23.md</a></td>
+<td>M4批量业务覆盖主线与首批部署者计划</td>
+<td>先P0资金转账、后P1，首批固定100新Ethereum部署者；记录实际输入与UCID覆盖，M4未验收。</td>
+<td><a href="../usage/signals/">现行入口</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4-CLOSEOUT-2026-11-25.md">docs/M4-CLOSEOUT-2026-11-25.md</a></td>
+<td>封存数据集中采用与M4验收计划</td>
+<td>先核最终来源清单和隔离分组导入，再依P0至P2缺口完成十类用途与覆盖验收；M4未验收。</td>
+<td><a href="../usage/signals/">现行入口</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4-SEED-PERFORMANCE-2026-11-25.md">docs/M4-SEED-PERFORMANCE-2026-11-25.md</a></td>
+<td>集中分析种子查询优化计划</td>
+<td>避免按链提前展开；须新旧完整结果对照、真实PG边界测试和当前规则SHA重算，不改变验收门槛。</td>
+<td><a href="../usage/signals/">现行入口</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4-P0-CROSSCHAIN-HOLDERS-2026-11-25.md">docs/M4-P0-CROSSCHAIN-HOLDERS-2026-11-25.md</a></td>
+<td>P0其它链部署者与未观察持有人补采计划</td>
+<td>固定Avalanche与Ethereum双组名单和共享免费硬限，当前分析完成前只保存文件；token先核字段能力，不冒称完整历史或M4验收。</td>
+<td><a href="../usage/signals/">现行入口</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4-P0-POLYGON-ARBITRUM-2026-11-25.md">docs/M4-P0-POLYGON-ARBITRUM-2026-11-25.md</a></td>
+<td>P0两条Etherscan免费链有界补采</td>
+<td>固定单Key/usage门禁/900GET与双链锚，查询凭据不落盘、只准已审独立来源进程并行；两来源终态后集中采用，未验收。</td>
+<td><a href="../usage/signals/">现行入口</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4-P0-CURRENT-RESULT-2026-11-25.md">docs/M4-P0-CURRENT-RESULT-2026-11-25.md</a></td>
+<td>P0六项集中分析实际结果与补采状态</td>
+<td>六项读回及当前覆盖完成，CSV各38900 UCID；Etherscan首请求超时、其它补采仍运行，正线索不作完整覆盖或M4验收。</td>
+<td><a href="../usage/signals/">现行入口</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4-P0-TOKEN-LOGS-2026-11-25.md">docs/M4-P0-TOKEN-LOGS-2026-11-25.md</a></td>
+<td>P0标准ERC20日志及逐笔回执补充计划</td>
+<td>父正常终态后核实际余额和共同旧锚，双方向日志及显式成功receipt才可计完整token；离线准备不冒称启动。</td>
+<td><a href="../usage/signals/">现行入口</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4-P0-SUPPLEMENT-2026-11-25.md">docs/M4-P0-SUPPLEMENT-2026-11-25.md</a></td>
+<td>P0补充来源终态集中采用计划</td>
+<td>仅追加固定隔离库，链地址与事件身份区分、gas复用及双首笔资格分计；终态清单和实际授权另核，M4未验收。</td>
+<td><a href="../usage/signals/">现行入口</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4-P0-ARBITRUM-OPTIMISM-2026-11-25.md">docs/M4-P0-ARBITRUM-OPTIMISM-2026-11-25.md</a></td>
+<td>P0免费Blockscout两链备用采集计划</td>
+<td>v1三公开请求后因本地目录形状不兼容安全停，0地址；原件及失败保持，新批另按后续计划，不推断付费。</td>
+<td><a href="../usage/signals/">现行入口</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4-P0-INDEPENDENT-2026-11-25.md">docs/M4-P0-INDEPENDENT-2026-11-25.md</a></td>
+<td>变更P0输入的原表独立规则核对计划</td>
+<td>一次只读RR原表与种子资格导出，旧标准库参考先封存再全字段比较；13构造适配不作真实一致性证明。</td>
+<td><a href="../usage/signals/">现行入口</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4-P0-ARBITRUM-OPTIMISM-FOLLOWUP-2026-11-25.md">docs/M4-P0-ARBITRUM-OPTIMISM-FOLLOWUP-2026-11-25.md</a></td>
+<td>P0两链未请求新批与legacy实际Free许可核实</td>
+<td>保留旧失败及1500整预留，modules/参数适配后以明确目录及实际Free响应核许可；新1500/30kcredits、原总量与截止不增。</td>
+<td><a href="../usage/signals/">现行入口</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4-P0-BLOCKSCOUT-RESULT-2026-11-25.md">docs/M4-P0-BLOCKSCOUT-RESULT-2026-11-25.md</a></td>
+<td>P0两链新批实际硬停、局部采用与最终独立核对</td>
+<td>22请求/22响应后账户余额矛盾硬停，仅1份OP部分历史300事件隔离采用；最终输入和独立参考默认值修复按实际回执分列。</td>
+<td><a href="../usage/signals/">现行入口</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4-MINIMUM-USE-PROPOSAL-2026-11-25.md">docs/M4-MINIMUM-USE-PROPOSAL-2026-11-25.md</a></td>
+<td>M4逐类最低用途与仅本次本地门禁已采纳</td>
+<td>用户明确采纳61版本；下文保留原提案时点，当前采用结果与最终收尾回执另列，partial/未知/旧false保持。</td>
+<td><a href="../usage/signals/">现行入口</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4-ACCEPTANCE-RESULT-2026-11-25.md">docs/M4-ACCEPTANCE-RESULT-2026-11-25.md</a></td>
+<td>M4有界用途验收采用结果（ADR-227）</td>
+<td>20项真实写读与统一新鲜度、本地质量及用户定案分列；仅本次M4本地门禁替代云端成功，正式/合并/M5边界保持。</td>
+<td><a href="../usage/signals/">现行入口</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4-P1-BULK-PLAN-2026-12-02.md">docs/M4-P1-BULK-PLAN-2026-12-02.md</a></td>
+<td>P1同一9万预算前置池创建与配套RPC（ADR-265）</td>
+<td>同一90000/新增0/原截止保持；前置日总50000/16000/16000/8000，原6075消费全继承。独立执行Code后v2在10:01开始新增HTTP，6125尝试快照中Routescan102越过旧100停点；当前capturing，失败保留，完整验收待终态。</td>
+<td><a href="../usage/signals/">现行入口</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4-P1-NEW-SCOPE-PLAN-2026-12-02.md">docs/M4-P1-NEW-SCOPE-PLAN-2026-12-02.md</a></td>
+<td>P1新差集与免费成本计划（ADR-261，仅提案）</td>
+<td>推荐74单目标池与437签名、新5961免费HTTP及8550保守credits；当前累计171626/新增0，双目标1池暂缓、437签名全纳入，旧收口/失败/未知保持，来源未授权。</td>
+<td><a href="../usage/signals/">现行入口</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4-P1-CLOSEOUT-ACCEPTANCE-2026-12-02.md">docs/M4-P1-CLOSEOUT-ACCEPTANCE-2026-12-02.md</a></td>
+<td>P1本轮有界补采阶段收口已采纳（ADR-260）</td>
+<td>用户明确采纳3133固定提案；三类partial及充值延期、Sol缺口和失败未知保留，不代表全部P1 FR完成，不授权P2/M5、正式写库或合并。</td>
+<td><a href="../usage/signals/">现行入口</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4-P1-CLOSEOUT-PROPOSAL-2026-12-02.md">docs/M4-P1-CLOSEOUT-PROPOSAL-2026-12-02.md</a></td>
+<td>已采纳通知及3133版本提案原文</td>
+<td>本轮有界补采收口已采纳；下方保留提案时点的未收口/若采纳历史，当前结果以采纳记录为准。</td>
+<td><a href="../usage/signals/">现行入口</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4-P1-CONCENTRATED-BATCH-2026-12-01.md">docs/M4-P1-CONCENTRATED-BATCH-2026-12-01.md</a></td>
+<td>P1集中批终态、69份采用与早买587边（ADR-255–259）</td>
+<td>三批终态，69窗口全回放/隔离采用481–549；early双视图各587边412候选，新增47/旧540八字段保持，最终20/正式after以终态回执核实；P1未收口。</td>
+<td><a href="../usage/signals/">现行入口</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4-P1-ACTIVE-HINTS-2026-12-01.md">docs/M4-P1-ACTIVE-HINTS-2026-12-01.md</a></td>
+<td>P1活跃提示来源与隔离采用完成（ADR-251–254）</td>
+<td>新42获批/累计147502，42HTTP取得21局部交易并合并采用；Sol双视图136边185候选，一条见证更新/其余135八字段保持，正式只读、P1未收口。</td>
+<td><a href="../usage/signals/">现行入口</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4-CEX-SCOPE-REPAIR-2026-11-30.md">docs/M4-CEX-SCOPE-REPAIR-2026-11-30.md</a></td>
+<td>同链CEX标签恢复与依赖信号修复结果（ADR-250）</td>
+<td>已有来源证明51地址60标签，隔离五类双视图重算及20项完整字段核对；共同资助control41189，309资金源未知保留，无新增采集或正式连接。</td>
+<td><a href="../usage/signals/">现行入口</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4-P1-EXPANSION-2026-11-26.md">docs/M4-P1-EXPANSION-2026-11-26.md</a></td>
+<td>现行P1扩采任务</td>
+<td>有界验收后的真实输入扩展；旧失败和预算不恢复，P2/M5后置。</td>
+<td><a href="../usage/signals/">现行入口</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4-P1-BACKGROUND-2026-11-29.md">docs/M4-P1-BACKGROUND-2026-11-29.md</a></td>
+<td>P1后台批受控封存与早买/Sol采用结果（ADR-239–241）</td>
+<td>39250尝试终态、750封存；1088份安全隔离采用，早买540/Sol135边，统一核验仍局部，充值延期、P1未收口。</td>
+<td><a href="../usage/signals/">现行入口</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4-P1-TARGETED-PLAN-2026-11-30.md">docs/M4-P1-TARGETED-PLAN-2026-11-30.md</a></td>
+<td>P1定向缺口离线盘点与小批资源提案（ADR-242）</td>
+<td>旧原件编码与请求记录分列；固定64早买提示、400免费HTTP仅提案，尚无新预算/执行授权，Sol先评估离线适配。</td>
+<td><a href="../usage/signals/">现行入口</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4-P1-QUALIFICATION-2026-11-27.md">docs/M4-P1-QUALIFICATION-2026-11-27.md</a></td>
+<td>P1资格核查与5000免费批实际结果（ADR-237–238）</td>
+<td>800首轮用途核查及9357早买候选；获批5000后3944尝试硬停，73份隔离采用、early2/Sol17边，局部覆盖与旧预留保持。</td>
+<td><a href="../usage/signals/">现行入口</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4-P1-TARGETED-2026-11-27.md">docs/M4-P1-TARGETED-2026-11-27.md</a></td>
+<td>P1新批次及全范围缺口（ADR-235）</td>
+<td>明确新增2000免费查询/今日16:30UTC；21early及60Sol新目标，已采/资格/旧计划/未知母集分列，不冒称全量。</td>
+<td><a href="../usage/signals/">现行入口</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4-P1-CONTEXT-2026-11-27.md">docs/M4-P1-CONTEXT-2026-11-27.md</a></td>
+<td>P1原件上下文细查（ADR-234）</td>
+<td>仅封存原件核直接买方及ATA/退款门槛；零新来源或数据库操作，不放宽规则、不复用跨日预算。</td>
+<td><a href="../usage/signals/">现行入口</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4-P1-NEXT-COLLECTION-2026-11-26.md">docs/M4-P1-NEXT-COLLECTION-2026-11-26.md</a></td>
+<td>现行P1第五批结果及前置记录（ADR-232–233）</td>
+<td>明确增4000/累计100000；本批1227请求/54份全隔离采用，P1新增7条fee线索，仍partial；旧预留不退款、P2/M5后置。</td>
+<td><a href="../usage/signals/">现行入口</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M5-MODULE-PLAN.md">docs/M5-MODULE-PLAN.md</a></td>
+<td>历史：架构路线已被ADR-268取代</td>
+<td>旧ADR-267正文保留；全局services中心、目录/迁移及M6监控已取代，新开发读DOMAIN-ARCHITECTURE。</td>
+<td><a href="../architecture/overview/">现行入口</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/DOMAIN-ARCHITECTURE.md">docs/DOMAIN-ARCHITECTURE.md</a></td>
+<td>现行：已采纳的目标架构</td>
+<td>ADR-268：M1–M4保留，M5起业务域用例；十项完整基线/M5–M11路线及兼容边界，采纳不代表实现/验收/新资源授权。</td>
+<td><a href="../architecture/overview/">现行入口</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/M4-P1-BULK-ADOPTION-2026-12-07.md">docs/M4-P1-BULK-ADOPTION-2026-12-07.md</a></td>
+<td>P1活动批隔离采用与增量验证完成（ADR-269）</td>
+<td>614提交/四run及统一20项实际OS0；156目标超限暂缓/局部未知保持，正式只读，不恢复来源或放宽工作预算，全部P1需求及M5不自动完成。</td>
 <td><a href="../usage/signals/">现行入口</a></td>
 </tr>
 </tbody>
@@ -1733,478 +2213,676 @@
 </thead>
 <tbody>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L5">ADR-001 · Python + PostgreSQL 单机部署（2026-10-13，已采纳）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L5">ADR-001 · Python + PostgreSQL 单机部署（2026-10-13，已采纳）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L8">ADR-002 · 只用免费数据源，路由表配置多个来源（2026-10-13，已采纳）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L8">ADR-002 · 只用免费数据源，路由表配置多个来源（2026-10-13，已采纳）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L11">ADR-003 · 范围限定为 EVM + Solana（2026-10-13，已采纳）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L11">ADR-003 · 范围限定为 EVM + Solana（2026-10-13，已采纳）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L14">ADR-004 · 重量级的历史交易关联分析在 Dune 上用 SQL 完成（2026-10-13，已采纳）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L14">ADR-004 · 重量级的历史交易关联分析在 Dune 上用 SQL 完成（2026-10-13，已采纳）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L18">ADR-005 · 节点 ID 格式（2026-10-13，已采纳）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L18">ADR-005 · 节点 ID 格式（2026-10-13，已采纳）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L21">ADR-006 · 用 PostgreSQL 表做任务队列（2026-10-13，已采纳）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L21">ADR-006 · 用 PostgreSQL 表做任务队列（2026-10-13，已采纳）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L24">ADR-007 · 边权用 noisy-OR 合成，同一种信号内部取最大值（2026-10-13，已采纳）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L24">ADR-007 · 边权用 noisy-OR 合成，同一种信号内部取最大值（2026-10-13，已采纳）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L27">ADR-008 · 代币以 CMC UCID 为唯一主键（2026-10-13，已采纳）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L27">ADR-008 · 代币以 CMC UCID 为唯一主键（2026-10-13，已采纳）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L32">ADR-009 · GitHub 版本控制与分支工作流（2026-10-13，已采纳）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L32">ADR-009 · GitHub 版本控制与分支工作流（2026-10-13，已采纳）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L35">ADR-010 · 标签来源合规与 CMC 代币元数据的使用（2026-10-13，已采纳）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L35">ADR-010 · 标签来源合规与 CMC 代币元数据的使用（2026-10-13，已采纳）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L41">ADR-011 · 本机开发数据库用原生 PostgreSQL 16（2026-10-13，已采纳）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L41">ADR-011 · 本机开发数据库用原生 PostgreSQL 16（2026-10-13，已采纳）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L48">ADR-012 · creation 的兜底来源从「RPC 二分查找」改为「Blockscout 日志/creator 接口」（2026-10-13，已采纳）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L48">ADR-012 · creation 的兜底来源从「RPC 二分查找」改为「Blockscout 日志/creator 接口」（2026-10-13，已采纳）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L59">ADR-013 · 移除 Moralis，holders 的备选源改用 Ankr（2026-10-13，已采纳）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L59">ADR-013 · 移除 Moralis，holders 的备选源改用 Ankr（2026-10-13，已采纳）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L67">ADR-014 · 移除 Dune；重量级关联信号改在本机 PostgreSQL 上算（2026-10-13，已采纳）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L67">ADR-014 · 移除 Dune；重量级关联信号改在本机 PostgreSQL 上算（2026-10-13，已采纳）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L83">ADR-015 · 持仓源：base/arbitrum/polygon 改用 Ankr 单源；Blockscout 只保留 ethereum/optimism（2026-10-13，已采纳）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L83">ADR-015 · 持仓源：base/arbitrum/polygon 改用 Ankr 单源；Blockscout 只保留 ethereum/optimism（2026-10-13，已采纳）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L96">ADR-016 · creation 缺口的降级策略与验收口径（2026-10-13，已采纳；<strong>「bsc/base/avalanche 先不找源」这一决策已被 ADR-019 取代</strong> —— 三条链 2026-10-14 补上了源；<code>resolve_status</code> 的四态与「降级线索只进 <code>evidence</code>」照旧）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L96">ADR-016 · creation 缺口的降级策略与验收口径（2026-10-13，已采纳；<strong>「bsc/base/avalanche 先不找源」这一决策已被 ADR-019 取代</strong> —— 三条链 2026-10-14 补上了源；<code>resolve_status</code> 的四态与「降级线索只进 <code>evidence</code>」照旧）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L116">ADR-017 · 「前 N 名」以 CMC 实际有排名的币为准（2026-10-14，已采纳；<strong>决策部分已被 ADR-018 取代</strong>，事实部分仍成立）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L116">ADR-017 · 「前 N 名」以 CMC 实际有排名的币为准（2026-10-14，已采纳；<strong>决策部分已被 ADR-018 取代</strong>，事实部分仍成立）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L128">ADR-018 · 分析范围 = CMC 全部有 UCID 的代币，不采集排名和市值（2026-10-14，已采纳，取代 ADR-017 的决策部分）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L128">ADR-018 · 分析范围 = CMC 全部有 UCID 的代币，不采集排名和市值（2026-10-14，已采纳，取代 ADR-017 的决策部分）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L145">ADR-019 · creation 补源定案：bsc/base 走归档 RPC 二分，avalanche 另加 Routescan（2026-10-14，<strong>已采纳</strong>；<strong>决策部分取代 ADR-016 的「先不找源」</strong>，ADR-016 的 <code>resolve_status</code> 降级语义仍然成立）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L145">ADR-019 · creation 补源定案：bsc/base 走归档 RPC 二分，avalanche 另加 Routescan（2026-10-14，<strong>已采纳</strong>；<strong>决策部分取代 ADR-016 的「先不找源」</strong>，ADR-016 的 <code>resolve_status</code> 降级语义仍然成立）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L170">ADR-020 · 已核验工厂创建事件作为内部 CREATE 的独立证据路径（2026-10-15，已采纳；默认关闭）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L170">ADR-020 · 已核验工厂创建事件作为内部 CREATE 的独立证据路径（2026-10-15，已采纳；默认关闭）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L190">ADR-021 · Solana 首笔资金倒序按完整 slot 窗口翻页（2026-10-16，离线开发采用，线上验收独立授权）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L190">ADR-021 · Solana 首笔资金倒序按完整 slot 窗口翻页（2026-10-16，离线开发采用，线上验收独立授权）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L205">ADR-022 · Solana 首笔资金升序按完整 slot 窗口读取（2026-10-16，已采纳）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L205">ADR-022 · Solana 首笔资金升序按完整 slot 窗口读取（2026-10-16，已采纳）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L226">ADR-023 · M2 改为全自动证据验收（2026-10-16，已采纳）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L226">ADR-023 · M2 改为全自动证据验收（2026-10-16，已采纳）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L240">ADR-024 · OP 交易优先免费 Blockscout，内部创建使用显式 CREATE trace（2026-10-16，修复采用）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L240">ADR-024 · OP 交易优先免费 Blockscout，内部创建使用显式 CREATE trace（2026-10-16，修复采用）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L248">ADR-025 · 顶层 CREATE 独立验收加入地址推导，归档状态另列（2026-10-16，实施采用）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L248">ADR-025 · 顶层 CREATE 独立验收加入地址推导，归档状态另列（2026-10-16，实施采用）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L258">ADR-026 · M2 全范围只读采集与可恢复自动验收（2026-10-16，准备实现，未在线启动）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L258">ADR-026 · M2 全范围只读采集与可恢复自动验收（2026-10-16，准备实现，未在线启动）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L272">ADR-027 · 冻结全量旁路的缺口分类与有界补源（2026-10-19，用户授权执行）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L272">ADR-027 · 冻结全量旁路的缺口分类与有界补源（2026-10-19，用户授权执行）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L282">ADR-028 · 用逐目标历史代码 profile 约束工厂事件启用（2026-10-19，实施采用）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L282">ADR-028 · 用逐目标历史代码 profile 约束工厂事件启用（2026-10-19，实施采用）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L290">ADR-029 · 固定版本对的兼容复用与全量交接（2026-10-19，用户授权准备）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L290">ADR-029 · 固定版本对的兼容复用与全量交接（2026-10-19，用户授权准备）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L298">ADR-030 · 暂停采集后修复归因、关键证据与续采可靠性（2026-10-19，用户授权执行）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L298">ADR-030 · 暂停采集后修复归因、关键证据与续采可靠性（2026-10-19，用户授权执行）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L312">ADR-031 · 续采修复的证据复用、批量查询与运行稳定性（2026-10-19，用户要求执行）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L312">ADR-031 · 续采修复的证据复用、批量查询与运行稳定性（2026-10-19，用户要求执行）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L323">ADR-032 · four.meme 专项延期，保留全部分母与质量门槛（2026-10-19，用户确认采用）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L323">ADR-032 · four.meme 专项延期，保留全部分母与质量门槛（2026-10-19，用户确认采用）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L329">ADR-033 · 时间额度用尽后的独立续采与祖先锁（2026-10-20，用户要求继续采集）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L329">ADR-033 · 时间额度用尽后的独立续采与祖先锁（2026-10-20，用户要求继续采集）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L339">ADR-034 · 清理代理握手遗留连接，固定版本交接保持原额度（2026-10-20，按用户排障指令实施）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L339">ADR-034 · 清理代理握手遗留连接，固定版本交接保持原额度（2026-10-20，按用户排障指令实施）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L349">ADR-035 · v5 追加 43,200 来源任务秒并独立续采（2026-10-21，用户已确认）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L349">ADR-035 · v5 追加 43,200 来源任务秒并独立续采（2026-10-21，用户已确认）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L357">ADR-036 · 全量完成后的缺口审计与独立证据修复（2026-10-22，按用户继续指令实施）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L357">ADR-036 · 全量完成后的缺口审计与独立证据修复（2026-10-22，按用户继续指令实施）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L365">ADR-037 · 固定1,047条临时错误的一次补采（2026-10-22，用户已确认）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L365">ADR-037 · 固定1,047条临时错误的一次补采（2026-10-22，用户已确认）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L375">ADR-038 · 已验收M2结果备份、预演及离线幂等入库（2026-10-22，用户已授权）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L375">ADR-038 · 已验收M2结果备份、预演及离线幂等入库（2026-10-22，用户已授权）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L385">ADR-039 · M3离线实现及完整性/自动验收边界（2026-10-22，用户指定进入M3）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L385">ADR-039 · M3离线实现及完整性/自动验收边界（2026-10-22，用户指定进入M3）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L395">ADR-040 · M3独立榜单与固定区块余额自动核对（2026-10-22，继续开发）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L395">ADR-040 · M3独立榜单与固定区块余额自动核对（2026-10-22，继续开发）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L401">ADR-041 · 独立RPC传输失败后的冻结续验与费用继承（2026-10-22，用户已确认）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L401">ADR-041 · 独立RPC传输失败后的冻结续验与费用继承（2026-10-22，用户已确认）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L409">ADR-042 · 官方储备基准先冻结、生产标签独立评分（2026-10-22，用户已确认执行）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L409">ADR-042 · 官方储备基准先冻结、生产标签独立评分（2026-10-22，用户已确认执行）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L417">ADR-043 · CEX大文件流式解析与固定失败父阶段续验（2026-10-23，用户已确认执行）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L417">ADR-043 · CEX大文件流式解析与固定失败父阶段续验（2026-10-23，用户已确认执行）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L427">ADR-044 · Vaulta明确JSON方言与完整参考复用（2026-10-23，用户已确认执行一次）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L427">ADR-044 · Vaulta明确JSON方言与完整参考复用（2026-10-23，用户已确认执行一次）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L437">ADR-045 · Solana公钥严格校验与CMC归档输入审计（2026-10-23，离线完成）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L437">ADR-045 · Solana公钥严格校验与CMC归档输入审计（2026-10-23，离线完成）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L447">ADR-046 · M3全量原始持仓的独立本地会话（2026-10-23）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L447">ADR-046 · M3全量原始持仓的独立本地会话（2026-10-23）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L458">ADR-047 · 同区块余额修复与固定20的独立来源（2026-10-23）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L458">ADR-047 · 同区块余额修复与固定20的独立来源（2026-10-23）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L466">ADR-048 · 免费RPC约束与双侧规范区块重估（2026-10-23，用户已确认一次范围）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L466">ADR-048 · 免费RPC约束与双侧规范区块重估（2026-10-23，用户已确认一次范围）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L478">ADR-049 · 双侧有界扩展、窗口内重取与合约存在性诊断（2026-10-23，用户已确认一次范围）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L478">ADR-049 · 双侧有界扩展、窗口内重取与合约存在性诊断（2026-10-23，用户已确认一次范围）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L492">ADR-050 · 全量续采的公开配置绑定与缺口盘点（2026-10-26）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L492">ADR-050 · 全量续采的公开配置绑定与缺口盘点（2026-10-26）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L500">ADR-051 · 缺失余额的确定性拒绝与固定两币调用上下文诊断（2026-10-26）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L500">ADR-051 · 缺失余额的确定性拒绝与固定两币调用上下文诊断（2026-10-26）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L512">ADR-052 · 零供应量与未知供应量分开校验（2026-10-26）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L512">ADR-052 · 零供应量与未知供应量分开校验（2026-10-26）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L518">ADR-053 · 复用生产归档候选的有界同区块补采（2026-10-26）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L518">ADR-053 · 复用生产归档候选的有界同区块补采（2026-10-26）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L526">ADR-054 · Optimism权限失败后离线准备六链剩余范围（2026-10-26）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L526">ADR-054 · Optimism权限失败后离线准备六链剩余范围（2026-10-26）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L536">ADR-055 · CEX原文保真复核与缺失OKX输入的独立只读范围（2026-10-26）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L536">ADR-055 · CEX原文保真复核与缺失OKX输入的独立只读范围（2026-10-26）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L548">ADR-056 · CMC平台币元数据与网络名的离线歧义审计（2026-10-26）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L548">ADR-056 · CMC平台币元数据与网络名的离线歧义审计（2026-10-26）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L556">ADR-057 · 当前补采未终态时准备互斥的下一批候选草案（2026-10-26）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L556">ADR-057 · 当前补采未终态时准备互斥的下一批候选草案（2026-10-26）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L564">ADR-058 · 按用户整体推进指令实施有界后续执行与缺口分诊（2026-10-26）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L564">ADR-058 · 按用户整体推进指令实施有界后续执行与缺口分诊（2026-10-26）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L574">ADR-059 · 固定20限流后保留跨目标来源冷却（2026-10-26）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L574">ADR-059 · 固定20限流后保留跨目标来源冷却（2026-10-26）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L580">ADR-060 · 独立生产标签候选的有界完整快照取证（2026-10-26）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L580">ADR-060 · 独立生产标签候选的有界完整快照取证（2026-10-26）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L590">ADR-061 · 完整公开标签原件的离线保真盘点（2026-10-26）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L590">ADR-061 · 完整公开标签原件的离线保真盘点（2026-10-26）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L598">ADR-062 · 补采终态与候选覆盖缺口的离线量化（2026-10-27）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L598">ADR-062 · 补采终态与候选覆盖缺口的离线量化（2026-10-27）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L606">ADR-063 · 按用户调整采用有效采集口径，保留完整性与独立质量（2026-10-27）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L606">ADR-063 · 按用户调整采用有效采集口径，保留完整性与独立质量（2026-10-27）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L614">ADR-064 · Spellbook固定提交地址原件的有界研究取得（2026-10-27）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L614">ADR-064 · Spellbook固定提交地址原件的有界研究取得（2026-10-27）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L622">ADR-065 · 用户确认新增核心储备钱包验收，原100长尾基准单列（2026-10-27）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L622">ADR-065 · 用户确认新增核心储备钱包验收，原100长尾基准单列（2026-10-27）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L630">ADR-066 · 公开标签原件完整解析与显式链范围（2026-10-27）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L630">ADR-066 · 公开标签原件完整解析与显式链范围（2026-10-27）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L636">ADR-067 · 固定20余8项续验与已验证非守恒合约的原始余额比较（2026-10-27）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L636">ADR-067 · 固定20余8项续验与已验证非守恒合约的原始余额比较（2026-10-27）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L642">ADR-068 · 固定20余三项定向续验与免注册标签来源（2026-10-27）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L642">ADR-068 · 固定20余三项定向续验与免注册标签来源（2026-10-27）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L650">ADR-069 · 固定20候选覆盖与跨目标冷却调度修复（2026-10-27）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L650">ADR-069 · 固定20候选覆盖与跨目标冷却调度修复（2026-10-27）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L658">ADR-070 · 有限超时前缀复核与精确守恒代码的独立完整余额证明（2026-10-27）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L658">ADR-070 · 有限超时前缀复核与精确守恒代码的独立完整余额证明（2026-10-27）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L670">ADR-071 · 生产钱包控制关系研究与有效标签的保真接入（2026-10-27，开发中）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L670">ADR-071 · 生产钱包控制关系研究与有效标签的保真接入（2026-10-27，开发中）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L678">ADR-072 · 固定20已17通过后两项有界批量及区块调度修复（2026-10-27，开发中）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L678">ADR-072 · 固定20已17通过后两项有界批量及区块调度修复（2026-10-27，开发中）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L686">ADR-073 · 免费RPC批量吞吐限制后的机构分批与节奏（2026-10-27，开发中）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L686">ADR-073 · 免费RPC批量吞吐限制后的机构分批与节奏（2026-10-27，开发中）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L695">ADR-074 · 固定hash双机构余额按确定顺序交替读取（2026-10-27，开发中）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L695">ADR-074 · 固定hash双机构余额按确定顺序交替读取（2026-10-27，开发中）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L702">ADR-075 · 完整生产标签池的七链代码核验与EOA规范化（2026-10-27）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L702">ADR-075 · 完整生产标签池的七链代码核验与EOA规范化（2026-10-27）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L713">ADR-076 · 用户确认剩余两币600秒窗口的新有界续验（2026-10-27）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L713">ADR-076 · 用户确认剩余两币600秒窗口的新有界续验（2026-10-27）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L718">ADR-077 · 两币独立全局前50余量证明（2026-10-27，用户已确认）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L718">ADR-077 · 两币独立全局前50余量证明（2026-10-27，用户已确认）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L728">ADR-078 · 精确钱包控制关系与独立公司标签分离（2026-10-27，开发中）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L728">ADR-078 · 精确钱包控制关系与独立公司标签分离（2026-10-27，开发中）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L736">ADR-079 · 从已审核生产钱包工厂事件发现地址（2026-10-27，研究中）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L736">ADR-079 · 从已审核生产钱包工厂事件发现地址（2026-10-27，研究中）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L742">ADR-080 · 工厂事件的区间补全与只读候选筛选（2026-10-27，准备中）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L742">ADR-080 · 工厂事件的区间补全与只读候选筛选（2026-10-27，准备中）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L750">ADR-081 · 既有免费Ankr的Base历史事件（2026-10-27，准备中）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L750">ADR-081 · 既有免费Ankr的Base历史事件（2026-10-27，准备中）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L756">ADR-082 · 来源完整候选池的批筛选与直接控制复核（2026-10-27）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L756">ADR-082 · 来源完整候选池的批筛选与直接控制复核（2026-10-27）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L764">ADR-083 · 完整控制者池的已支持Routescan链独立名称（2026-10-27）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L764">ADR-083 · 完整控制者池的已支持Routescan链独立名称（2026-10-27）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L770">ADR-084 · Routescan专用名称接口的独立可用性核验（2026-10-28）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L770">ADR-084 · Routescan专用名称接口的独立可用性核验（2026-10-28）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L778">ADR-085 · 全部已封存持仓的中性钱包发现池（2026-10-28）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L778">ADR-085 · 全部已封存持仓的中性钱包发现池（2026-10-28）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L784">ADR-086 · OLI官方SDK免key原始声明接口的完整控制者池核验（2026-10-28）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L784">ADR-086 · OLI官方SDK免key原始声明接口的完整控制者池核验（2026-10-28）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L792">ADR-087 · OLI真实单页上限100及新claim承接原范围（2026-10-28）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L792">ADR-087 · OLI真实单页上限100及新claim承接原范围（2026-10-28）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L798">ADR-088 · 第二独立MIT账户标签快照的六链完整原件（2026-10-28）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L798">ADR-088 · 第二独立MIT账户标签快照的六链完整原件（2026-10-28）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L806">ADR-089 · CryptoLabel免注册完整控制者池的独立标签（2026-10-28）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L806">ADR-089 · CryptoLabel免注册完整控制者池的独立标签（2026-10-28）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L814">ADR-090 · 未完成匿名控制者读取与额外网络标签（2026-10-28）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L814">ADR-090 · 未完成匿名控制者读取与额外网络标签（2026-10-28）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L820">ADR-091 · 区分名称未收录与接口不可用，完整控制者专名取证（2026-10-28）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L820">ADR-091 · 区分名称未收录与接口不可用，完整控制者专名取证（2026-10-28）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L828">ADR-092 · Routescan正式名称的严格离线接入（2026-10-28）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L828">ADR-092 · Routescan正式名称的严格离线接入（2026-10-28）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L834">ADR-093 · 原生币余额排行的中性账户发现来源（2026-10-28）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L834">ADR-093 · 原生币余额排行的中性账户发现来源（2026-10-28）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L842">ADR-094 · 匿名PublicAML的声明来源和身份轴先验核验（2026-10-28）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L842">ADR-094 · 匿名PublicAML的声明来源和身份轴先验核验（2026-10-28）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L852">ADR-095 · 用户允许免费注册来源及Vike完整控制者取证（2026-10-28）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L852">ADR-095 · 用户允许免费注册来源及Vike完整控制者取证（2026-10-28）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L862">ADR-096 · 原生地址发现的Ankr可选合约参数仅一次能力核验（2026-10-28）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L862">ADR-096 · 原生地址发现的Ankr可选合约参数仅一次能力核验（2026-10-28）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L868">ADR-097 · 官方免费统一网关的五链原生账户发现（2026-10-28）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L868">ADR-097 · 官方免费统一网关的五链原生账户发现（2026-10-28）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L878">ADR-098 · 原生发现池的完整直接控制核验（2026-10-28）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L878">ADR-098 · 原生发现池的完整直接控制核验（2026-10-28）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L886">ADR-099 · Vike真实链内标签及独立排行榜发现（2026-10-28）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L886">ADR-099 · Vike真实链内标签及独立排行榜发现（2026-10-28）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L894">ADR-100 · BA实体查询的免费范围、链选择和准备边界（2026-10-28）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L894">ADR-100 · BA实体查询的免费范围、链选择和准备边界（2026-10-28）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L904">ADR-101 · Surf免注册完整控制者批量声明（2026-10-28）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L904">ADR-101 · Surf免注册完整控制者批量声明（2026-10-28）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L912">ADR-102 · Surf失败大批次的固定四分协议隔离（2026-10-28）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L912">ADR-102 · Surf失败大批次的固定四分协议隔离（2026-10-28）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L918">ADR-103 · 原完整控制者七链交易原件的中性钱包发现（2026-10-28）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L918">ADR-103 · 原完整控制者七链交易原件的中性钱包发现（2026-10-28）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L926">ADR-104 · 真实调用限流后仅承接未发送控制者矩阵（2026-10-28）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L926">ADR-104 · 真实调用限流后仅承接未发送控制者矩阵（2026-10-28）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L932">ADR-105 · 无状态代码hash筛选的协议核验（2026-10-28）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L932">ADR-105 · 无状态代码hash筛选的协议核验（2026-10-28）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L940">ADR-106 · 完整原Polygon持仓来源组的有界代码hash筛选（2026-10-28）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L940">ADR-106 · 完整原Polygon持仓来源组的有界代码hash筛选（2026-10-28）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L946">ADR-107 · 批量筛选的单项传输容错及原总额扣减（2026-10-28）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L946">ADR-107 · 批量筛选的单项传输容错及原总额扣减（2026-10-28）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L954">ADR-108 · 历史状态不可用的失败保留及已读hash规范性补证（2026-10-28）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L954">ADR-108 · 历史状态不可用的失败保留及已读hash规范性补证（2026-10-28）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L960">ADR-109 · MetaSuites官方开源客户端的免费声明契约研究（2026-10-28）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L960">ADR-109 · MetaSuites官方开源客户端的免费声明契约研究（2026-10-28）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L968">ADR-110 · GitHub公开JSON协议头的失败隔离（2026-10-28）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L968">ADR-110 · GitHub公开JSON协议头的失败隔离（2026-10-28）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L974">ADR-111 · 需用户自行取得的Arkham免费试用只作准备（2026-10-28）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L974">ADR-111 · 需用户自行取得的Arkham免费试用只作准备（2026-10-28）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L982">ADR-112 · 原Polygon全来源hash候选统一直接控制核验（2026-10-28）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L982">ADR-112 · 原Polygon全来源hash候选统一直接控制核验（2026-10-28）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L988">ADR-113 · Arkham银行卡限制终结及DefiLlama公开契约核验（2026-10-28）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L988">ADR-113 · Arkham银行卡限制终结及DefiLlama公开契约核验（2026-10-28）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L996">ADR-114 · DefiLlama固定Git原件未取得项的一次剩余额度承接（2026-10-28）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L996">ADR-114 · DefiLlama固定Git原件未取得项的一次剩余额度承接（2026-10-28）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L1000">ADR-115 · BA明确免费Ethereum标签接口的完整原64来源查询准备（2026-10-28）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L1000">ADR-115 · BA明确免费Ethereum标签接口的完整原64来源查询准备（2026-10-28）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L1008">ADR-116 · BA来源未收录完整33组的免费BSC声明范围（2026-10-28）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L1008">ADR-116 · BA来源未收录完整33组的免费BSC声明范围（2026-10-28）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L1016">ADR-117 · 已取得全部规范hash的中性代码类别盘点（2026-10-28）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L1016">ADR-117 · 已取得全部规范hash的中性代码类别盘点（2026-10-28）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L1022">ADR-118 · Vike全时段对手方的新中性发现入口（2026-10-28）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L1022">ADR-118 · Vike全时段对手方的新中性发现入口（2026-10-28）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L1030">ADR-119 · 新对手方全池标签统一查询准备（2026-10-28）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L1030">ADR-119 · 新对手方全池标签统一查询准备（2026-10-28）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L1038">ADR-120 · 新离线核对器使用规范请求身份比较查询参数（2026-10-28）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L1038">ADR-120 · 新离线核对器使用规范请求身份比较查询参数（2026-10-28）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L1042">ADR-121 · 新全时段对手方完整来源池的直接控制证明（2026-10-28）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L1042">ADR-121 · 新全时段对手方完整来源池的直接控制证明（2026-10-28）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L1048">ADR-122 · PublicAML原矩阵仅未发送63项的单项失败隔离（2026-10-28）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L1048">ADR-122 · PublicAML原矩阵仅未发送63项的单项失败隔离（2026-10-28）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L1054">ADR-123 · GoldRush无卡免费试用的原控制者链内标签准备（2026-10-28）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L1054">ADR-123 · GoldRush无卡免费试用的原控制者链内标签准备（2026-10-28）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L1062">ADR-124 · GoldRush契约仅未完成原件的一次父额度承接（2026-10-28）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L1062">ADR-124 · GoldRush契约仅未完成原件的一次父额度承接（2026-10-28）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L1066">ADR-125 · PublicAML完整ETH未收录22组的免费BSC声明（2026-10-28）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L1066">ADR-125 · PublicAML完整ETH未收录22组的免费BSC声明（2026-10-28）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L1072">ADR-126 · GoldRush原矩阵仅未发送63项及父额度扣减（2026-10-28）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L1072">ADR-126 · GoldRush原矩阵仅未发送63项及父额度扣减（2026-10-28）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L1076">ADR-127 · GoldRush标签字段缺失终态及Mobula独立实体协议核验（2026-10-28）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L1076">ADR-127 · GoldRush标签字段缺失终态及Mobula独立实体协议核验（2026-10-28）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L1082">ADR-128 · 按现有免费源覆盖缺口选择完整ChainLabel来源链组（2026-10-28）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L1082">ADR-128 · 按现有免费源覆盖缺口选择完整ChainLabel来源链组（2026-10-28）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L1090">ADR-129 · 已配置ChainLabel单key环境键名兼容（2026-10-28）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L1090">ADR-129 · 已配置ChainLabel单key环境键名兼容（2026-10-28）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L1094">ADR-130 · ChainLabel原来源组仅未发8项的父预算承接（2026-10-28）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L1094">ADR-130 · ChainLabel原来源组仅未发8项的父预算承接（2026-10-28）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L1098">ADR-131 · ChainLabel链内公司和钱包角色的严格离线接入（2026-10-28）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L1098">ADR-131 · ChainLabel链内公司和钱包角色的严格离线接入（2026-10-28）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L1106">ADR-132 · M3约定质量门槛全部通过，正式激活单列（2026-10-28）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L1106">ADR-132 · M3约定质量门槛全部通过，正式激活单列（2026-10-28）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L1114">ADR-133 · M3封存产物的离线导入准备与临时库全量预演（2026-10-28）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L1114">ADR-133 · M3封存产物的离线导入准备与临时库全量预演（2026-10-28）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L1122">ADR-134 · 用户确认M3正式迁移、内部研究导入与长期备份（2026-10-28）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L1122">ADR-134 · 用户确认M3正式迁移、内部研究导入与长期备份（2026-10-28）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L1132">ADR-135 · 主 Agent 自动组织三阶段 Subagent Review（2026-10-29，用户确认采用）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L1132">ADR-135 · 主 Agent 自动组织三阶段 Subagent Review（2026-10-29，用户确认采用）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L1142">ADR-136 · M3当前链身份边界及标签事务互斥（2026-10-29，已采纳）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L1142">ADR-136 · M3当前链身份边界及标签事务互斥（2026-10-29，已采纳）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L1150">ADR-137 · 内部中文技术手册与只读文档构建（2026-10-29，用户确认采用）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L1150">ADR-137 · 内部中文技术手册与只读文档构建（2026-10-29，用户确认采用）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L1156">ADR-138 · 用户授权公开静态手册与Pages发布（2026-10-29，用户确认采用）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L1156">ADR-138 · 用户授权公开静态手册与Pages发布（2026-10-29，用户确认采用）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L1164">ADR-139 · 开启M4，先交付本地P0及可追溯结果（2026-10-30，已采纳）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L1164">ADR-139 · 开启M4，先交付本地P0及可追溯结果（2026-10-30，已采纳）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L1178">ADR-140 · M4b交易观察批次与gas口径（2026-10-30，已采纳）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L1178">ADR-140 · M4b交易观察批次与gas口径（2026-10-30，已采纳）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L1188">ADR-141 · M4c1充值地址复用与专用角色（2026-10-30，已采纳）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L1188">ADR-141 · M4c1充值地址复用与专用角色（2026-10-30，已采纳）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L1196">ADR-142 · M4c2显式池子观察与保守早期买入（2026-10-31，已采纳）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L1196">ADR-142 · M4c2显式池子观察与保守早期买入（2026-10-31，已采纳）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L1204">ADR-143 · M4c3显式Solana交易观察与有向代付（2026-11-02，已采纳）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L1204">ADR-143 · M4c3显式Solana交易观察与有向代付（2026-11-02，已采纳）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L1214">ADR-144 · M4c4 Solana同slot早期直接买方（2026-11-02，已采纳）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L1214">ADR-144 · M4c4 Solana同slot早期直接买方（2026-11-02，已采纳）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L1224">ADR-145 · M4d地址交易试采与离线过程复核（2026-11-02，已采纳）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L1224">ADR-145 · M4d地址交易试采与离线过程复核（2026-11-02，已采纳）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L1234">ADR-146 · M4d2统一Blockscout入口与凭据隔离（2026-11-02，已采纳）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L1234">ADR-146 · M4d2统一Blockscout入口与凭据隔离（2026-11-02，已采纳）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L1242">ADR-147 · 单地址真实试采与条件临时库闭环（2026-11-02，已采纳）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L1242">ADR-147 · 单地址真实试采与条件临时库闭环（2026-11-02，已采纳）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L1254">ADR-148 · M4e本地SQL首笔判定与显式回填（2026-11-02，已采纳）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L1254">ADR-148 · M4e本地SQL首笔判定与显式回填（2026-11-02，已采纳）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L1262">ADR-149 · M4f同目标新单次试采及失败前置门禁（2026-11-03，已采纳）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L1262">ADR-149 · M4f同目标新单次试采及失败前置门禁（2026-11-03，已采纳）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L1272">ADR-150 · M4g显式Etherscan免费Ethereum试采入口（2026-11-03，已采纳）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L1272">ADR-150 · M4g显式Etherscan免费Ethereum试采入口（2026-11-03，已采纳）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L1280">ADR-151 · M4h显式Etherscan单次试采及传输失败封存（2026-11-03，已采纳）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L1280">ADR-151 · M4h显式Etherscan单次试采及传输失败封存（2026-11-03，已采纳）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L1292">ADR-152 · M4i未来试采的类型化传输诊断（2026-11-03，已采纳）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L1292">ADR-152 · M4i未来试采的类型化传输诊断（2026-11-03，已采纳）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L1300">ADR-153 · M4j新v4单地址来源到条件SQL的实际闭环（2026-11-03，已采纳）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L1300">ADR-153 · M4j新v4单地址来源到条件SQL的实际闭环（2026-11-03，已采纳）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L1312">ADR-154 · M4k官方V2工厂事件与有界池候选（2026-11-03，已采纳）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L1312">ADR-154 · M4k官方V2工厂事件与有界池候选（2026-11-03，已采纳）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L1320">ADR-155 · M4l官方V2原始Swap与直接买方窗口（2026-11-03，已采纳）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L1320">ADR-155 · M4l官方V2原始Swap与直接买方窗口（2026-11-03，已采纳）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L1328">ADR-156 · M4m有界V2观察包与离线重放（2026-11-04，已采纳）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L1328">ADR-156 · M4m有界V2观察包与离线重放（2026-11-04，已采纳）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L1336">ADR-157 · M4n持久逻辑RPC预留与失败前缀（2026-11-04，已采纳）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L1336">ADR-157 · M4n持久逻辑RPC预留与失败前缀（2026-11-04，已采纳）</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L1342">ADR-158 · M4o单次V2 HTTP计划及组合复核（2026-11-04，已采纳）</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L1342">ADR-158 · M4o单次V2 HTTP计划及组合复核（2026-11-04，已采纳）</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L1348">ADR-159 · M4持续推进至验收（2026-11-04，已采纳）</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L1356">ADR-160 · M4真实格式与独立原件适配（2026-11-04，已采纳）</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L1368">ADR-161 · M4固定候选完整块与追加计划修订工具（2026-11-05，开发方案已采纳，21执行待确认）</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L1374">ADR-162 · M4免费独立来源第六轮准备（2026-11-05，开发提案，新增真实资源未授权）</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L1380">ADR-163 · 第六轮实际封存与Swap topic修复（2026-11-05，已采纳）</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L1390">ADR-164 · M4 v3有限原件门禁组合（2026-11-05，已采纳，实施中）</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L1400">ADR-165 · M4第七轮有限免费补证准备（2026-11-05，已采纳设计，真实资源未授权）</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L1406">ADR-166 · 第七轮实际资源授权与metadata空lookup兼容（2026-11-05，已采纳）</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L1645">ADR-186 · 文档CI固定浏览器镜像</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L1656">ADR-185补充 · C3固定角色与持久执行许可</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L1660">ADR-185补充 · C4可审部署包与跨实例准入</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L1669">ADR-185补充 · E1离线服务导出接线</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L1673">ADR-185补充 · E2来源与本地服务业务接线</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L1677">ADR-185补充 · E3显式多profile执行版本</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L1681">ADR-185补充 · E4四profile来源与消费后业务核验</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L1687">ADR-185补充 · E5A behavior独立完整规则输出</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L1692">ADR-185补充 · E5B四资金/转账独立参考与时间严格校验</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L1698">ADR-185补充 · E5C Solana代付独立参考</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L1705">ADR-185补充 · E5D双链early_snipe独立参考</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L1711">ADR-187 · 七类规则的显式本地任务协议（2026-11-12，实施采用）</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L1719">ADR-188 · 十一类固定任务的服务版本与完整执行闭包（2026-11-12，实施采用）</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L1727">ADR-189 · 声明事实投影与十一profile消费后业务审计（2026-11-12，实施采用）</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L1873">ADR-206 · CI 完整测试按类型并行（2026-11-19，已采纳）</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L2043">ADR-227 · 采纳十类有界最低用途及仅本次M4的本地质量门禁（2026-11-25）</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L2055">ADR-228 · 有界验收后继续扩大P1真实业务输入（2026-11-26）</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L2063">ADR-229 · P1成功来源补缺流及未请求池窗、部署者交易（2026-11-26）</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L2073">ADR-230 · 用户明确追加2000请求继续P1缺口采集（2026-11-26）</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L2085">ADR-231 · 明确追加2000免费请求及延长新批截止至12:30（2026-11-26）</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L2095">ADR-232 · 先完成P1采集入口与差集准备，再申请新预算（2026-11-26）</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L2103">ADR-233 · 用户批准P1第五批4000免费请求及100000累计预留（2026-11-26）</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L2111">ADR-234 · P1先区分原件上下文与规则门槛，再决定新采集（2026-11-27）</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L2117">ADR-235 · 用户批准今日2000免费查询并要求说明P1全量差距（2026-11-27）</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L2125">ADR-236 · P1完整潜在母集与实际请求分层盘点（2026-11-27）</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L2133">ADR-237 · P1先核候选用途资格，再形成可采请求差集（2026-11-27）</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L2143">ADR-238 · 用户批准P1资格后5000次免费查询（2026-11-27）</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L2152">ADR-239 · P1后台来源队列与30天充值观察准备（2026-11-29）</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L2161">ADR-240 · 用户批准P1后台40000次免费批并已启动（2026-11-29）</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L2169">ADR-241 · 延期充值广泛采集，结束当前批次并优先早买与Sol（2026-11-30）</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L2179">ADR-242 · P1定向补缺先核旧原件与请求，形成小批资源提案（2026-11-30）</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L2188">ADR-243 · 用户批准新400次早买小批（2026-11-30）</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L2199">ADR-244 · Solana已有jsonParsed原件的零新增采集离线适配评估（2026-11-30）</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L2209">ADR-245 · 249条Solana raw候选先做已采用对账，成功不重复计算（2026-11-30）</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L2217">ADR-246 · 新Solana16钱包/500次小批先准备名单与默认dry入口（2026-11-30）</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L2227">ADR-247 · 旧Solana缺对象日志只做一次有限追溯，事实与候选排除分开（2026-11-30）</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L2235">ADR-248 · 以两钱包近期局部窗口替代不可证明全局未请求的500次方案（2026-11-30，仅提案）</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L2242">ADR-249 · 用户明确新增50次免费Solana近期窗口试采（2026-11-30）</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L2250">ADR-260 · P1本轮有界补采阶段收口已采纳（2026-12-02）</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L2256">ADR-259 · 接续后台终态，69局部窗口隔离采用及新增47早买线索（2026-12-02）</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L2262">ADR-258 · 收工仍保持后台：排除失败gate归属池，仅15未发送池独立继续（2026-12-01）</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L2273">ADR-257 · 用户收工后继续独立后台，复用新提示固定另16未请求池（2026-12-01）</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L2284">ADR-256 · 6227获批后用户要求尽量利用免费来源，扩大同名单未启动集中批（2026-12-01）</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L2292">ADR-255 · 用户采纳集中后台方案，冻结1874早买差集及新6227免费HTTP整批提案（2026-12-01）</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L2300">ADR-254 · 用户批准剩余42次，21笔局部交易合并采用并替换一条Sol最强见证（2026-12-01）</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L2308">ADR-253 · 复用已核活跃提示准备剩余21签名，共块去重后新42次仅提案（2026-12-01）</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L2316">ADR-252 · 用户批准活跃差集新10次，四份局部历史合并采用及Sol双视图核算（2026-12-01）</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L2324">ADR-251 · 从已有近期提示选择Solana交易差集，先缩小新资源提案（2026-12-01）</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L2332">ADR-250 · 先恢复可证明同链CEX标签，再修正共同资助及依赖信号（2026-11-30）</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L2342">ADR-261 · P1新历史范围差集与免费成本计划，未授权来源（2026-12-02）</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L2352">ADR-262 · P1统一后台批采改造与整轮离线测算（2026-12-02）</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L2360">ADR-263 · P1整轮9万免费请求与跨日窗口已确认（2026-12-02）</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L2368">ADR-264 · P1同一9万预算提前首次启动（2026-12-02）</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L2376">ADR-265 · 同一9万预算前置池创建和配套RPC（2026-12-02）</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L2384">ADR-266 · 同一P1活动异常分类修正与仅待办续采（2026-12-04）</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L2394">ADR-267 · 已有数据首报、业务模块与后续监控接口（2026-12-07，已采纳）</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L2408">ADR-268 · 业务域模块化架构与阶段边界（2026-12-07，已采纳）</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L2426">ADR-269 · P1 活动批隔离采用与增量验证（2026-12-07，执行范围已确认）</a></td>
 </tr>
 </tbody>
 </table>

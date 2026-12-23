@@ -1075,7 +1075,7 @@
   <a href="#_3" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        一条功能如何追踪
+        采纳后的完整目标
       </span>
     </span>
   </a>
@@ -1086,7 +1086,18 @@
   <a href="#_4" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        为什么按层拆分
+        域职责、路线与所有权
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        一条功能如何追踪
       </span>
     </span>
   </a>
@@ -1358,7 +1369,7 @@
   <a href="#_3" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        一条功能如何追踪
+        采纳后的完整目标
       </span>
     </span>
   </a>
@@ -1369,7 +1380,18 @@
   <a href="#_4" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        为什么按层拆分
+        域职责、路线与所有权
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        一条功能如何追踪
       </span>
     </span>
   </a>
@@ -1395,65 +1417,96 @@
 
 <h1 id="_1">架构与调用流程<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h1>
 <h2 id="_2">当前系统如何工作<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
-<pre class="mermaid"><code>flowchart LR
-    CLI[CLI操作入口] --&gt; S[services业务编排]
-    CLI --&gt; Q[jobs任务队列]
-    Q --&gt; W[worker与handlers]
-    W --&gt; S
-    S --&gt; A[analysis解析与持仓规则]
-    A --&gt; R[SourceRouter与来源协议]
-    S --&gt; R
-    R --&gt; H[HTTP/限流/免费额度/适配器]
-    S --&gt; D[(PostgreSQL)]
-    Q --&gt; D</code></pre>
-<p>查询可以直接读取已存结果；采集则通过队列与路由，产生可追溯的状态和证据。REST、关联信号、聚类及报表的目标架构不等于当前存在的运行入口。</p>
-<h2 id="_3">一条功能如何追踪<a class="headerlink" href="#_3" title="Permanent link">&para;</a></h2>
-<p>以持仓为例，先从<a href="../../usage/holders/#query">使用方法</a>确认读取已有快照；沿页面进入实现时序、HolderService、snapshot/holders表，再到存储测试和ADR。站点的目录结构按读者问题排列，源码仍保留现有目录组织。</p>
+<p>以下为源码调查基线a7ba19e的主要路径，旧M1–M4保留；不把目标目录当已实现能力。</p>
+<pre class="mermaid"><code>flowchart TB
+  CLI[现有 CLI 与 scripts] --&gt; S[现有 services]
+  CLI --&gt; Q[jobs 队列 / worker / handlers]
+  Q --&gt; S
+  CLI -.部分直接只读SQL.-&gt; DB[(PostgreSQL)]
+  S --&gt; A[analysis 解析 / 持仓]
+  A --&gt; R[来源协议 / SourceRouter]
+  S --&gt; R
+  R --&gt; H[sources / core HTTP、限流、额度]
+  H --&gt; X[外部数据源]
+  S --&gt; DB
+  CLI --&gt; M4[M4本地SignalService]
+  DB --&gt; M4
+  M4 --&gt; C[已有信号规则与SQL]
+  C --&gt; O[边 / 代币关系 / 运行与覆盖]
+  O --&gt; DB
+  S --&gt; F[原件 / 证据 / 回执]</code></pre>
+<p>解析/持仓可通过来源协议取数；M4 signals run只用已存输入、零HTTP。现有CLI有少量直接只读查询/纯计算校验，这些保留，不为统一风格改造。services共237个Python文件，其中202个M2/M3/M4前缀；新目标业务包尚未创建。deploy/m4-local材料不证明通用实时监控已部署。</p>
+<h2 id="_3">采纳后的完整目标<a class="headerlink" href="#_3" title="Permanent link">&para;</a></h2>
+<p><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L2408">ADR-268</a>采纳按业务域组织的模块化单体，局部取代<a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L2394">ADR-267</a>。单仓库单服务器，可按域独立进程；各域拥有Service/Models/Repository/Engine/Rules/Worker，按功能创建，不预建空框架。</p>
+<pre class="mermaid"><code>flowchart TB
+  ENTRY[CLI / REST / 域内 Worker]
+  ENTRY --&gt; E[entities]
+  ENTRY --&gt; R[reports]
+  ENTRY --&gt; Q[queries]
+  ENTRY --&gt; W[watchlist]
+  ENTRY --&gt; I[indexer]
+  ENTRY --&gt; M[monitoring]
+  ENTRY --&gt; N[notifications]
+  E --&gt; OLD[旧M1–M4公开读取 / 必要只读兼容桥]
+  R --&gt; E
+  Q --&gt; E
+  Q --&gt; R
+  W -.目标与配置.-&gt; I
+  W -.目标分组.-&gt; M
+  I -.持久事实及状态事件.-&gt; M
+  M --&gt; E
+  M -.标准监控信号.-&gt; N
+  N --&gt; C[后续通知渠道]
+  AI[未来新闻 / 市场 / 金融 / AI消费者]
+  AI -.公开查询.-&gt; Q
+  AI -.标准信号.-&gt; M
+  INFRA[按需共享 core / sources / DB连接 / jobs / PostgreSQL / 证据设施]</code></pre>
+<p>实线为主要调用依赖，虚线为数据/事件协作；共享设施不是业务中心。M1–M4现有services不主动迁移，新业务CLI/API/Worker直达对应域用例，不加全局转发；queries也不成为全部模块的必经入口。</p>
+<h2 id="_4">域职责、路线与所有权<a class="headerlink" href="#_4" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
 <tr>
-<th>层</th>
-<th>当前职责</th>
-<th>入口</th>
+<th>域/阶段</th>
+<th>职责与边界</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>输出</td>
-<td>参数、输出、退出码</td>
-<td>cli.py</td>
+<td>M5 entities / reports</td>
+<td>聚类、项目方、跨币、控筹及五章节HTML/CSV/diff；首报用已有数据，partial/stale/as-of保留</td>
 </tr>
 <tr>
-<td>业务</td>
-<td>查询/采集编排、事务、身份与标签</td>
-<td>services/</td>
+<td>M6 queries</td>
+<td>研究查询与增量；研究关注不自动变监控订阅。仅查询薄HTTP适配保留原TC-M6-03真实比较</td>
 </tr>
 <tr>
-<td>任务</td>
-<td>队列领取、worker、处理器和状态</td>
-<td>jobs/</td>
+<td>M7 api</td>
+<td>通用REST，直接调域公开用例，远程开放同期鉴权/授权/校验</td>
 </tr>
 <tr>
-<td>解析与规则</td>
-<td>部署者、类型、持仓覆盖、标签优先级</td>
-<td>analysis/</td>
+<td>M8 watchlist</td>
+<td>人工/批量目标、分组启停移除及审计；新发现地址不自动加入</td>
 </tr>
 <tr>
-<td>适配与基础设施</td>
-<td>来源协议、HTTP、重试、路由、限流/额度</td>
-<td>sources/、core/</td>
+<td>M9 indexer</td>
+<td>实时采集解析、补读/去重/确认/重组及事实</td>
 </tr>
 <tr>
-<td>数据与模型</td>
-<td>ORM、迁移、统一领域模型</td>
-<td>db/、models/、migrations/</td>
+<td>M10 monitoring</td>
+<td>地址/组绑定多策略，同份事实复用，保存评估与标准信号</td>
+</tr>
+<tr>
+<td>M11 notifications及研究终端</td>
+<td>告警/投递/重试/去重/更正、监控历史查询和人工研究</td>
 </tr>
 </tbody>
 </table>
-<h2 id="_4">为什么按层拆分<a class="headerlink" href="#_4" title="Permanent link">&para;</a></h2>
-<p>来源适配器不写业务库；命令与任务复用services；分析依赖路由协议，不直接散落HTTP请求；表和统一模型减少不同链/来源字段差异。当前使用Python＋PostgreSQL单机，队列也存PG，避免额外Redis/Celery运维。</p>
-<p>未来重量级关联信号选择本机SQL，旧Dune方案已被替代，不能按历史ADR-004重新接入。依据：<a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L5">ADR-001</a>、<a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L8">ADR-002</a>、<a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L21">ADR-006</a>、<a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L67">ADR-014</a>。</p>
-<p><a href="../code-map/">模块与主要测试地图</a> · <a href="../../reference/python/">Python签名参考</a> · <a href="../../data/schema/">数据模型</a></p>
+<p>各域Repository写本域数据，跨域走公开typed查询/必要持久事件，不直接导入对方ORM写表。新ORM可在域内、迁移统一；旧表和0001–0015不回改。研究目标与持续订阅分生命周期分表。历史与实时的进程、状态、游标、失败独立，人工确认后才订阅；同一PG和RPC资源需要协调。</p>
+<p>必要事件保存版本/时间/来源/证据/确认和重组状态，至少一次加幂等，独立消费回执，不把jobs当广播；通知失败不回滚事实，回放默认不外发。当前进程内令牌桶和额度先读后增不证明跨进程硬限。全源码规则摘要和reports忽略范围也须在实施前单独处理，不能缩摘要让旧stale冒变fresh。</p>
+<p>AI/news/market/financial/intelligence仅未来位置，无空包/表/依赖或正式里程碑，AI不可用不阻塞核心。后续持续监控可评估付费API，套餐及用量/费用硬限另定，当前免费/预算/封存保持。以上是采纳的架构，不能据此宣称P1采用、新模块或验收已完成。</p>
+<h2 id="_5">一条功能如何追踪<a class="headerlink" href="#_5" title="Permanent link">&para;</a></h2>
+<p>以现有持仓为例，从<a href="../../usage/holders/#query">使用方法</a>进入HolderService、snapshot/holders表、测试与ADR。新业务则从公开域用例进入域内计算/仓储与契约，不绕回全局services。</p>
+<p><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/DOMAIN-ARCHITECTURE.md">完整十项基线及差异</a> · <a href="../code-map/">模块与测试地图</a> · <a href="../../reference/interfaces/">接口边界</a> · <a href="../../data/schema/">数据模型</a></p>
 
 
 

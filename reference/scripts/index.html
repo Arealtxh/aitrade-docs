@@ -1291,274 +1291,464 @@
 </thead>
 <tbody>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/scripts/accept_database_pipeline.py">scripts/accept_database_pipeline.py</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/accept_database_pipeline.py">scripts/accept_database_pipeline.py</a></td>
 <td>D02/F01 或 D11/F02 真实隔离库联动；默认仅输出计划，在线须另获授权。</td>
 <td>默认计划；实际隔离库联动会建删临时库，online另耗来源额度；旧成功验收只复用。</td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/scripts/accept_factory_samples.py">scripts/accept_factory_samples.py</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/accept_factory_samples.py">scripts/accept_factory_samples.py</a></td>
 <td>D05/D06 正式解析路径的隔离验收；默认计划模式，--online 才发送请求。</td>
 <td>计划/离线/online模式见源码；online使用来源请求与本地产物/费用账本，须单独有界授权；旧成功check不重跑，claim不恢复。</td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/scripts/accept_m2_full.py">scripts/accept_m2_full.py</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/accept_m2_full.py">scripts/accept_m2_full.py</a></td>
 <td>M2 全范围只读采集与自动验收；默认只显示零副作用计划。</td>
 <td>计划/离线/online模式见源码；online使用来源请求与本地产物/费用账本，须单独有界授权；旧成功check不重跑，claim不恢复。</td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/scripts/accept_m2_quality.py">scripts/accept_m2_quality.py</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/accept_m2_quality.py">scripts/accept_m2_quality.py</a></td>
 <td>M2 的 8 链 200 合约部署质量试跑；默认零副作用计划，在线不写业务库。</td>
 <td>计划/离线/online模式见源码；online使用来源请求与本地产物/费用账本，须单独有界授权；旧成功check不重跑，claim不恢复。</td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/scripts/accept_m3_usable.py">scripts/accept_m3_usable.py</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/accept_m3_usable.py">scripts/accept_m3_usable.py</a></td>
 <td>M3有效采集率离线验收；原完整率单列，无online或正式写库入口。</td>
 <td>离线读取封存输入、生成本地审计/冻结/质量产物；不联网/写业务库，不覆盖已有成功回执。</td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/scripts/accept_remaining_samples.py">scripts/accept_remaining_samples.py</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/accept_remaining_samples.py">scripts/accept_remaining_samples.py</a></td>
 <td>准备 D11/首笔资金/临时库联动；--online 仅执行有预算的 D11 只读解析。</td>
 <td>计划/离线/online模式见源码；online使用来源请求与本地产物/费用账本，须单独有界授权；旧成功check不重跑，claim不恢复。</td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/scripts/audit_m3_cex_input.py">scripts/audit_m3_cex_input.py</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/audit_m3_cex_input.py">scripts/audit_m3_cex_input.py</a></td>
 <td>离线审计已封存CMC输入；默认帮助，不提供online、标签导入或评分模式。</td>
 <td>离线读取封存输入、生成本地审计/冻结/质量产物；不联网/写业务库，不覆盖已有成功回执。</td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/scripts/audit_m3_cex_platforms.py">scripts/audit_m3_cex_platforms.py</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/audit_m3_cex_platforms.py">scripts/audit_m3_cex_platforms.py</a></td>
 <td>既有CMC平台元数据歧义审计；无online、标签导出、配置写入或评分模式。</td>
 <td>离线读取封存输入、生成本地审计/冻结/质量产物；不联网/写业务库，不覆盖已有成功回执。</td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/scripts/audit_m3_holder_coverage.py">scripts/audit_m3_holder_coverage.py</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/audit_m3_holder_coverage.py">scripts/audit_m3_holder_coverage.py</a></td>
 <td>离线量化已完成补采的候选覆盖缺口；复用原成功回执，不启动采集或claim。</td>
 <td>离线读取封存输入、生成本地审计/冻结/质量产物；不联网/写业务库，不覆盖已有成功回执。</td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/scripts/audit_m3_label_snapshot.py">scripts/audit_m3_label_snapshot.py</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/audit_m3_label_snapshot.py">scripts/audit_m3_label_snapshot.py</a></td>
 <td>完整公开标签原件离线盘点；默认帮助，不启动下载或正式标签导入。</td>
 <td>离线读取封存输入、生成本地审计/冻结/质量产物；不联网/写业务库，不覆盖已有成功回执。</td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/scripts/capture_m3_cex_okx.py">scripts/capture_m3_cex_okx.py</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/capture_m3_cex_okx.py">scripts/capture_m3_cex_okx.py</a></td>
 <td>CMC缺失OKX输入的独立有界取证；默认帮助，离线模式不加载凭据或连接数据库。</td>
 <td>计划/离线/online模式见源码；online使用来源请求与本地产物/费用账本，须单独有界授权；旧成功check不重跑，claim不恢复。</td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/scripts/capture_m3_label_snapshot.py">scripts/capture_m3_label_snapshot.py</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/capture_m3_label_snapshot.py">scripts/capture_m3_label_snapshot.py</a></td>
 <td>固定公开标签完整快照；默认帮助，不读取凭据/数据库或下载第三方程序。</td>
 <td>计划/离线/online模式见源码；online使用来源请求与本地产物/费用账本，须单独有界授权；旧成功check不重跑，claim不恢复。</td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/scripts/capture_m3_spellbook.py">scripts/capture_m3_spellbook.py</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/capture_m3_spellbook.py">scripts/capture_m3_spellbook.py</a></td>
 <td>Spellbook两份完整地址SQL的有界本地研究取得；默认帮助，不执行来源代码。</td>
 <td>计划/离线/online模式见源码；online使用来源请求与本地产物/费用账本，须单独有界授权；旧成功check不重跑，claim不恢复。</td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/scripts/check_m2_full.py">scripts/check_m2_full.py</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/check_m2_full.py">scripts/check_m2_full.py</a></td>
 <td>标准库检查父进程；完成实际 make 后才启动业务证据绑定进程。</td>
 <td>实际运行make检查（含临时测试库）并写证据；不是零副作用静态检查，不重跑成功质量check。</td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/scripts/collect_m3_full.py">scripts/collect_m3_full.py</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/check_m4_prefix.py">scripts/check_m4_prefix.py</a></td>
+<td>离线复核两份 M4 真实来源封存及短区间首笔前缀的一致性。</td>
+<td>只读来源原件与结果文件，不发起来源 HTTP 或数据库连接；合格结果仍不等于完整地址历史。</td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/collect_m3_full.py">scripts/collect_m3_full.py</a></td>
 <td>M3全量原始持仓：默认帮助，公开计划，本地断点及只读检查，不连接数据库。</td>
 <td>计划/离线/online模式见源码；online使用来源请求与本地产物/费用账本，须单独有界授权；旧成功check不重跑，claim不恢复。</td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/scripts/db_setup.sql">scripts/db_setup.sql</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/db_setup.sql">scripts/db_setup.sql</a></td>
 <td>其他机器初始化数据库角色/权限的SQL；主环境已配置。</td>
 <td>写数据库角色/权限；需单独授权，不用于查看数据。</td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/scripts/diagnose_funding_boundary.py">scripts/diagnose_funding_boundary.py</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/diagnose_funding_boundary.py">scripts/diagnose_funding_boundary.py</a></td>
 <td>F02 已知资金游标的只读诊断；默认零请求，在线仅消耗原授权余量。</td>
 <td>计划/离线/online模式见源码；online使用来源请求与本地产物/费用账本，须单独有界授权；旧成功check不重跑，claim不恢复。</td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/scripts/diagnose_funding_scan.py">scripts/diagnose_funding_scan.py</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/diagnose_funding_scan.py">scripts/diagnose_funding_scan.py</a></td>
 <td>F02 完整分页观测计划；在线超出原余量，必须先确认新增请求额度。</td>
 <td>计划/离线/online模式见源码；online使用来源请求与本地产物/费用账本，须单独有界授权；旧成功check不重跑，claim不恢复。</td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/scripts/diagnose_m3_contracts.py">scripts/diagnose_m3_contracts.py</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/diagnose_m3_contracts.py">scripts/diagnose_m3_contracts.py</a></td>
 <td>固定两币调用上下文诊断；默认帮助，显式新范围online才读取凭据/发送请求。</td>
 <td>计划/离线/online模式见源码；online使用来源请求与本地产物/费用账本，须单独有界授权；旧成功check不重跑，claim不恢复。</td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/scripts/docs_browser.py">scripts/docs_browser.py</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/docs_browser.py">scripts/docs_browser.py</a></td>
 <td>CI单Chromium交互验收：中文搜索、导航、复制、Mermaid和移动布局。</td>
 <td>仅CI临时浏览器/本地HTTP/文档回执；拦截所有非localhost请求，不连接业务数据库。</td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/scripts/docs_site.py">scripts/docs_site.py</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/docs_site.py">scripts/docs_site.py</a></td>
 <td>内部文档的轻量源码清单、覆盖检查和缓存构建；不导入业务模块或读取运行配置。</td>
 <td>仅文档缓存/本地预览；资源供应访问固定公开文档资源，不触达业务数据库。</td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/scripts/execute_m3_followup.py">scripts/execute_m3_followup.py</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/execute_m3_followup.py">scripts/execute_m3_followup.py</a></td>
 <td>350项独立有界补采；默认帮助，必须绑定真实父终态/实际费用/新计划摘要。</td>
 <td>计划/离线/online模式见源码；online使用来源请求与本地产物/费用账本，须单独有界授权；旧成功check不重跑，claim不恢复。</td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/scripts/extend_m2_budget.py">scripts/extend_m2_budget.py</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/extend_m2_budget.py">scripts/extend_m2_budget.py</a></td>
 <td>ADR-033 时间额度交接；默认只读计划，显式 prepare 才创建新的冻结会话。</td>
 <td>默认计划/帮助；显式准备可能写本地冻结计划/会话，不创建新采集授权或恢复已消费claim。</td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/scripts/extend_m2_budget_followup.py">scripts/extend_m2_budget_followup.py</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/extend_m2_budget_followup.py">scripts/extend_m2_budget_followup.py</a></td>
 <td>ADR-035 固定追加 43,200 来源任务秒；默认只读，显式 prepare 才创建新冻结。</td>
 <td>默认计划/帮助；显式准备可能写本地冻结计划/会话，不创建新采集授权或恢复已消费claim。</td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/scripts/finalize_m2_scope.py">scripts/finalize_m2_scope.py</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/finalize_m2_scope.py">scripts/finalize_m2_scope.py</a></td>
 <td>M2 ADR-032 范围重评入口：默认仅计划，显式准备/等待均不采集、不读取凭据。</td>
 <td>默认计划/帮助；显式准备可能写本地冻结计划/会话，不创建新采集授权或恢复已消费claim。</td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/scripts/freeze_m3_cex_core.py">scripts/freeze_m3_cex_core.py</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/freeze_m3_cex_core.py">scripts/freeze_m3_cex_core.py</a></td>
 <td>按已确认规则离线冻结核心储备参考；不提供online、生产标签导入或写库入口。</td>
 <td>离线读取封存输入、生成本地审计/冻结/质量产物；不联网/写业务库，不覆盖已有成功回执。</td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/scripts/hooks/pre-push">scripts/hooks/pre-push</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/hooks/pre-push">scripts/hooks/pre-push</a></td>
 <td>拒绝直接推送main的本地Git钩子。</td>
 <td>只检查推送目标；安装钩子是独立make hooks操作。</td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/scripts/import_m2_results.py">scripts/import_m2_results.py</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/import_m2_results.py">scripts/import_m2_results.py</a></td>
 <td>ADR-038离线入库入口：默认无副作用，来源校验/只读计划/显式写入分开。</td>
 <td>prepare/check离线产物、plan只读库；apply写业务库须单独授权，正式导入已完成，不重导。</td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/scripts/import_m3_results.py">scripts/import_m3_results.py</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/import_m3_results.py">scripts/import_m3_results.py</a></td>
 <td>M3封存数据离线入口：prepare/check无数据库；plan只读；apply须显式绑定数据库名与计划。</td>
 <td>prepare/check离线产物、plan只读库；apply写业务库须单独授权，正式导入已完成，不重导。</td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/scripts/pilot_m3.py">scripts/pilot_m3.py</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/pilot_m3.py">scripts/pilot_m3.py</a></td>
 <td>M3试采：默认仅帮助，plan只读冻结，online显式消耗有界额度。</td>
 <td>计划/离线/online模式见源码；online使用来源请求与本地产物/费用账本，须单独有界授权；旧成功check不重跑，claim不恢复。</td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/scripts/prepare_funding_candidates.py">scripts/prepare_funding_candidates.py</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/prepare_funding_candidates.py">scripts/prepare_funding_candidates.py</a></td>
 <td>F01/F02 只读机器候选；默认零请求，不自动填写黄金 expect/manual。</td>
 <td>计划/离线/online模式见源码；online使用来源请求与本地产物/费用账本，须单独有界授权；旧成功check不重跑，claim不恢复。</td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/scripts/prepare_m2_retry.py">scripts/prepare_m2_retry.py</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/prepare_m2_retry.py">scripts/prepare_m2_retry.py</a></td>
 <td>ADR-037 默认零副作用；显式plan/prepare验证已批准固定清单并准备新冻结。</td>
 <td>默认计划/帮助；显式准备可能写本地冻结计划/会话，不创建新采集授权或恢复已消费claim。</td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/scripts/prepare_m2_transport.py">scripts/prepare_m2_transport.py</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/prepare_m2_transport.py">scripts/prepare_m2_transport.py</a></td>
 <td>ADR-034 传输修复的固定版本交接；默认只读，显式 prepare 才建立新冻结会话。</td>
 <td>默认计划/帮助；显式准备可能写本地冻结计划/会话，不创建新采集授权或恢复已消费claim。</td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/scripts/prepare_m3_repair_followup.py">scripts/prepare_m3_repair_followup.py</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/prepare_m3_repair_followup.py">scripts/prepare_m3_repair_followup.py</a></td>
 <td>后续350项生产候选草案；没有online或claim创建模式，不能作为执行授权。</td>
 <td>默认计划/帮助；显式准备可能写本地冻结计划/会话，不创建新采集授权或恢复已消费claim。</td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/scripts/probe_sources.py">scripts/probe_sources.py</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/probe_sources.py">scripts/probe_sources.py</a></td>
 <td>M0 数据源探针（05 §12 / FR-93）：<code>python scripts/probe_sources.py [--source P3] [--out PATH]</code>。</td>
 <td>来源请求和本地探针报告；使用运行配置，须另获额度授权，本轮不执行。</td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/scripts/record_fixture.py">scripts/record_fixture.py</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/record_fixture.py">scripts/record_fixture.py</a></td>
 <td>录制真实响应当测试 fixture（07 §1.1）。</td>
 <td>真实外部请求并写fixture；须另获免费预算授权，严禁录入key。</td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/scripts/repair_m3_full.py">scripts/repair_m3_full.py</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/repair_m3_full.py">scripts/repair_m3_full.py</a></td>
 <td>固定984项六链有界同hash补采；默认帮助，继承旧失败费用/截止，不恢复旧claim。</td>
 <td>计划/离线/online模式见源码；online使用来源请求与本地产物/费用账本，须单独有界授权；旧成功check不重跑，claim不恢复。</td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/scripts/verify_factory_samples.py">scripts/verify_factory_samples.py</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/verify_factory_samples.py">scripts/verify_factory_samples.py</a></td>
 <td>D05/D06 历史证据：默认只输出计划，--online 才发送有预算的只读请求。</td>
 <td>计划/离线/online模式见源码；online使用来源请求与本地产物/费用账本，须单独有界授权；旧成功check不重跑，claim不恢复。</td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/scripts/verify_m2_automatically.py">scripts/verify_m2_automatically.py</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/verify_m2_automatically.py">scripts/verify_m2_automatically.py</a></td>
 <td>M2 固定 50 条独立链证据核验；默认计划不读配置、不联网、不写库。</td>
 <td>计划/离线/online模式见源码；online使用来源请求与本地产物/费用账本，须单独有界授权；旧成功check不重跑，claim不恢复。</td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/scripts/verify_m3_cex.py">scripts/verify_m3_cex.py</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/verify_m3_cex.py">scripts/verify_m3_cex.py</a></td>
 <td>M3双官方CEX参考与生产标签独立验收；默认帮助，plan/check零网络。</td>
 <td>计划/离线/online模式见源码；online使用来源请求与本地产物/费用账本，须单独有界授权；旧成功check不重跑，claim不恢复。</td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/scripts/verify_m3_cex_reuse.py">scripts/verify_m3_cex_reuse.py</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/verify_m3_cex_reuse.py">scripts/verify_m3_cex_reuse.py</a></td>
 <td>M3完整官方参考复用与独立评分；默认帮助，plan/check零网络。</td>
 <td>计划/离线/online模式见源码；online使用来源请求与本地产物/费用账本，须单独有界授权；旧成功check不重跑，claim不恢复。</td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/scripts/verify_m3_quality.py">scripts/verify_m3_quality.py</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/verify_m3_quality.py">scripts/verify_m3_quality.py</a></td>
 <td>M3独立榜单与固定区块验收；默认帮助，plan只读，check零网络。</td>
 <td>计划/离线/online模式见源码；online使用来源请求与本地产物/费用账本，须单独有界授权；旧成功check不重跑，claim不恢复。</td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/scripts/verify_m3_sample.py">scripts/verify_m3_sample.py</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/verify_m3_sample.py">scripts/verify_m3_sample.py</a></td>
 <td>固定随机20的Chainbase/独立RPC核验；默认帮助，计划与离线检查均零数据库连接。</td>
 <td>计划/离线/online模式见源码；online使用来源请求与本地产物/费用账本，须单独有界授权；旧成功check不重跑，claim不恢复。</td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/scripts/verify_m3_sample_batch.py">scripts/verify_m3_sample_batch.py</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/verify_m3_sample_batch.py">scripts/verify_m3_sample_batch.py</a></td>
 <td>固定随机20余两项显式批量/先头后榜单的新有界续验；默认帮助，计划与离线检查均零数据库连接。</td>
 <td>计划/离线/online模式见源码；online使用来源请求与本地产物/费用账本，须单独有界授权；旧成功check不重跑，claim不恢复。</td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/scripts/verify_m3_sample_bound.py">scripts/verify_m3_sample_bound.py</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/verify_m3_sample_bound.py">scripts/verify_m3_sample_bound.py</a></td>
 <td>固定随机20两项精确源码下独立前50余量证明的一次有界取证；默认帮助，计划与离线检查均零数据库连接。</td>
 <td>计划/离线/online模式见源码；online使用来源请求与本地产物/费用账本，须单独有界授权；旧成功check不重跑，claim不恢复。</td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/scripts/verify_m3_sample_interleave.py">scripts/verify_m3_sample_interleave.py</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/verify_m3_sample_interleave.py">scripts/verify_m3_sample_interleave.py</a></td>
 <td>固定随机20余两项确定顺序交替余额读取的新有界续验；默认帮助，计划与离线检查均零数据库连接。</td>
 <td>计划/离线/online模式见源码；online使用来源请求与本地产物/费用账本，须单独有界授权；旧成功check不重跑，claim不恢复。</td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/scripts/verify_m3_sample_proof.py">scripts/verify_m3_sample_proof.py</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/verify_m3_sample_proof.py">scripts/verify_m3_sample_proof.py</a></td>
 <td>固定随机20余三项候选/完整余额证明的新有界续验；默认帮助，计划与离线检查均零数据库连接。</td>
 <td>计划/离线/online模式见源码；online使用来源请求与本地产物/费用账本，须单独有界授权；旧成功check不重跑，claim不恢复。</td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/scripts/verify_m3_sample_rate.py">scripts/verify_m3_sample_rate.py</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/verify_m3_sample_rate.py">scripts/verify_m3_sample_rate.py</a></td>
 <td>固定随机20余两项分机构批量/免费吞吐节奏的新有界续验；默认帮助，计划与离线检查均零数据库连接。</td>
 <td>计划/离线/online模式见源码；online使用来源请求与本地产物/费用账本，须单独有界授权；旧成功check不重跑，claim不恢复。</td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/scripts/verify_m3_sample_retry.py">scripts/verify_m3_sample_retry.py</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/verify_m3_sample_retry.py">scripts/verify_m3_sample_retry.py</a></td>
 <td>固定随机20余8项的新有界续验；默认帮助，计划与离线检查均零数据库连接。</td>
 <td>计划/离线/online模式见源码；online使用来源请求与本地产物/费用账本，须单独有界授权；旧成功check不重跑，claim不恢复。</td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/scripts/verify_m3_sample_targeted.py">scripts/verify_m3_sample_targeted.py</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/verify_m3_sample_targeted.py">scripts/verify_m3_sample_targeted.py</a></td>
 <td>固定随机20余三项的新有界续验；默认帮助，计划与离线检查均零数据库连接。</td>
 <td>计划/离线/online模式见源码；online使用来源请求与本地产物/费用账本，须单独有界授权；旧成功check不重跑，claim不恢复。</td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/scripts/verify_m3_sample_window600.py">scripts/verify_m3_sample_window600.py</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/verify_m3_sample_window600.py">scripts/verify_m3_sample_window600.py</a></td>
 <td>固定随机20余两项用户确认600秒窗口的一次有界续验；默认帮助，计划与离线检查均零数据库连接。</td>
 <td>计划/离线/online模式见源码；online使用来源请求与本地产物/费用账本，须单独有界授权；旧成功check不重跑，claim不恢复。</td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/scripts/verify_m3_sample_window_retry.py">scripts/verify_m3_sample_window_retry.py</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/verify_m3_sample_window_retry.py">scripts/verify_m3_sample_window_retry.py</a></td>
 <td>固定随机20余三项候选/冷却的新有界续验；默认帮助，计划与离线检查均零数据库连接。</td>
 <td>计划/离线/online模式见源码；online使用来源请求与本地产物/费用账本，须单独有界授权；旧成功check不重跑，claim不恢复。</td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/scripts/pilot_m4.py">scripts/pilot_m4.py</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/pilot_m4.py">scripts/pilot_m4.py</a></td>
 <td>M4显式地址交易试采：默认Blockscout，可plan选择Etherscan Ethereum；plan/check零网络凭据。</td>
 <td>plan冻结单个UCID/地址/范围/来源/运行摘要；check仅读归档；真实online才从.env读对应单key且须具体授权，最多9HTTP/120秒，Blockscout180保守credits或EtherscanAPIcalls/null credits，永久claim/失败不恢复；全模式不连库。</td>
 </tr>
 <tr>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/scripts/pilot_v2.py">scripts/pilot_v2.py</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/audit_m4_partial_transfer.py">scripts/audit_m4_partial_transfer.py</a></td>
+<td>第二批300条部分历史的固定双库只读身份与候选边诊断。</td>
+<td>只在正式0006或固定隔离0014的RR只读快照复算；不联网、不导入、不写数据库；输出独占本地摘要。</td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/seal_m4_active_results.py">scripts/seal_m4_active_results.py</a></td>
+<td>固定隔离库十类旧活跃边、关系、运行及覆盖的写前封存。</td>
+<td>RR只读核旧指纹并独占导出压缩完整行到本地目录；不联网或写数据库。</td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/run_m4_partial_transfer.py">scripts/run_m4_partial_transfer.py</a></td>
+<td>固定第二批部分历史隔离导入与十类重算入口，默认只读预检。</td>
+<td>默认复核原件、正式及隔离库并独占写本机回执；显式--execute且单独获批后只写固定隔离库一个部分批次与十类结果；正式库只读，零新增HTTP。</td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/pilot_v2.py">scripts/pilot_v2.py</a></td>
 <td>V2单次plan/online/check；默认帮助，plan/check零网络，online须冻结计划及具体授权。</td>
-<td>显式online读取.env单key、永久新claim/HTTP预留及归档；本轮只Mock，check只读且需外部计划与结果SHA。</td>
+<td>显式online读取.env单key、永久新claim/HTTP预留及归档，须具体免费来源授权；check只读且需外部计划与结果SHA。</td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/capture_m4.py">scripts/capture_m4.py</a></td>
+<td>M4固定公开/Helius首key原件plan/online/check；默认帮助，捕获不等于质量通过。</td>
+<td>plan仅读源码并独占写新计划；check只读且需两个外部SHA，二者不读凭据。online需具体资源授权/父预算，仅Helius读.env第一槽，固定只读端点/方法、无重试重定向、发送前fsync和免费credits预留、永久claim；不加载Settings或连库。</td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/capture_ankr_m4.py">scripts/capture_ankr_m4.py</a></td>
+<td>M4独立Ankr原件plan/plan-window/online/check；v1最多4请求/五方法，窗口v2固定三块九请求及最后独立header。</td>
+<td>plan/check不读key、联网或连库；显式online须免费来源授权和同一父预算，仅.env单key、V2脱敏HTTP与typed归档、新永久claim。无代理/重试/重定向，原件先外部封存后唯一检查，不直接生成业务或独立质量结论。</td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/accept_m4.py">scripts/accept_m4.py</a></td>
+<td>M4统一离线验收：v3保留历史七gate，v4增加十信号逐项真实核验；只有当前最终资格才成功退出。</td>
+<td>默认帮助；显式manifest及外部SHA/head/tree，仅读repo内有界普通原件，stdout输出JSON，不读Settings/.env、不联网/连库/写原件或重跑旧checker。真实缺证仍不能宣布M4验收。</td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/references/m4_reference.py">scripts/references/m4_reference.py</a></td>
+<td>固定stdlib独立参考：从本地原RPC生成TC14、EVM三块、Solana角色/Swap及Jito规范事实。</td>
+<td>默认帮助；显式输入计划及SHA后只读本地原件，stdout输出预期。仅加载固定SHA旧独立helper，不导入M4生产模块、不联网/读凭据/连库/写文件；独立Code核实注册后才能用于验收。</td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/references/m4_reference_format.py">scripts/references/m4_reference_format.py</a></td>
+<td>有限旧独立预期的format-only转换，保留五frame分母及既有12fee/1Swap、TC14候选。</td>
+<td>默认帮助；显式计划/SHA后仅读固定prior链及原响应字节、stdout输出格式转换，不运行旧生成器或生产规则、不补ATA/close、不联网/读凭据/连库/写文件。</td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/prepare_m4_round7.py">scripts/prepare_m4_round7.py</a></td>
+<td>第七轮只读中性候选/逐批Solana发现协调；默认帮助，显式配置与SHA后输出discovery_only准备产物。</td>
+<td>仅读冻结普通原件，不加载Settings/来源/凭据，不联网/连库/采集或修订预算；仅显式新repo .cache目录保存候选，不覆盖，实际新资源另确认。</td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/references/m4_transaction_reference.py">scripts/references/m4_transaction_reference.py</a></td>
+<td>仅标准库从新Solana固定交易集合原响应生成独立规范对象和fee/ATA/close证明。</td>
+<td>默认帮助；显式计划及SHA后只读本地原件及两个固定SHA独立参考依赖，stdout输出预期；无来源请求、凭据、数据库或文件写入。旧成功输入不重跑，有限集合不声称完整块元数据、Jito或Swap覆盖。</td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/prepare_m4_deployer.py">scripts/prepare_m4_deployer.py</a></td>
+<td>核固定M2/M3原件并打印首批同部署者资源提案。</td>
+<td>默认help；显式只读文件，无网络/DB/.env，不创建capture计划或claim。具体资源仍另确认。 精确两目标、3plans11HTTP360秒上限、条件请求规则及当前运行SHA；不认证真实信号。</td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/observe_m4_deployer.py">scripts/observe_m4_deployer.py</a></td>
+<td>独立预期先冻后观察当前同部署者生产extract。</td>
+<td>默认help；显式只读冻结、资格、授权及原件；仅生产纯计算，无网络/DB/.env。 完整真实输入和relations/edges、运行/先冻依赖；仅production_extract_in_memory规则层。</td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/references/m4_deployer_reference.py">scripts/references/m4_deployer_reference.py</a></td>
+<td>同部署者标准库独立参考：固定目标、新dRPC原件、原标签上下文。</td>
+<td>默认help；显式输入及外部SHA，只读有界原件/stdout。无生产导入/网络/DB/.env，不读M2部署者结论或M4输出；真实新生成必须具体授权及唯一claim。</td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/prepare_m4_cross_token.py">scripts/prepare_m4_cross_token.py</a></td>
+<td>固定Polygon两UCID的原始holder资格、父预算及有界资源提案。</td>
+<td>默认帮助；显式只读scope/SHA及固定原件，不读.env/连库/联网，不创建真实plan/claim。仅提议87–89三组合及一次正式只读，必须完整工具闭环和具体授权。</td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/prepare_m4_tenderly.py">scripts/prepare_m4_tenderly.py</a></td>
+<td>保留87失败/父46前缀，仅准备Tenderly固定两UCID的新资源提案。</td>
+<td>默认帮助；显式scope/SHA仅读原始holder、87终态、完整父前缀及当前运行，输出90–92最多3plans11HTTP360秒及一次正式只读提案。无.env/DB/网络/真实plan或claim，不延续旧授权，须新工具闭环与具体确认。</td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/capture_m4_cross_context.py">scripts/capture_m4_cross_context.py</a></td>
+<td>三份合格独立见证及具体授权后，一次正式0006只读上下文提取。</td>
+<td>默认帮助不读配置。显式核授权/工具/运行和三capture后永久一次claim，才读.env中的本机DB URL；RR+READ ONLY、语句5秒/总30秒、固定两合约/部署者/最新快照及1000持仓、有限画像标签。0数据写入/迁移/外部来源请求；不自动执行。</td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/observe_m4_cross_token.py">scripts/observe_m4_cross_token.py</a></td>
+<td>完整独立预期先冻后，一次当前cross_token纯规则观察。</td>
+<td>默认帮助；显式冻结/SHA及原件/授权核对后永久一次claim和extract，输出完整输入/边及当前运行绑定。无网络/DB/.env，不认证业务SQL、服务或正式激活。</td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/observe_m4_socials.py">scripts/observe_m4_socials.py</a></td>
+<td>完整独立预期先冻后，一次当前same_socials纯规则观察。</td>
+<td>默认帮助；显式冻结/SHA及合格CMC原件包核对后永久一次claim和extract。来源bundle SHA注册表为空时拒绝；无网络/DB/.env，不认证业务SQL、服务或正式激活。</td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/references/m4_cross_token_reference.py">scripts/references/m4_cross_token_reference.py</a></td>
+<td>标准库独立重建原Top500、Polygon CREATE与当前metadata的完整cross_token预期。</td>
+<td>默认帮助；显式输入/SHA后仅读有界原始响应和固定独立helper，不读生产holder行、生产部署者结论或M4输出。无生产模块导入/网络/DB/.env；真实生成只在具体新授权和唯一协调claim后执行。</td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/references/m4_socials_reference.py">scripts/references/m4_socials_reference.py</a></td>
+<td>从冻结的CMC info原始响应独立重建same_socials链接及标签预期。</td>
+<td>只读有界CMC原始响应和完整universe，不导入生产链接规范化或extract；按输入SHA用O_EXCL防本机正常流程重复预约，但该文件不是可信执行证明。来源bundle SHA未登记时拒绝真实预期，无网络/DB/.env。</td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/references/m4_behavior_reference.py">scripts/references/m4_behavior_reference.py</a></td>
+<td>E5A标准库独立核固定两地址的behavior规则及完整输出统计。</td>
+<td>无参数显示帮助；显式单文件最多4MiB，严格JSON/身份稳定，成功只输出完整预期，不写文件或claim。无生产规则导入、网络、DB、.env；当前只合成验证，输入声明不认证来源，未加入既有服务白名单或M4真实验收。</td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/run_m4_deployer_job.py">scripts/run_m4_deployer_job.py</a></td>
+<td>Plan51固定namespace中的same_deployer生产driver，只接完整业务SignalInput。</td>
+<td>仅执行器固定挂载/app、/deps和/input/production.json时运行；不提供通用CLI或默认help。只读有界规范输入并stdout输出当前extract，参考/expected不挂载；无网络/DB/.env或密钥读取。构造测试不认证部署、来源或M4验收；真实执行仍须具体授权。</td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/run_m4_service_worker.py">scripts/run_m4_service_worker.py</a></td>
+<td>C3固定标准库授权启动闸；仅在父服务明确G许可后运行预定参考/生产driver。</td>
+<td>不提供任意命令或路径；授权前EOF/错误/超时拒绝，授权后监视父通道并有界清理自身进程组。真实部署和跨session整树清理由C4/D另验，无来源HTTP/DB/配置或钥读取；构造测试不认证M4。</td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/run_m4_service.py">scripts/run_m4_service.py</a></td>
+<td>C4固定root socket-activation入口，只消费systemd FD0，不提供通用CLI。</td>
+<td>实际安装获准后才运行；核固定角色/配置、peer/门禁/完整请求及旧cgroup空后载钥并连接专用账本。无.env/任意后端或路径，错误不回显秘密；当前仅离线/构造测试，不认证D实际权限或M4验收。</td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/build_m4_service_package.py">scripts/build_m4_service_package.py</a></td>
+<td>C4从干净提交、锁定实际依赖和系统ELF闭包构建新离线服务材料。</td>
+<td>仅写--out指定的新私有构建目录；显式来源/RECORD/许可证及完整SHA，禁止覆盖/接管残件；不联网、连接数据库、创建账户/服务或生产钥，不认证实际部署/M4。 显式--multiprofile构建bundle v2/runtime v3及独立PSL参考根，默认旧包保持。 E6B显式--rules构建bundle v3/runtime v4，和--multiprofile互斥；默认旧包保持。</td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/run_m4_service_client.py">scripts/run_m4_service_client.py</a></td>
+<td>C4固定材料中的普通开发账户客户端入口，支持初始化/运行/显式恢复/查询/导出与本地修复。</td>
+<td>要求安装固定公钥材料和1100身份；显式客户文件只读，固定Unix请求无自动重试，许可仅存0700/0600本地状态，不输出或导出；不自行创建账户/安装服务或取来源。</td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/run_m4_profile_job.py">scripts/run_m4_profile_job.py</a></td>
+<td>E3固定四profile生产driver，按服务绑定范围输出完整规则结果。</td>
+<td>仅固定/app、/deps与生产输入挂载；-I -S -B启动，严格profile/输入摘要与4MiB完整输出限制。无参考结果、网络、DB或.env，不认证来源/部署/M4。</td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/run_m4_profile_worker.py">scripts/run_m4_profile_worker.py</a></td>
+<td>E3四profile固定授权启动器，复用原G管道和父死亡监督。</td>
+<td>仅接受已注册profile、角色、私有FD和输入SHA；固定两driver路径，无任意程序。实际账户/服务和D另确认，普通UID测试不认证真实部署。</td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/references/run_m4_profile_reference.py">scripts/references/run_m4_profile_reference.py</a></td>
+<td>E3独立标准库入口，恢复原始Ref树并执行固定三个参考core。</td>
+<td>只读原始staging与固定参考根/PSL七件；在私有/tmp恢复副本，完整前后核字节/类型/集合，禁止宿主或生产模块回退。输出完整profile/输入摘要绑定结果，无旧claim重建、网络、DB或.env；不将工作副本冒称OS不可变。</td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/references/m4_transfer_rules_reference.py">scripts/references/m4_transfer_rules_reference.py</a></td>
+<td>E5B四类EVM资金/转账独立标准库规则与完整SignalOutput。</td>
+<td>仅显式单文件4MiB只读输入，独立身份/全局分母/角色/因果/预算；安全stdout完整JSON，不联网/连库/claim或认证来源、安装与M4。旧四profile服务未接此工具。</td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/references/m4_solana_rules_reference.py">scripts/references/m4_solana_rules_reference.py</a></td>
+<td>E5C Solana手续费、ATA租金和关闭退款独立标准库规则。</td>
+<td>仅显式4MiB单文件只读输入，独立原列资格/曲线/PDA/角色/全局分母与完整SignalOutput；无网络、DB、claim或来源/D/M4认证，不接旧四profile服务。</td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/references/m4_early_rules_reference.py">scripts/references/m4_early_rules_reference.py</a></td>
+<td>E5D EVM三块与经典Orca同slot早期买入独立双链规则。</td>
+<td>显式4MiB单文件只读输入，独立原列/完整交易/Jito原件/全局分母及联合预算，完整SignalOutput；不联网、连库、claim或认证来源/D/M4，未接旧四profile服务。</td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/run_m4_rules_job.py">scripts/run_m4_rules_job.py</a></td>
+<td>E6B十一profile生产driver，固定范围输出完整SignalOutput。</td>
+<td>只读固定生产输入/app/deps；输入和输出v2，4MiB有界，禁止参考结果/任意scope/网络/DB/.env；不认证来源、部署或M4。</td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/run_m4_rules_worker.py">scripts/run_m4_rules_worker.py</a></td>
+<td>E6B十一profile固定授权启动器，沿原G管道和父死亡监督。</td>
+<td>只接受白名单profile、角色、私有FD与输入SHA；启动固定新双driver，无任意命令或版本协商；实际账户/D另确认。</td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/references/run_m4_rules_reference.py">scripts/references/run_m4_rules_reference.py</a></td>
+<td>E6B独立标准库入口，完整恢复原件并调用固定七core。</td>
+<td>只读固定参考代码/PSL和staging，七core及三旧driver字节保持；新七入口固定版本/scope，恢复副本前后核全件；无生产模块/网络/DB/.env，不认证来源或部署。</td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/m4_m1_provenance.py">scripts/m4_m1_provenance.py</a></td>
+<td>E6C2完整M1原件prepare/audit及授权后捕获/只读快照。</td>
+<td>默认帮助；prepare/audit零凭据/网络/DB/claim，capture/snapshot须外部授权SHA与固定闭包，实际动作本轮未执行，不认证来源或M4。</td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/references/m4_m1_source_reference.py">scripts/references/m4_m1_source_reference.py</a></td>
+<td>E6C2标准库独立M1原件/合约/tag解析。</td>
+<td>仅纯内存有界JSON/平台配置，完整原URL保留；不联网/连库或调用生产解析和信号选择器。</td>
 </tr>
 </tbody>
 </table>

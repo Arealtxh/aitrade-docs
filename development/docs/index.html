@@ -1489,10 +1489,11 @@ make<span class="w"> </span>docs-serve
 <p>优先使用已核验且适合展示的真实输出、已有Fixture或测试断言。注明来源文件/版本；Fixture和合成例都不是生产运行回执。合成的UCID、地址、时间或ID应明确标注。不得为补文档截图而同步、probe、运行worker或连接正式库。</p>
 <h2 id="_6">构建边界<a class="headerlink" href="#_6" title="Permanent link">&para;</a></h2>
 <p>源文在docs/handbook，生成参考、资源和静态产物仅在.cache。纯<code>docs-check</code>不联网；首次build/serve安装锁定文档工具并获取固定版本/摘要/许可资源，此后可复用缓存。资源错误必须失败，不能默默回退外部CDN。</p>
+<p>文档检查CI按<a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L1645">ADR-186</a>使用固定摘要的Playwright Python 1.64.1官方镜像，浏览器和系统依赖已在镜像内；Python工具继续从锁文件安装，并校验Playwright版本。镜像不提供make保证，因此CI显式执行与本地make docs-build相同的检查、资源准备、严格构建三步；全部浏览器交互和非本机资源阻断断言保持。升级Playwright时须同步镜像版本及摘要并通过实际CI，不能跳过浏览器验收。镜像拉取和依赖安装仍需网络。</p>
 <p>使用make docs-build重建时只清理静态输出目录；不要直接使用Zensical的<code>--clean</code>清理整个.cache，其中还保存暂存文档和隔离依赖。</p>
 <p>原文档保留在仓库，历史入口不把全部旧正文复制入现行搜索。混合文档以章节标注当前/规划/历史；关键设计结论在本站有简述。外部原文链接需联网和仓库权限；站内阅读和搜索无需它们。</p>
 <p>正文与导航为中文；当前Zensical版本的搜索控件部分文字可能为英文，不影响中文正文检索。本站不接入跟踪、评论或第三方搜索；GitHub Pages平台自身的访问日志按其平台政策处理。</p>
-<p><a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/DOCS-SITE-PLAN.md">正式计划</a> · <a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/scripts/docs_site.py">构建脚本</a> · <a href="https://github.com/Arealtxh/AITrade/blob/b0c1e7c7a74e6b9bbab8e54748c66fca31bc9691/docs/ADR.md#L1150">ADR-137</a>。</p>
+<p><a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/DOCS-SITE-PLAN.md">正式计划</a> · <a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/scripts/docs_site.py">构建脚本</a> · <a href="https://github.com/Arealtxh/AITrade/blob/27ba916de463e2d31589e60203c483b37d279852/docs/ADR.md#L1150">ADR-137</a>。</p>
 
 
 
