@@ -1464,7 +1464,7 @@
   S --&gt; F[原件 / 证据 / 回执]</code></pre>
 <p>解析/持仓可通过来源协议取数；M4 signals run只用已存输入、零HTTP。现有CLI有少量直接只读查询/纯计算校验，这些保留，不为统一风格改造。上述为历史调用基线；M5现已新增entities/reports域，CLI直接调用域公开Service，reports只读entities公开快照，不引入全局services转发。新0016和源码不代表原隔离/正式库已升级；首报及独立质量仍待实际运行。deploy/m4-local材料不证明通用实时监控已部署。</p>
 <h2 id="_3">采纳后的完整目标<a class="headerlink" href="#_3" title="Permanent link">&para;</a></h2>
-<p><a href="https://github.com/Arealtxh/AITrade/blob/dc8279da1a7b3e16eeb78ca30846dd72f7a215c7/docs/ADR.md#L2408">ADR-268</a>采纳按业务域组织的模块化单体，局部取代<a href="https://github.com/Arealtxh/AITrade/blob/dc8279da1a7b3e16eeb78ca30846dd72f7a215c7/docs/ADR.md#L2394">ADR-267</a>。单仓库单服务器，可按域独立进程；各域拥有Service/Models/Repository/Engine/Rules/Worker，按功能创建，不预建空框架。</p>
+<p><a href="https://github.com/Arealtxh/AITrade/blob/a61ddd57d3e3ba7114d1ae446085760a9ec30498/docs/ADR.md#L2408">ADR-268</a>采纳按业务域组织的模块化单体，局部取代<a href="https://github.com/Arealtxh/AITrade/blob/a61ddd57d3e3ba7114d1ae446085760a9ec30498/docs/ADR.md#L2394">ADR-267</a>。单仓库单服务器，可按域独立进程；各域拥有Service/Models/Repository/Engine/Rules/Worker，按功能创建，不预建空框架。</p>
 <pre class="mermaid"><code>flowchart TB
   ENTRY[CLI / REST / 域内 Worker]
   ENTRY --&gt; E[entities]
@@ -1533,7 +1533,7 @@
 <p>AI/news/market/financial/intelligence仅未来位置，无空包/表/依赖或正式里程碑，AI不可用不阻塞核心。后续持续监控可评估付费API，套餐及用量/费用硬限另定，当前免费/预算/封存保持。以上是采纳的架构，不能据此宣称P1采用、新模块或验收已完成。</p>
 <h2 id="_5">一条功能如何追踪<a class="headerlink" href="#_5" title="Permanent link">&para;</a></h2>
 <p>以现有持仓为例，从<a href="../../usage/holders/#query">使用方法</a>进入HolderService、snapshot/holders表、测试与ADR。新业务则从公开域用例进入域内计算/仓储与契约，不绕回全局services。</p>
-<p><a href="https://github.com/Arealtxh/AITrade/blob/dc8279da1a7b3e16eeb78ca30846dd72f7a215c7/docs/DOMAIN-ARCHITECTURE.md">完整十项基线及差异</a> · <a href="../code-map/">模块与测试地图</a> · <a href="../../reference/interfaces/">接口边界</a> · <a href="../../data/schema/">数据模型</a></p>
+<p><a href="https://github.com/Arealtxh/AITrade/blob/a61ddd57d3e3ba7114d1ae446085760a9ec30498/docs/DOMAIN-ARCHITECTURE.md">完整十项基线及差异</a> · <a href="../code-map/">模块与测试地图</a> · <a href="../../reference/interfaces/">接口边界</a> · <a href="../../data/schema/">数据模型</a></p>
 
 
 

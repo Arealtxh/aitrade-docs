@@ -1467,6 +1467,7 @@
 <h1 id="_1">实体聚类与线索报告<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h1>
 <p>M5使用已有信号、部署者和Top500快照生成主体候选与五章报告。已在固定M5隔离库生成真实五章首报并执行重复运行；按用户批准的ADR-282小总体规则，全量47簇关联质量核查通过。最终推送和同版本CI另核；业务验收不代表实际钱包归属已确认。来源的partial、stale与unknown按原义展示；缺边不证明地址无关联。</p>
 <h2 id="_2">运行条件<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
+<p>M6-B1（<a href="https://github.com/Arealtxh/AITrade/blob/a61ddd57d3e3ba7114d1ae446085760a9ec30498/docs/ADR.md#L2556">ADR-286</a>）补齐增量依赖：自动比较前后事实，纳入旧新弱分量及完整旧实体；超过50k自动full，原资源硬限保持。规则、设置、人工状态、全局上下文或完整来源版本变化保守full。新报告单列请求模式、实际模式和原因；旧快照无basis时采用full，不改历史报告。<a href="https://github.com/Arealtxh/AITrade/blob/a61ddd57d3e3ba7114d1ae446085760a9ec30498/docs/M6-B1-INCREMENTAL-CONTRACT.md">实施合同</a> · <a href="https://github.com/Arealtxh/AITrade/blob/a61ddd57d3e3ba7114d1ae446085760a9ec30498/aitrade/entities/incremental.py">依赖判定</a> · <a href="https://github.com/Arealtxh/AITrade/blob/a61ddd57d3e3ba7114d1ae446085760a9ec30498/tests/integration/test_incremental_closure.py">真实临时库对照</a>。软件检查及现有数据部署分开；M6-B2的<a href="../../data/queries/#research">研究请求</a>已衔接目标/采集及固定run报告，M6整体验收仍分别核验。</p>
 <p>目标库必须已获授权并显式迁移到0017。命令不会自动迁移、采集或连接来源HTTP。正式库和原M4隔离库保持既有边界；开发测试库不代表真实数据已采用。</p>
 <p>以下是调用示例，替换节点和实体ID后在获授权的目标库使用。全局<code>--config</code>放在子命令前。</p>
 <div class="highlight"><pre><span></span><code>uv<span class="w"> </span>run<span class="w"> </span>python<span class="w"> </span>-m<span class="w"> </span>aitrade<span class="w"> </span>cluster<span class="w"> </span>run
@@ -1489,7 +1490,7 @@ uv<span class="w"> </span>run<span class="w"> </span>python<span class="w"> </sp
 <p><code>cluster run</code>可用<code>--link-threshold</code>、<code>--edge-min</code>和<code>--seed</code>覆盖<code>analysis.cluster</code>对应值。默认强边阈值0.6、最低边0.3、随机种子42；工作限额只能收紧。<code>report</code>支持<code>--min-tokens</code>（默认2）与<code>--min-supply-pct</code>（默认0.05）。全部签名见<a href="../../reference/cli/#cluster-run">CLI参考</a>。</p>
 <h2 id="adr-280281">当前候选和线索口径（ADR-280/281）<a class="headerlink" href="#adr-280281" title="Permanent link">&para;</a></h2>
 <p>控制候选至少需要两组业务相符且底层事实独立的证据；不是实际钱包所有权认证。same_socials不再单独并簇，funded_by与shared_funder的同源首gas只作一个资金组。普通一跳/两跳转账和跨币持仓仍可在报告查看，公共服务交互另列准确角色引用，未成簇钱包的相关持仓不丢弃。候选持仓、待核实关联钱包持仓和服务余额分别展示，不相加。</p>
-<p>本轮已有213792条当前事实，五章439210行；完整HTML约413MiB，大量筛选可先按章节CSV处理，完整JSON及manifest供复核。0017只将两个整文档归档字段改用JSON承载完整容量，不改变算法/1000成员硬限。TC14按ADR-282：总体≥50固定抽50，35–49全量核查，&lt;35失败；始终至少35合理候选，实际归属三态另列。本轮47全量通过，归属均未知；旧固定50失败不改写，不宣称真实主体准确率。实际文件和限制见<a href="https://github.com/Arealtxh/AITrade/blob/dc8279da1a7b3e16eeb78ca30846dd72f7a215c7/docs/M5-ISOLATED-RUN-RESULT-2026-12-08.md">运行回执</a>。</p>
+<p>本轮已有213792条当前事实，五章439210行；完整HTML约413MiB，大量筛选可先按章节CSV处理，完整JSON及manifest供复核。0017只将两个整文档归档字段改用JSON承载完整容量，不改变算法/1000成员硬限。TC14按ADR-282：总体≥50固定抽50，35–49全量核查，&lt;35失败；始终至少35合理候选，实际归属三态另列。本轮47全量通过，归属均未知；旧固定50失败不改写，不宣称真实主体准确率。实际文件和限制见<a href="https://github.com/Arealtxh/AITrade/blob/a61ddd57d3e3ba7114d1ae446085760a9ec30498/docs/M5-ISOLATED-RUN-RESULT-2026-12-08.md">运行回执</a>。</p>
 
 
 

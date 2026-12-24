@@ -1002,6 +1002,39 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#m6-a" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        M6-A 地址查询
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#research" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        M6-B2 研究请求
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#rescan" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        M6-C 到期持仓刷新
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#ucid" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
@@ -1028,6 +1061,17 @@
     <span class="md-ellipsis">
       <span class="md-typeset">
         看结构，别把设计表当现有表
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        现有数据隔离验证
       </span>
     </span>
   </a>
@@ -1371,6 +1415,39 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#m6-a" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        M6-A 地址查询
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#research" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        M6-B2 研究请求
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#rescan" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        M6-C 到期持仓刷新
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#ucid" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
@@ -1403,6 +1480,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        现有数据隔离验证
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -1421,6 +1509,58 @@
 
 
 <h1 id="sql">只读SQL与快照<a class="headerlink" href="#sql" title="Permanent link">&para;</a></h1>
+<h2 id="m6-a">M6-A 地址查询<a class="headerlink" href="#m6-a" title="Permanent link">&para;</a></h2>
+<p>查询功能消费实体域已发布的结构化索引，不解析HTML/CSV。下列命令是用法模板。现有数据查询已在独立隔离库0019追加投影V2，并完成原125组CLI/repeat/HTTP核对，正式业务库未部署；<a href="https://github.com/Arealtxh/AITrade/blob/a61ddd57d3e3ba7114d1ae446085760a9ec30498/docs/M6-ROLE-PROJECTION-REPAIR-RESULT-2026-12-16.md">实际结果</a>。目标库须已获准显式迁移0018或后续兼容版本，再由操作者显式构建查询版本。</p>
+<div class="highlight"><pre><span></span><code>uv<span class="w"> </span>run<span class="w"> </span>python<span class="w"> </span>-m<span class="w"> </span>aitrade<span class="w"> </span>entity<span class="w"> </span>index-query<span class="w"> </span>RUN_ID
+uv<span class="w"> </span>run<span class="w"> </span>python<span class="w"> </span>-m<span class="w"> </span>aitrade<span class="w"> </span>query<span class="w"> </span>ADDRESS<span class="w"> </span>--chain<span class="w"> </span>ethereum<span class="w"> </span>--format<span class="w"> </span>json
+uv<span class="w"> </span>run<span class="w"> </span>python<span class="w"> </span>-m<span class="w"> </span>aitrade<span class="w"> </span>query<span class="w"> </span>ADDRESS<span class="w"> </span>--version-id<span class="w"> </span>VERSION_ID<span class="w"> </span>--format<span class="w"> </span>table
+uv<span class="w"> </span>run<span class="w"> </span>python<span class="w"> </span>-m<span class="w"> </span>aitrade<span class="w"> </span>query<span class="w"> </span>ADDRESS<span class="w"> </span>--chain<span class="w"> </span>ethereum<span class="w"> </span>--evidence-format<span class="w"> </span>references-v2<span class="w"> </span>--format<span class="w"> </span>json
+uv<span class="w"> </span>run<span class="w"> </span>python<span class="w"> </span>-m<span class="w"> </span>aitrade<span class="w"> </span>query-serve<span class="w"> </span>--host<span class="w"> </span><span class="m">127</span>.0.0.1<span class="w"> </span>--port<span class="w"> </span><span class="m">8000</span>
+</code></pre></div>
+<p>RUN_ID、ADDRESS、VERSION_ID须替换为已有真实引用。index-query是显式写索引，不采集、不聚类；query只读，索引缺失503或过期409时不会自动写库。query-serve仅允许回环地址，未部署远端API。唯一业务路由为GET /api/v1/addresses/{chain}/{address}/related，参数与CLI相同；可选API_TOKEN由环境读取，开启后须Bearer，不在地址或日志写token。</p>
+<p>默认embedded-v1保持原响应形状；显式references-v2用唯一完整proof与有序路径引用保留全部事实，沿用原字节/工作硬限。隔离查询通过不代表真实研究、刷新、P2子图或整体M6已验收。</p>
+<p>响应分别展示原实体分析时间与索引上下文时间；same_entity是候选分组、ownership仍为unknown，关联评分不是归属概率。服务节点默认不作桥梁；include_excluded可查服务线索，不能据此认定共同控制。tokens区分候选可见持仓下界和关联钱包余额，未知UCID/比例保留null。limit截断与字节/工作超限不同，后者429而非空结果。详见<a href="https://github.com/Arealtxh/AITrade/blob/a61ddd57d3e3ba7114d1ae446085760a9ec30498/docs/M6-A-QUERY-CONTRACT.md">查询契约</a>。</p>
+<p>可选 <code>query ... --graph NEW_PATH.html</code> 直接导出同一次查询结果的离线交互图，原 JSON stdout 保持。图包含响应证据路径及完整结构化响应，支持选择、缩放和拖拽；不从实体成员推造边、不采集或写库。输出须为新 <code>.html</code> 文件，拒绝覆写/软链接；写入失败可能保留0600未完成文件，请换名重试。展示限制为5000节点、10000边、32MiB，超限明确失败，不裁事实。软件检查和合成浏览器通过不代表真实TC05验收。</p>
+<h2 id="research">M6-B2 研究请求<a class="headerlink" href="#research" title="Permanent link">&para;</a></h2>
+<p>12月21日续接：<a href="https://github.com/Arealtxh/AITrade/blob/a61ddd57d3e3ba7114d1ae446085760a9ec30498/docs/M6-SOFTWARE-RULE-TAIL-2026-12-18.md">尾部Plan v2</a>及日期预审通过，新5RO元数据核20行/269-full243-V4-r3/研究0并关闭，另3RO核1893角色无有效期；元数据不代表实时输入资格。19新及6受影响旧离线按局部复查通过，Code/manifest/当前checkpoint/12-21新UTC/Handoff待齐，尚未execute。下列12-18为历史现场，旧false/所有提交保持。</p>
+<p><a href="https://github.com/Arealtxh/AITrade/blob/a61ddd57d3e3ba7114d1ae446085760a9ec30498/docs/M6-SOFTWARE-RULE-BASELINE-RESULT-2026-12-18.md">新软件规则01实际截止结果</a>：250–269提交/19路完整通过，末269第二轮摘要命中信号共享5400秒截止，旧false/全部进度保持；24身份关闭/3RO现269-full243-V4-r3/终局未启。<a href="https://github.com/Arealtxh/AITrade/blob/a61ddd57d3e3ba7114d1ae446085760a9ec30498/docs/M6-SOFTWARE-RULE-TAIL-2026-12-18.md">固定复用尾部Plan</a>审查中，只补末路RO repeat及一次20typed/原后链，不重算19成功路，不续旧批准或恢复旧dump。</p>
+<p><a href="https://github.com/Arealtxh/AITrade/blob/a61ddd57d3e3ba7114d1ae446085760a9ec30498/docs/M6-SOFTWARE-RULE-BASELINE-2026-12-18.md">新软件规则基线准备</a>Plan通过；当前414规则8b171a1e，3条RO初态资格核249/full243/V4/report3/epoch0且关闭。软件e75fc3e本地Handoff通过；新私有副本只推进规则/初态/历史保护，副本Code通过，尚待manifest/新UTC及运行前Handoff，不继承旧01窗口，未实际运行。</p>
+<p><a href="https://github.com/Arealtxh/AITrade/blob/a61ddd57d3e3ba7114d1ae446085760a9ec30498/docs/M6-ACCEPTANCE-SOFTWARE-CLOSEOUT-RESULT-2026-12-18.md">当前软件收口结果</a>：报告部署关联差分及图导出Code通过，真实TC06/08、刷新与TC05仍待执行。旧38基线01因独立确认报告缺口而<a href="https://github.com/Arealtxh/AITrade/blob/a61ddd57d3e3ba7114d1ae446085760a9ec30498/docs/M6-RECEIPT-RULE-BASELINE-STOP-2026-12-18.md">安全停止</a>，245–249保留/04提交后中断false，其余未启；终局完整守卫未执行。须按新软件规则、当前初态和新窗口重新准备基线，不续旧01。</p>
+<p><a href="https://github.com/Arealtxh/AITrade/blob/a61ddd57d3e3ba7114d1ae446085760a9ec30498/docs/M6-CREATION-QUALIFICATION-RESULT-2026-12-18.md">来源资格结果</a>：27合约6批及单请求诊断均传输无响应；CMC8/Etherscan11预约保留，另3无凭据诊断200。TLS物理根因未定，未收到Windows实时日志就绪前不发后续诊断；不自动重采或修改代理。</p>
+<p><a href="https://github.com/Arealtxh/AITrade/blob/a61ddd57d3e3ba7114d1ae446085760a9ec30498/docs/M6-SAME-RULE-BASELINE-RESULT-2026-12-17.md">同规则零HTTP基线07实际结果</a>：用户批准固定ce2fd778后61.59分钟complete/baseline_ready=true/关闭空；复用20路/full243，只新V4与初始报告3/run244，repeat/派生/序列相同。416895行/5章/8文件HTML-CSV-DB、48支持96事实、4类代表CLI/repeat/HTTP核符（非新125）；终局20路全部partial，完整保护DB及65.84GB源SHA同，同A23次保活/关闭通过。新dump/SHA/TOC/窗口通过、未restore；verify1522秒&lt;本批2400，idle900/max2/总9000保持。baseline/basis两项前置已具备，真实研究/增量/刷新/来源额度与整体M6仍未验收，结果审查以最终私有回执。</p>
+<p><a href="https://github.com/Arealtxh/AITrade/blob/a61ddd57d3e3ba7114d1ae446085760a9ec30498/docs/M6-INDEX-REPORT-TAIL-2026-12-17.md">历史：06实际及07后链准备合同</a>：原合同当时07未批准；随后用户确认并实际完成上述基线，原代码/合同/manifest/批准字节保持。旧06的20路/full243通过与index TypeError/3仅分配、序列消耗保留；不能用旧准备状态覆盖当前结果，也不继承已用完的单批批准。</p>
+<p><a href="https://github.com/Arealtxh/AITrade/blob/a61ddd57d3e3ba7114d1ae446085760a9ec30498/docs/M6-BASELINE-SAVEPOINT-REPAIR-2026-12-17.md">历史：尾部05失败及06窄修准备</a>：原合同当时仅准备；随后06已获批准并实际通过预检/18复用/两路/20路/full，最终index TypeError失败。原批准/程序/失败及已提交241–243保持；当前07候选见上文，不能以旧未批准文案覆盖实际执行或继承06窗口。</p>
+<p><a href="https://github.com/Arealtxh/AITrade/blob/a61ddd57d3e3ba7114d1ae446085760a9ec30498/docs/M6-BASELINE-TAIL-OPERATOR-2026-12-17.md">历史：尾部05候选合同</a>：当时仅准备；随后用户已批准固定05，预检新dump通过，但reuse被保存点守卫拒绝，无新提交且后链未启。原合同、批准、失败及223–240数据保留；后续06实际结果与当前07候选见上文，不能以旧“未批准”覆盖已发生执行，也不继承旧批准或余时。</p>
+<p><a href="https://github.com/Arealtxh/AITrade/blob/a61ddd57d3e3ba7114d1ae446085760a9ec30498/docs/M6-BASELINE-RUN04-RESULT-2026-12-17.md">历史：04实际结果及尾部方案</a>：用户确认后预检真dump/SHA/TOC和备份窗口比较通过，未恢复演练；223–239十七路整体通过，240提交及实际repeat/完整派生与sequence比较通过，但尾冻结被70分钟共享截止中断，旧false保留。父提交清单漏240，以子回执及结果索引补充。停止后冻结/资源关闭及单连接RO核current2/epoch0/实体220/analysis240/report2/其它client空；两路及coverage/full/index/report/verify未启。仅提出复用18路、当前新检查点后补control Sol/behavior及完整后链；当时下一候选尚未实现/封存/批准；后续06实际完成20路/full243后index失败，当前07见上文，不从头重算、恢复旧dump或沿用旧窗口，整体M6仍未验收。</p>
+<p><a href="https://github.com/Arealtxh/AITrade/blob/a61ddd57d3e3ba7114d1ae446085760a9ec30498/docs/M6-NULL-STDIO-REPAIR-2026-12-17.md">03实际stdio失败及精确修复</a>：用户已批准固定03，仍仅只读预检，DEVNULL读写打开被运行目录外写守卫拒绝，未启动dump/业务阶段；局部摘要不冒称成功。新守卫只允许经核验字符1:3的精确null stdio，10真实hook离线通过，当时04仅准备；后续实际执行见下文，原合同不回写。</p>
+<p><a href="https://github.com/Arealtxh/AITrade/blob/a61ddd57d3e3ba7114d1ae446085760a9ec30498/docs/M6-BASELINE-RUN02-RESULT-2026-12-16.md">02批实际结果与访问提案</a>：用户确认后只读预检在历史文件权限处失败；两大JSON摘要已通过原错误点，无dump或业务提交。精确28个root历史M4日志后经用户另批已实际私有组只读修复，所有正文SHA/身份/mtime保持，全源根零字节open不可读0；<a href="https://github.com/Arealtxh/AITrade/blob/a61ddd57d3e3ba7114d1ae446085760a9ec30498/docs/M6-BASELINE-RUN03-2026-12-16.md">03</a>已按新批准实际预检失败，见上节；02/03批准均已使用，不自动重跑。</p>
+<p><a href="https://github.com/Arealtxh/AITrade/blob/a61ddd57d3e3ba7114d1ae446085760a9ec30498/docs/M6-BASELINE-JSON-ARCHIVE-REPAIR-2026-12-16.md">首批基线预检失败与修复</a>：用户已批准的固定单次批在只读摘要阶段触旧大JSON→JSONB容器限，未进入backup/业务发布；旧修复完成并经批准执行02；最新权限失败见上节，不使用旧批准自动重跑。整体M6仍未验收。</p>
+<p><a href="https://github.com/Arealtxh/AITrade/blob/a61ddd57d3e3ba7114d1ae446085760a9ec30498/docs/M6-SAME-RULE-BASELINE-OPERATOR-2026-12-16.md">历史：固定基线命令合同</a>当时继续准备私有窄脚本和离线守卫，默认describe不读配置/DB；execute须独立Code和绑定manifest的实际UTC批准。当时无执行批准，未运行20路/full/报告或备份；随后批准与06部分完成进度见上文，当前07待新确认，整体M6仍未验收。</p>
+<p><a href="https://github.com/Arealtxh/AITrade/blob/a61ddd57d3e3ba7114d1ae446085760a9ec30498/docs/M6-RESEARCH-INCREMENTAL-RUN-PLAN-2026-12-16.md">现有数据运行方案v2</a>已完成Plan审查；新目标、计算容量、报告基线和账户额度/实际执行资格尚未闭合，当前不可启动真实研究。<a href="https://github.com/Arealtxh/AITrade/blob/a61ddd57d3e3ba7114d1ae446085760a9ec30498/docs/M6-RESEARCH-READONLY-DIAGNOSTIC-2026-12-16.md">零来源HTTP诊断</a>已确认原容量上限拒绝及报告基线阻塞；<a href="https://github.com/Arealtxh/AITrade/blob/a61ddd57d3e3ba7114d1ae446085760a9ec30498/docs/M6-RESEARCH-SIGNAL-BUDGETS-CONTRACT.md">单项预算软件</a>已本地实现并经49定向/Code通过，尚未在现有数据中应用预算或建基线。已完成的125查询验收直接复用。</p>
+<p>以下是用法模板，未在现有业务数据库运行。目标库须已获准显式升级0019；实际来源运行须冻结目标、来源名单、逐源请求/credits、正文容量及绝对UTC截止，不能将本轮构造验证当成采集许可。</p>
+<p><a href="https://github.com/Arealtxh/AITrade/blob/a61ddd57d3e3ba7114d1ae446085760a9ec30498/docs/M6-SAME-RULE-BASELINE-PLAN-2026-12-16.md">零HTTP同规则基线方案</a>固定当前源码，拟先20路同规则信号、覆盖新鲜度、full实体、查询索引及首份initial_snapshot报告；这份报告不算TC06新增线索。当前只完成方案准备和小元数据只读盘点，实际计算、备份和基线写入均未执行；窄运行命令、独立Code及具体窗口授权仍须先完成，不直接运行下方模板。</p>
+<div class="highlight"><pre><span></span><code>uv<span class="w"> </span>run<span class="w"> </span>python<span class="w"> </span>-m<span class="w"> </span>aitrade<span class="w"> </span>add-token<span class="w"> </span>ethereum<span class="w"> </span>CONTRACT<span class="w"> </span>--no-wait<span class="w"> </span>--note<span class="w"> </span><span class="s2">"人工研究"</span>
+uv<span class="w"> </span>run<span class="w"> </span>python<span class="w"> </span>-m<span class="w"> </span>aitrade<span class="w"> </span>add-address<span class="w"> </span>ethereum<span class="w"> </span>ADDRESS<span class="w"> </span>--plan<span class="w"> </span>approved-plan.json
+uv<span class="w"> </span>run<span class="w"> </span>python<span class="w"> </span>-m<span class="w"> </span>aitrade<span class="w"> </span>research<span class="w"> </span>show<span class="w"> </span>REQUEST_ID
+uv<span class="w"> </span>run<span class="w"> </span>python<span class="w"> </span>-m<span class="w"> </span>aitrade<span class="w"> </span>research<span class="w"> </span>list<span class="w"> </span>--limit<span class="w"> </span><span class="m">20</span>
+uv<span class="w"> </span>run<span class="w"> </span>python<span class="w"> </span>-m<span class="w"> </span>aitrade<span class="w"> </span>research<span class="w"> </span>run<span class="w"> </span>REQUEST_ID<span class="w"> </span>--plan<span class="w"> </span>approved-plan.json
+uv<span class="w"> </span>run<span class="w"> </span>python<span class="w"> </span>-m<span class="w"> </span>aitrade<span class="w"> </span>research<span class="w"> </span>run<span class="w"> </span>REQUEST_ID<span class="w"> </span>--retry-incomplete
+</code></pre></div>
+<p>CONTRACT、ADDRESS、REQUEST_ID与计划路径须换成实际值。默认等待要求--plan；--no-wait只登记。无计划请求首次run可以绑定一次计划，此后不能换计划/目标或增加额度。每次add创建独立请求，同--request-key相同提交仅供重传；不同内容冲突拒绝。运行只推进这一请求，不运行通用worker、不领取旧jobs、不自动订阅监控。</p>
+<p>研究计划可选<code>signal_budgets</code>，如<code>[{"view":"raw","signal":"same_deployer","max_results":600000}]</code>，只影响指定项，未列项仍250000。最大20项、值为1–600000严格整数，重复/未知键拒绝；空预算沿旧JSON省略。预算影响该算法对应的工作上限，不代表允许来源运行；持仓刷新不接受信号预算。见<a href="https://github.com/Arealtxh/AITrade/blob/a61ddd57d3e3ba7114d1ae446085760a9ec30498/docs/M6-RESEARCH-SIGNAL-BUDGETS-CONTRACT.md">单项预算合同</a>。</p>
+<p>计划是ResearchPlan结构，字段见<a href="../../reference/interfaces/">接口源码参考</a>和<a href="https://github.com/Arealtxh/AITrade/blob/a61ddd57d3e3ba7114d1ae446085760a9ec30498/docs/M6-B2-RESEARCH-CONTRACT.md">精确合同</a>。target包含kind（token/address）、真实chain与完整address；deadline是未来24小时内的绝对UTC时刻；sources逐项包含source/max_requests/max_credits，max_bytes和response_bytes限制归档与解析。EVM资金历史还需start_block/end_block/end_block_hash冻结锚点；没有锚点或来源不支持时明确partial。不得照抄历史截止、伪造区块hash或使用无限额度。</p>
+<p>响应直接提供结构化目标、步骤、错误类别、用量及entity_run/query_version/report引用；show不载入HTTP正文。重复add会执行新工作，恢复只复用本请求已完成阶段；partial/failed/stopped须显式--retry-incomplete，追加下游代次而不覆盖旧结果，额度和截止不重置。持仓与报告同事务收据避免业务提交后中断产生重复；研究引用快照独立留存。</p>
+<p>done只表示计划阶段已执行；coverage、持仓partial及ownership=unknown仍分别保留。新地址可能只有观察而不符合现有M4种子/实体准入，结果明确partial/no_eligible_evidence_for_target，研究兴趣本身不成为同主体证据。查询与报告固定消费同一实体run；不通过解析HTML/CSV建立查询。</p>
+<h2 id="rescan">M6-C 到期持仓刷新<a class="headerlink" href="#rescan" title="Permanent link">&para;</a></h2>
+<p><code>rescan</code>只刷新计划内已有合约的持仓，不重新登记代币、不采集部署者/画像/资金、不重跑信号、聚类、查询索引或报告。需要已获准的0019目标库和明确来源计划；本页示例没有在现有业务库执行。</p>
+<div class="highlight"><pre><span></span><code>uv<span class="w"> </span>run<span class="w"> </span>python<span class="w"> </span>-m<span class="w"> </span>aitrade<span class="w"> </span>rescan<span class="w"> </span>--due<span class="w"> </span>--plan<span class="w"> </span>approved-rescan.json
+uv<span class="w"> </span>run<span class="w"> </span>python<span class="w"> </span>-m<span class="w"> </span>aitrade<span class="w"> </span>rescan<span class="w"> </span>--contract-id<span class="w"> </span>CONTRACT_ID<span class="w"> </span>--plan<span class="w"> </span>approved-rescan.json
+uv<span class="w"> </span>run<span class="w"> </span>python<span class="w"> </span>-m<span class="w"> </span>aitrade<span class="w"> </span>rescan<span class="w"> </span>--due<span class="w"> </span>--plan<span class="w"> </span>approved-rescan.json<span class="w"> </span>--retry-incomplete
+</code></pre></div>
+<p><code>--due</code>和<code>--contract-id</code>至少一项，同时使用取交集。单独指定ID可刷新未到期的一个合约，但ID须在文件中；不会按UCID扩成其他链的合约。计划字段为batch_id、固定UTC as_of和contracts数组；各条目含contract_id、interval_seconds及source_plan。source_plan沿上节ResearchPlan格式，target必须token且完整链/地址与ID匹配，逐源请求/credits、正文容量、截止保持有界。最多100合约，整批HTTP预约不超过10000、预约正文不超过512MiB；文件不放凭据。精确格式见<a href="https://github.com/Arealtxh/AITrade/blob/a61ddd57d3e3ba7114d1ae446085760a9ec30498/docs/M6-C-REFRESH-CONTRACT.md">刷新合同</a>与<a href="../../reference/python/">Python结构</a>。</p>
+<p>以latest快照的taken_at加间隔与as_of比较，等于截止也算到期；无快照即到期。partial是一次真实观察，可以更新下一次到期时间，但不表示完整覆盖；失败未产生快照时不推迟到期。执行前在同目标锁内再次核对，若已有新观察则明确not_due。没有到期且无历史请求时零登记、零来源。</p>
+<p>同batch固定完整计划和选择参数，重传只返回原请求，不重复采集；新一轮需要新batch_id和新的明确来源边界。崩溃恢复先读持仓幂等收据，即使新快照已使目标不再到期，也返回原snapshot_id。partial/失败重试不重置预算、截止或绕过间隔；partial在原as_of下仍未到期时保留partial且不重采。</p>
+<p>结果逐项显示完整地址、UCID（未知为null）、旧/新快照ID、request及用量，区分not_due、reused、refreshed、partial、failed、stopped、not_started。普通单合约数据错误继续后面的合约；鉴权、额度、时限和证据硬限停止后续来源。刷新专用额度策略在key轮换及路由备源前停止；旧研究/采集默认语义保持。旧快照和报告保留，研究请求引用快照受到既有保留保护。</p>
 <p>以下是<strong>SQL使用示例，未在正式库执行</strong>。通过已有获准连接使用，不把真实密码或连接串写到网站。LIMIT限制展示行数，不限制没有合适条件时的全部扫描成本；先按UCID、合约或snapshot_id收窄。</p>
 <h2 id="ucid">看一个UCID已有的快照<a class="headerlink" href="#ucid" title="Permanent link">&para;</a></h2>
 <div class="highlight"><pre><span></span><code><span class="k">BEGIN</span><span class="w"> </span><span class="k">READ</span><span class="w"> </span><span class="k">ONLY</span><span class="p">;</span>
@@ -1455,6 +1595,8 @@
 <span class="k">ROLLBACK</span><span class="p">;</span>
 </code></pre></div>
 <p>本站给的是基于源码/迁移的结构说明，不代你运行上述SQL，也不访问正式库统计行数。<a href="../schema/">数据模型</a> · <a href="../../reference/schema/">字段参考</a> · <a href="../../usage/holders/">持仓解读</a></p>
+<h2 id="_3">现有数据隔离验证<a class="headerlink" href="#_3" title="Permanent link">&para;</a></h2>
+<p>M6-A/B1/B2/C软件交付后，先按<a href="https://github.com/Arealtxh/AITrade/blob/a61ddd57d3e3ba7114d1ae446085760a9ec30498/docs/M6-ISOLATED-QUERY-RUN-PLAN-2026-12-11.md">运行提案</a>冻结M5只读复制、新副本迁移/投影和真实CLI-HTTP核对范围。用户批准后<a href="https://github.com/Arealtxh/AITrade/blob/a61ddd57d3e3ba7114d1ae446085760a9ec30498/docs/M6-ISOLATED-QUERY-RUN-RESULT-2026-12-11.md">首次恢复已失败并停止</a>，迁移、索引和真实接口对照未运行；保留失败现场。<a href="https://github.com/Arealtxh/AITrade/blob/a61ddd57d3e3ba7114d1ae446085760a9ec30498/docs/M6-ISOLATED-QUERY-RETRY-PLAN-2026-12-11.md">第二次运行提案</a>补后台身份/地址上下文守卫，须另行批准，不自动重试或采集；P2子图及整体M6另验。</p>
 
 
 

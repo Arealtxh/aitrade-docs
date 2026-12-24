@@ -1422,7 +1422,7 @@
 
 <h1 id="_1">当前数据模型<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h1>
 <h2 id="_2">当前有哪些表<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
-<p>源码累计迁移为<strong>0001→0016</strong>：30张业务表声明加<code>alembic_version</code>。2026-10-28正式回执仍是0006/15表；本页不连接或迁移正式库，新增代码不能当作正式激活证明。</p>
+<p>源码累计迁移为<strong>0001→0019</strong>：42张业务表声明加<code>alembic_version</code>。2026-10-28正式回执仍是0006/15表；本页不连接或迁移正式库，新增代码不能当作正式激活证明。</p>
 <table>
 <thead>
 <tr>
@@ -1465,7 +1465,22 @@
 <tr>
 <td>实体与报告</td>
 <td>entities、entity_members、entity_merges、manual_constraints、token_entities、entity_snapshots、reports</td>
-<td>0016域内实体/角色、历史公开快照与报告；仅显式升级的新目标可用，当前真实首报未运行</td>
+<td>0016域内实体/角色、历史公开快照与报告；实际M5隔离首报已完成；0018/0019仍只在随机测试库验证</td>
+</tr>
+<tr>
+<td>查询投影</td>
+<td>entity_query_versions、entity_query_nodes、entity_query_entities、entity_query_pairs、entity_query_tokens、entity_query_state</td>
+<td>0018不可变查询版本及当前指针，见<a href="../queries/">查询</a></td>
+</tr>
+<tr>
+<td>研究请求</td>
+<td>research_targets、research_requests、research_steps、research_http_attempts</td>
+<td>0019独立目标/每次请求/步骤与发送前HTTP账本，不代表监控订阅</td>
+</tr>
+<tr>
+<td>幂等收据</td>
+<td>holder_acquisitions、report_publications</td>
+<td>0019各所有者和业务结果同事务保存；研究引用持仓快照不被普通清理删除</td>
 </tr>
 <tr>
 <td>基础设施</td>
@@ -1499,8 +1514,8 @@
 </tr>
 </tbody>
 </table>
-<p>0002曾创建token_rank_snapshots并保存排名/市值；0003已删该表及tokens的相关列。entities、entity_members、watchlist、reports等仍是设计。依据：<a href="https://github.com/Arealtxh/AITrade/blob/dc8279da1a7b3e16eeb78ca30846dd72f7a215c7/docs/ADR.md#L128">ADR-018</a>、<a href="https://github.com/Arealtxh/AITrade/blob/dc8279da1a7b3e16eeb78ca30846dd72f7a215c7/docs/ADR.md#L1164">ADR-139</a>。<a href="https://github.com/Arealtxh/AITrade/blob/dc8279da1a7b3e16eeb78ca30846dd72f7a215c7/docs/ADR.md#L2408">ADR-268</a>将新表所有权归各业务域，研究目标与持续订阅分生命周期分表，新ORM可在域内、迁移统一；旧表和旧迁移不主动改，精确新DDL在阶段前冻结。</p>
-<p><a href="../../reference/schema/">全部字段自动参考</a> · <a href="https://github.com/Arealtxh/AITrade/blob/dc8279da1a7b3e16eeb78ca30846dd72f7a215c7/aitrade/db/models.py">模型源码</a> · <a href="https://github.com/Arealtxh/AITrade/blob/dc8279da1a7b3e16eeb78ca30846dd72f7a215c7/migrations/versions/0003_drop_rank.py">0003删除排名</a> · <a href="https://github.com/Arealtxh/AITrade/blob/dc8279da1a7b3e16eeb78ca30846dd72f7a215c7/migrations/versions/0006_holders_labels.py">0006</a></p>
+<p>0002曾创建token_rank_snapshots并保存排名/市值；0003已删该表及tokens的相关列。实体/报告、查询投影与研究请求已有源码及显式迁移；M8持续监控订阅仍属规划。依据：<a href="https://github.com/Arealtxh/AITrade/blob/a61ddd57d3e3ba7114d1ae446085760a9ec30498/docs/ADR.md#L128">ADR-018</a>、<a href="https://github.com/Arealtxh/AITrade/blob/a61ddd57d3e3ba7114d1ae446085760a9ec30498/docs/ADR.md#L1164">ADR-139</a>。<a href="https://github.com/Arealtxh/AITrade/blob/a61ddd57d3e3ba7114d1ae446085760a9ec30498/docs/ADR.md#L2408">ADR-268</a>将新表所有权归各业务域，研究目标与持续订阅分生命周期分表，新ORM可在域内、迁移统一；旧表和旧迁移不主动改，精确新DDL在阶段前冻结。</p>
+<p><a href="../../reference/schema/">全部字段自动参考</a> · <a href="https://github.com/Arealtxh/AITrade/blob/a61ddd57d3e3ba7114d1ae446085760a9ec30498/aitrade/db/models.py">模型源码</a> · <a href="https://github.com/Arealtxh/AITrade/blob/a61ddd57d3e3ba7114d1ae446085760a9ec30498/migrations/versions/0003_drop_rank.py">0003删除排名</a> · <a href="https://github.com/Arealtxh/AITrade/blob/a61ddd57d3e3ba7114d1ae446085760a9ec30498/migrations/versions/0006_holders_labels.py">0006</a></p>
 <h2 id="_3">关系图：只画真实外键<a class="headerlink" href="#_3" title="Permanent link">&para;</a></h2>
 <p>下面连线来自当前模型/迁移中的数据库FK；“同一个node_id字符串”不自动等于有FK约束。token_contracts.ucid允许为空，因此合约可暂时没有对应代币。</p>
 <pre class="mermaid"><code>---
@@ -1531,7 +1546,7 @@ erDiagram
 <li>标签主键包含node_id、类别和来源，保留不同来源；人工唯一当前选择通过应用事务协议维护，并非已有数据库partial unique索引。</li>
 <li>不为建文档自动迁移或修正式历史数据。</li>
 </ul>
-<p>依据：<a href="https://github.com/Arealtxh/AITrade/blob/dc8279da1a7b3e16eeb78ca30846dd72f7a215c7/docs/ADR.md#L18">ADR-005</a>、<a href="https://github.com/Arealtxh/AITrade/blob/dc8279da1a7b3e16eeb78ca30846dd72f7a215c7/docs/ADR.md#L27">ADR-008</a>、<a href="https://github.com/Arealtxh/AITrade/blob/dc8279da1a7b3e16eeb78ca30846dd72f7a215c7/docs/ADR.md#L385">ADR-039</a>、<a href="https://github.com/Arealtxh/AITrade/blob/dc8279da1a7b3e16eeb78ca30846dd72f7a215c7/docs/ADR.md#L1142">ADR-136</a>；验证：<a href="https://github.com/Arealtxh/AITrade/blob/dc8279da1a7b3e16eeb78ca30846dd72f7a215c7/tests/integration/test_m3_storage.py">M3持久化测试</a>。</p>
+<p>依据：<a href="https://github.com/Arealtxh/AITrade/blob/a61ddd57d3e3ba7114d1ae446085760a9ec30498/docs/ADR.md#L18">ADR-005</a>、<a href="https://github.com/Arealtxh/AITrade/blob/a61ddd57d3e3ba7114d1ae446085760a9ec30498/docs/ADR.md#L27">ADR-008</a>、<a href="https://github.com/Arealtxh/AITrade/blob/a61ddd57d3e3ba7114d1ae446085760a9ec30498/docs/ADR.md#L385">ADR-039</a>、<a href="https://github.com/Arealtxh/AITrade/blob/a61ddd57d3e3ba7114d1ae446085760a9ec30498/docs/ADR.md#L1142">ADR-136</a>；验证：<a href="https://github.com/Arealtxh/AITrade/blob/a61ddd57d3e3ba7114d1ae446085760a9ec30498/tests/integration/test_m3_storage.py">M3持久化测试</a>。</p>
 <p>0009是充值复用的功能资格版本，不增加表；降回0008撤销deposit_reuse和对应done运行跳过资格，保留M4a/b、原交易观察及摘要。功能运行在取锁后的同一业务快照内复核版本，详见<a href="../../usage/signals/#deposit-reuse">充值复用</a>。</p>
 <p>0010新增不可变池子批次，早期买入需显式选择；降回0009撤销early_snipe及其done跳过资格后删除观察表，保留旧信号与交易。正式迁移单列授权。</p>
 <p>0011新增不可变Solana批次，sol_payer须显式选择；降回0010只撤销新信号及其done跳过资格，再删除新表，原观察/结果保留。所有target/旧历史的signature与slot/hash冲突整批拒绝，重复旧内容不改时间/序列或重新激活。正式迁移单列授权。</p>

@@ -1423,6 +1423,8 @@
 <h1 id="_1">配置与操作边界<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h1>
 <h2 id="_2">运行环境<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
 <p>项目主运行环境是Linux、Python3.11+、uv和本机PostgreSQL16。WSL是停止的回滚副本。实际主机/账号信息见私有交接文档；公开站不列真实连接目标。依赖以锁文件为准，不自行升级。</p>
+<p>服务器接管后仅新主机可写正式业务数据库；旧机保持冻结。迁移专项脚本、失败/成功回执与封存包作为历史资产保留，不作为日常维护入口。返回旧机需完整同步接管后的新增数据、账本和证据，并另行确认单写切换，不能直接启动旧库。服务器迁移完成不代表新的业务阶段已获运行许可。见<a href="https://github.com/Arealtxh/AITrade/blob/a61ddd57d3e3ba7114d1ae446085760a9ec30498/docs/ADR.md#L2597">ADR-291</a>。</p>
+<p>Git钩子的解释器应与当前虚拟环境一致；旧路径失效时复用既有<code>make hooks</code>重建入口，保留钩子规则，不跳过密钥检查或分支保护。</p>
 <p>普通配置在config.yaml；API keys和数据库凭据只在<code>.env</code>。本站仅说明配置键的用途，不读取/复制真实<code>.env</code>、数据库连接串、备份或私有报告。</p>
 <table>
 <thead>
@@ -1436,12 +1438,12 @@
 <tr>
 <td>chains / sources / routing</td>
 <td>支持链、来源与路由优先级</td>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/dc8279da1a7b3e16eeb78ca30846dd72f7a215c7/config.yaml">公开配置</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/a61ddd57d3e3ba7114d1ae446085760a9ec30498/config.yaml">公开配置</a></td>
 </tr>
 <tr>
 <td>HTTP / 限流 / 额度</td>
 <td>请求重试与免费额度约束</td>
-<td><a href="https://github.com/Arealtxh/AITrade/blob/dc8279da1a7b3e16eeb78ca30846dd72f7a215c7/aitrade/core/config.py">配置模型</a></td>
+<td><a href="https://github.com/Arealtxh/AITrade/blob/a61ddd57d3e3ba7114d1ae446085760a9ec30498/aitrade/core/config.py">配置模型</a></td>
 </tr>
 <tr>
 <td>labels / holders / retention</td>
@@ -1461,7 +1463,8 @@
 <p>M3当前用途限内部研究，未知日期/issuer与BSL1.1/来源许可保持；公开技术说明不等于授予对外发布业务数据或第三方API权限。</p>
 <h2 id="_4">常见排查顺序<a class="headerlink" href="#_4" title="Permanent link">&para;</a></h2>
 <p>先读已有状态/失败类型与具体任务，不盲目重试；缺证保留partial/unknown。查询只投影必要字段并加范围和LIMIT，不输出凭据。环境/权限异常和原生间歇崩溃不能因一次重试成功就宣称根因已修复。</p>
-<p><a href="../../usage/jobs/">任务说明</a> · <a href="../../data/queries/">只读SQL</a> · <a href="https://github.com/Arealtxh/AITrade/blob/dc8279da1a7b3e16eeb78ca30846dd72f7a215c7/AGENTS.md">现行AGENTS</a> · <a href="https://github.com/Arealtxh/AITrade/blob/dc8279da1a7b3e16eeb78ca30846dd72f7a215c7/docs/ADR.md#L41">ADR-011</a>、<a href="https://github.com/Arealtxh/AITrade/blob/dc8279da1a7b3e16eeb78ca30846dd72f7a215c7/docs/ADR.md#L1122">ADR-134</a>。</p>
+<p>GitHub访问先核对当前终端是否继承既有HTTP(S)代理与反向隧道，再用<code>git ls-remote origin</code>只读验证仓库访问。区分代理CONNECT、TLS证书验证和HTTP响应阶段；一次当前成功不能证明历史TLS故障根因已修复。复用现有认证，不输出token、代理凭据或调试认证头，不关闭SSL验证；不为排查更换或重启正在承载开发会话的链路。</p>
+<p><a href="../../usage/jobs/">任务说明</a> · <a href="../../data/queries/">只读SQL</a> · <a href="https://github.com/Arealtxh/AITrade/blob/a61ddd57d3e3ba7114d1ae446085760a9ec30498/AGENTS.md">现行AGENTS</a> · <a href="https://github.com/Arealtxh/AITrade/blob/a61ddd57d3e3ba7114d1ae446085760a9ec30498/docs/ADR.md#L41">ADR-011</a>、<a href="https://github.com/Arealtxh/AITrade/blob/a61ddd57d3e3ba7114d1ae446085760a9ec30498/docs/ADR.md#L1122">ADR-134</a>。</p>
 
 
 

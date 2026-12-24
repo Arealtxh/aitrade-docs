@@ -1415,8 +1415,8 @@
 
 <h1 id="aitrade">AITrade：先了解能做什么<a class="headerlink" href="#aitrade" title="Permanent link">&para;</a></h1>
 <p>本站提供公开的静态技术说明，不连接业务数据库或执行页面中的命令。业务源码与历史原件仍在私有仓库，指向GitHub的源码、测试和历史SHA链接需要相应仓库权限；站内使用说明、接口参考及搜索可直接阅读。</p>
-<p>AITrade从CMC的<strong>UCID代币集合</strong>出发，解析真实部署者、保存持仓快照并维护地址标签；M4提供已有十类有界关联，M5实现实体聚类与五章线索报告。M5真实数据首报和独立质量验收尚未运行，源码能力不代表正式库已激活。</p>
-<p>既有M3业务事实核对基线：<code>3ccfc2bcb7eb1cb697772b8759570f92168377d7</code>（2026-10-29）。当前源码及本站构建提交：<code>dc8279da1a7b3e16eeb78ca30846dd72f7a215c7</code>；源码新增0007–0016不代表正式库已升级。本地工作树预览可能包含未提交内容；检查与CI回执以最终推送提交为准。数据规模是有日期的历史结果，不是实时数据库统计。</p>
+<p>AITrade从CMC的<strong>UCID代币集合</strong>出发，解析真实部署者、保存持仓快照并维护地址标签；M4提供已有十类有界关联，M5实现实体聚类与五章线索报告。M5隔离首报已按ADR-282小总体规则完成业务验收，实际归属保持unknown；M6软件在随机测试库验证，源码能力不代表现有业务库已激活。</p>
+<p>既有M3业务事实核对基线：<code>3ccfc2bcb7eb1cb697772b8759570f92168377d7</code>（2026-10-29）。当前源码及本站构建提交：<code>a61ddd57d3e3ba7114d1ae446085760a9ec30498</code>；源码新增0007–0019不代表正式库已升级。本地工作树预览可能包含未提交内容；检查与CI回执以最终推送提交为准。数据规模是有日期的历史结果，不是实时数据库统计。</p>
 <h2 id="_1">我该从哪里读<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
@@ -1479,8 +1479,8 @@
 </tr>
 <tr>
 <td>手动合约登记</td>
-<td>已实现的局部能力</td>
-<td>tokens resolve --add调用TokenService.add_manual；完整增量后分析工作流仍属于M6规划</td>
+<td>已实现</td>
+<td>tokens resolve --add保留局部能力；M6-B2研究请求衔接采集、分析和报告，实际来源运行另定</td>
 </tr>
 <tr>
 <td>关联信号（M4）</td>
@@ -1489,18 +1489,18 @@
 </tr>
 <tr>
 <td>聚类、实体、报表（M5）</td>
-<td>软件开发中，未质量验收</td>
-<td><a href="usage/entities/">聚类/手工修正/五章HTML与CSV及diff</a>；实际首报及50簇独立验收待执行</td>
+<td>隔离业务验收通过</td>
+<td><a href="usage/entities/">聚类/手工修正/五章HTML与CSV及diff</a>；当前47簇全量核查通过，unknown归属不作真实主体精度</td>
 </tr>
 <tr>
 <td>地址关联查询与增量流程（M6）</td>
-<td>规划</td>
-<td>不能把设计文档中的query/add-address等当作现有命令</td>
+<td>查询、闭包、研究请求及持仓刷新已有软件</td>
+<td><a href="data/queries/">query/add-token/add-address/research/rescan用法</a>；现有数据部署、P2子图及M6整体验收分别核验</td>
 </tr>
 <tr>
 <td>HTTP REST（M6薄查询/M7通用REST）</td>
-<td>规划</td>
-<td>尚无serve命令、FastAPI路由或可调用的/api/v1服务</td>
+<td>本机薄查询已有软件</td>
+<td>query-serve提供只读GET路由；M7通用REST和远端部署另行实现</td>
 </tr>
 </tbody>
 </table>
